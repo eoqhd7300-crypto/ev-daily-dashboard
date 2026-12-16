@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:28:55.264116+09:00",
+  "generatedAt": "2026-12-16T21:35:07.918735+09:00",
   "vehicles": [
     {
       "id": "bmw_i4_edrive40_grancoupe_2027",
@@ -47,6 +47,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-11-19",
       "cellMakerCheckedAt": "2026-10-30"
+    },
+    {
+      "id": "yangwang_u9_track_edition",
+      "selected": true,
+      "releaseDate": "2026-12-16",
+      "name": "BYD Yangwang U9 Track Edition (비야디 양왕 U9 서킷 에디션)",
+      "brand": "BYD / Yangwang (비야디 / 양왕)",
+      "type": "초고성능 전동 하이퍼카",
+      "timeline": "2027년 03월 인도 시작",
+      "priceLocal": "¥1,780,000 RMB",
+      "priceKRW": "약 3억 5,800만 원",
+      "batterySpec": "80.0 kWh Extreme Output Blade Battery (LFP)",
+      "cellMaker": "FinDreams Battery (바이디 핀드림스)",
+      "packMaker": "FinDreams Battery (바이디 핀드림스)",
+      "qcPerformance": "5.0C Peak (최대 500kW) | SOC 10% → 80% (약 9분, 듀얼 건 충전 시스템)",
+      "rangePerformance": "CLTC 450km / 4모터 독립구동 e4 960kW (1,306마력), 최고속도 375km/h, 0-100km/h 2.1초 서킷 전용 하이퍼카",
+      "overview": "뉘르부르크링 서킷 데이터 반영 카본 에어로 파츠와 초고출력 배터리 열관리 제어로 최고속도 375km/h를 달성한 양왕 U9 서킷 한정판.",
+      "adMessage": "Track-Dominating Electric Hypercar - 1,306 HP",
+      "dimensions": "4,966mm × 2,029mm × 1,295mm / WB: 2,900mm",
+      "powertrain": "Quad Motor e4 Independent AWD (최고출력 960kW / 1,306ps, 최대토크 1,680Nm)",
+      "packInfo": "DiSus-X 서스펜션 결합 초고강성 CTB 탄소섬유 배터리 구조",
+      "cellInfo": "초고방전 C-rate 대응 서킷 전용 LFP 셀",
+      "chargingSafety": "듀얼 건(Dual-Gun) simultaneous 초고속 충전 안전 제어",
+      "trim": "Track Edition",
+      "topSpeed": "375 km/h",
+      "zeroToHundred": "2.1초",
+      "maxOutput": "960 kW (1,306 ps)",
+      "maxChargePower": "500 kW",
+      "packVoltage": "800V",
+      "packType": "Extreme Output Blade Pack",
+      "cellType": "Blade LFP (High Rate)",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "aito_m7_2027_800v_lidar_2026",
@@ -985,6 +1032,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-12-04",
       "cellMakerCheckedAt": "2026-12-04"
+    },
+    {
+      "id": "byd_evali_commercial_van",
+      "selected": true,
+      "releaseDate": "2026-12-01",
+      "name": "BYD E-Vali Electric Commercial Van (비야디 E-발리 순수전기 상용 밴)",
+      "brand": "BYD (비야디)",
+      "type": "대형 전동 상용 딜리버리 밴",
+      "timeline": "2027년 02월 유럽 인도",
+      "priceLocal": "€52,000 EUR",
+      "priceKRW": "약 7,650만 원",
+      "batterySpec": "80.6 kWh Blade Battery (LFP)",
+      "cellMaker": "FinDreams Battery (바이디 핀드림스)",
+      "packMaker": "FinDreams Battery (바이디 핀드림스)",
+      "qcPerformance": "2.0C Peak (최대 135kW) | SOC 10% → 80% (약 30분)",
+      "rangePerformance": "WLTP 250km / 150kW 전륜 모터, 최대 적재량 1,450kg, 13.9m³ 적재 공간을 제공하는 3.5톤 유럽 특화 상용 EV",
+      "overview": "유럽 물류 시장을 저격하기 위해 비야디가 새롭게 선보인 3.5톤 대형 전동 밴으로 고안전 Blade 배터리와 넉넉한 슬라이딩 도어 적용.",
+      "adMessage": "Next Generation Commercial Fleet Solution",
+      "dimensions": "5,995mm × 2,095mm × 2,780mm / WB: 3,865mm",
+      "powertrain": "Single Motor FWD (최고출력 150kW / 204ps, 최대토크 320Nm)",
+      "packInfo": "상용 차체 통합 블레이드 배터리 하부 팩",
+      "cellInfo": "상용 고주행거리 대응 LFP Blade Cell",
+      "chargingSafety": "상용 물류 환경 내구성 특화 충격 방지 프레임",
+      "trim": "Commercial Van",
+      "topSpeed": "120 km/h",
+      "zeroToHundred": "12.5초",
+      "maxOutput": "150 kW (204 ps)",
+      "maxChargePower": "135 kW",
+      "packVoltage": "400V",
+      "packType": "Blade Battery Pack (CTP)",
+      "cellType": "Blade LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "nio_es8_mirror_black_2",
@@ -2627,6 +2721,53 @@
       "cellEnergyDensity": "-",
       "cellMakerCheckedAt": "2026-12-12",
       "specLastCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "smart_5_summit_edition",
+      "selected": true,
+      "releaseDate": "2026-11-04",
+      "name": "smart #5 Summit Edition (스마트 #5 써밋 에디션)",
+      "brand": "smart / Geely-Mercedes (스마트 / 지리-벤츠)",
+      "type": "중형 어드벤처 전동 SUV",
+      "timeline": "2026년 12월 출시 예정",
+      "priceLocal": "¥279,900 RMB",
+      "priceKRW": "약 5,640만 원",
+      "batterySpec": "100.0 kWh 800V Ultra-Fast NCM Pack",
+      "cellMaker": "CALB (중창신항)",
+      "packMaker": "Geely Viridi E-Mobility (지리 비리디)",
+      "qcPerformance": "3.5C Peak (최대 400kW) | SOC 10% → 80% (약 15분)",
+      "rangePerformance": "CLTC 740km / 800V 플랫폼 듀얼모터 AWD 475kW (646마력), 루프톱 라이트 바 및 어드벤처 튜닝 적용",
+      "overview": "스마트 브랜드 역사상 가장 큰 중형 SUV인 smart #5의 최상위 오프로드 에디션으로, 800V 초고속 충전과 올테인 구동 모드 제공.",
+      "adMessage": "Contemporary Outdoor Explorer - smart #5",
+      "dimensions": "4,705mm × 1,920mm × 1,705mm / WB: 2,900mm",
+      "powertrain": "Dual-Motor AWD (최고출력 475kW / 646ps, 최대토크 710Nm)",
+      "packInfo": "SEA 플랫폼 800V 강성 프레임 배터리 팩",
+      "cellInfo": "고출력 800V 대응 삼원계 각형 셀",
+      "chargingSafety": "하부 바위 충격 방지 아머 팩 및 고속 충전 열 제어 알고리즘",
+      "trim": "Summit Edition",
+      "topSpeed": "210 km/h",
+      "zeroToHundred": "3.7초",
+      "maxOutput": "475 kW (646 ps)",
+      "maxChargePower": "400 kW",
+      "packVoltage": "800V",
+      "packType": "800V Ultra-Fast NCM Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "xpeng_gx_mea_edition",
@@ -4696,6 +4837,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-11-19",
       "cellMakerCheckedAt": "2026-10-16"
+    },
+    {
+      "id": "xiaomi_su9_long_wheelbase",
+      "selected": true,
+      "releaseDate": "2026-10-15",
+      "name": "Xiaomi SU9 Long-Wheelbase Prototype (샤오미 SU9 롱휠베이스 프로토타입)",
+      "brand": "Xiaomi Auto (샤오미 자동차)",
+      "type": "대형 플래그십 전동 세단",
+      "timeline": "2027년 02월 양산 예정",
+      "priceLocal": "¥399,000 RMB",
+      "priceKRW": "약 8,040만 원",
+      "batterySpec": "105.0 kWh CATL Qilin Battery (NCM)",
+      "cellMaker": "CATL (닝더시대)",
+      "packMaker": "Xiaomi Auto / CATL (샤오미 자동차 / CATL)",
+      "qcPerformance": "4.2C Peak (최대 480kW) | SOC 10% → 80% (약 11분)",
+      "rangePerformance": "CLTC 850km+ / 800V 초고속 듀얼모터 AWD (총 출력 750kW), 휠베이스 3,150mm 플래그십 의전용 럭셔리 세단",
+      "overview": "베이징 도로 실증 테스트에서 포착된 샤오미의 초대형 세단 프로젝트 'SU9'으로, SU7 대형화 및 상용 럭셔리 오너드리븐 시장을 공략.",
+      "adMessage": "Ultra-Executive Electric Luxury - Xiaomi SU9",
+      "dimensions": "5,250mm × 1,995mm × 1,480mm / WB: 3,150mm",
+      "powertrain": "Dual Motor AWD (최고출력 750kW / 1,020ps, 최대토크 1,200Nm)",
+      "packInfo": "CTB (Cell-to-Body) 차세대 기린 배터리 통합 구조",
+      "cellInfo": "삼원계 NCM 고에너지밀도 Cell",
+      "chargingSafety": "액체 냉각 플레이트 양면 유닛 및 1000V 내압 절연 모니터링",
+      "trim": "LWB Prototype",
+      "topSpeed": "265 km/h",
+      "zeroToHundred": "2.78초",
+      "maxOutput": "750 kW (1,020 ps)",
+      "maxChargePower": "480 kW",
+      "packVoltage": "800V",
+      "packType": "CATL Qilin CTP Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "leapmotor_a10s_sport",
@@ -7515,6 +7703,53 @@
       "cellMakerCheckedAt": "2026-11-23"
     },
     {
+      "id": "dongfeng_nammi_01_global",
+      "selected": true,
+      "releaseDate": "2026-09-02",
+      "name": "Dongfeng Nammi 01 Global Edition (동풍 남미 01 글로벌 에디션)",
+      "brand": "Dongfeng (동풍자동차)",
+      "type": "소형 전동 해치백",
+      "timeline": "2026년 11월 출시 예정",
+      "priceLocal": "$19,500 USD",
+      "priceKRW": "약 2,690만 원",
+      "batterySpec": "42.3 kWh LFP Battery Pack",
+      "cellMaker": "CATL (닝더시대)",
+      "packMaker": "Dongfeng Powertrain (동풍 파워트레인)",
+      "qcPerformance": "2.1C Peak (최대 70kW) | SOC 30% → 80% (약 30분)",
+      "rangePerformance": "CLTC 430km / WLTP 310km, 70kW 전륜 모터, 프레임리스 도어 및 무선 충전 시스템 탑재",
+      "overview": "동풍의 퀀텀 아키텍처 S3 전용 플랫폼 기반 소형 EV로 해외 시장 전략 수출을 가속화하기 위한 글로벌 전용 사양.",
+      "adMessage": "Charming & Smart Urban Companion",
+      "dimensions": "4,030mm × 1,810mm × 1,570mm / WB: 2,660mm",
+      "powertrain": "Single Front Motor FWD (최고출력 70kW / 95ps, 최대토크 160Nm)",
+      "packInfo": "초고강도 하부 수호 박스 구조",
+      "cellInfo": "안전 최우선 LFP 각형 셀",
+      "chargingSafety": "IP68 등급 방수 방진 및 고온 알람 지능형 BMS",
+      "trim": "Global Edition 430",
+      "topSpeed": "140 km/h",
+      "zeroToHundred": "12.0초",
+      "maxOutput": "70 kW (95 ps)",
+      "maxChargePower": "70 kW",
+      "packVoltage": "400V",
+      "packType": "Quantum Architecture No.1 Pack",
+      "cellType": "Prismatic LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "dongfeng_nissan_nx7_bev",
       "selected": true,
       "releaseDate": "2026-08-30",
@@ -9393,6 +9628,53 @@
       "specLastCheckedAt": "2026-12-12"
     },
     {
+      "id": "denza_z9gt_australia",
+      "selected": true,
+      "releaseDate": "2026-08-14",
+      "name": "腾势 Z9S (BYD Denza Z9S)",
+      "brand": "BYD / Denza (비야디 / 덴자)",
+      "type": "대형 전동 슈팅브레이크",
+      "timeline": "2026년 10월 호주 인도 예정",
+      "priceLocal": "$145,000 AUD",
+      "priceKRW": "약 1억 3,200만 원",
+      "batterySpec": "100.1 kWh Blade Battery (LFP)",
+      "cellMaker": "FinDreams Battery (바이디 핀드림스)",
+      "packMaker": "FinDreams Battery (바이디 핀드림스)",
+      "qcPerformance": "4.5C Peak (최대 270kW) | SOC 10% → 80% (약 10분, 5분 플래시 충전 기술)",
+      "rangePerformance": "WLTP 630km / 트라이모터 e4 기술 840kW (1,140마력), 0-100km/h 3.4초, 호주 역대 최고가 럭셔리 중국 EV",
+      "overview": "BYD의 프리미엄 브랜드 덴자가 호주 시장에 선보인 1,140마력 트라이모터 럭셔리 슈팅브레이크로, 5분 충전 시스템 및 독립 후륜 조향 기능 적용.",
+      "adMessage": "1,140 HP Electric Super Shooting Brake - Denza Z9 GT",
+      "dimensions": "5,180mm × 1,990mm × 1,500mm / WB: 3,125mm",
+      "powertrain": "Tri-Motor e4 AWD (최고출력 840kW / 1,140ps, 최대토크 1,150Nm)",
+      "packInfo": "CTB (Cell-to-Body) 고강성 안전 프레임",
+      "cellInfo": "초고속 플래시 충전 지원 2세대 LFP Blade Cell",
+      "chargingSafety": "초고속 대류 액체 냉각 채널 및 3D 하부 충격 보호 스틸 쉘",
+      "trim": "Australia Launch Flagship AWD",
+      "topSpeed": "240km/h",
+      "zeroToHundred": "3.4초",
+      "maxOutput": "840kW / 1,140ps",
+      "maxChargePower": "270kW",
+      "packVoltage": "800V",
+      "packType": "CTB (Cell-to-Body)",
+      "cellType": "파우치/블레이드 (Blade)",
+      "coolingMethod": "듀얼 액체 냉각 채널",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "150 Wh/kg",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "LiFePO4 (LFP)",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-11-19",
+      "cellMakerCheckedAt": "2026-09-17"
+    },
+    {
       "id": "audi_q6_sportback_etron_rwd",
       "selected": true,
       "releaseDate": "2026-08-14",
@@ -10049,6 +10331,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-11-13",
       "cellMakerCheckedAt": "2026-09-26"
+    },
+    {
+      "id": "leapmotor_t03_2026",
+      "selected": true,
+      "releaseDate": "2026-07-25",
+      "name": "Leapmotor T03 2026 Facelift (립모터 T03 2026 페이스리프트)",
+      "brand": "Leapmotor / Stellantis (립모터 / 스텔란티스)",
+      "type": "초소형 도심형 전동 해치백",
+      "timeline": "2026년 08월 출시",
+      "priceLocal": "€18,900 EUR",
+      "priceKRW": "약 2,780만 원",
+      "batterySpec": "37.3 kWh LFP Battery Pack",
+      "cellMaker": "Gotion High-Tech (궈쉬안 하이테크)",
+      "packMaker": "Leapmotor (립모터 자체)",
+      "qcPerformance": "1.8C Peak (최대 45kW) | SOC 30% → 80% (약 36분)",
+      "rangePerformance": "CLTC 403km / WLTP 265km, 55kW 전륜 모터, 스텔란티스 유통망을 통한 유럽 현지 조립 생산 모델",
+      "overview": "스텔란티스 폴란드 공장에서 생산되어 유럽 시장 전역에 공급되는 초저가 도심형 EV 대표 주자.",
+      "adMessage": "Smart City Mobility for Everyone",
+      "dimensions": "3,620mm × 1,652mm × 1,577mm / WB: 2,400mm",
+      "powertrain": "Single Front Motor FWD (최고출력 55kW / 75ps, 최대토크 114Nm)",
+      "packInfo": "경량화 경형 배터리 팩",
+      "cellInfo": "저비용 LFP 각형 셀",
+      "chargingSafety": "과충전 모니터링 및 실온 자동 유지 수냉 시스템",
+      "trim": "2026 Facelift",
+      "topSpeed": "100 km/h",
+      "zeroToHundred": "12.7초",
+      "maxOutput": "55 kW (75 ps)",
+      "maxChargePower": "45 kW",
+      "packVoltage": "400V",
+      "packType": "LFP Battery Pack",
+      "cellType": "Prismatic LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "genesis_gv90_2026-2",
@@ -11697,6 +12026,53 @@
       "specLastCheckedAt": "2026-12-12"
     },
     {
+      "id": "fiat_600e_sport",
+      "selected": true,
+      "releaseDate": "2026-07-08",
+      "name": "Fiat 600e Sport (피아트 600e 스포츠)",
+      "brand": "Fiat / Stellantis (피아트 / 스텔란티스)",
+      "type": "소형 전동 CUV",
+      "timeline": "2026년 09월 출시 예정",
+      "priceLocal": "€38,500 EUR",
+      "priceKRW": "약 5,660만 원",
+      "batterySpec": "54.0 kWh NCM Battery Pack",
+      "cellMaker": "CATL (닝더시대)",
+      "packMaker": "Stellantis (스텔란티스)",
+      "qcPerformance": "2.0C Peak (최대 100kW) | SOC 20% → 80% (약 27분)",
+      "rangePerformance": "WLTP 409km / 115kW 싱글모터, 스포츠 전용 18인치 알로이 휠 및 서스펜션 튜닝",
+      "overview": "피아트 600e 라인업에 스포티한 익스테리어 바디킷과 전용 알칸타라 인테리어를 적용한 하이엔드 트림.",
+      "adMessage": "La Dolce Vita Goes Sporty",
+      "dimensions": "4,171mm × 1,781mm × 1,523mm / WB: 2,562mm",
+      "powertrain": "Single Front Motor FWD (최고출력 115kW / 156ps, 최대토크 260Nm)",
+      "packInfo": "e-CMP2 플랫폼 통합 배터리 구조",
+      "cellInfo": "NCM 811 각형 셀",
+      "chargingSafety": "배터리 하부 알루미늄 보호판 및 BMS 스마트 전류 제한",
+      "trim": "Sport",
+      "topSpeed": "150 km/h",
+      "zeroToHundred": "9.0초",
+      "maxOutput": "115 kW (156 ps)",
+      "maxChargePower": "100 kW",
+      "packVoltage": "400V",
+      "packType": "eCMP Battery Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "cadillac_optiq_rwd_longrange",
       "selected": true,
       "releaseDate": "2026-07-02",
@@ -12166,6 +12542,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-12-05",
       "cellMakerCheckedAt": "2026-10-20"
+    },
+    {
+      "id": "rimac_nevera_r",
+      "selected": true,
+      "releaseDate": "2026-06-20",
+      "name": "Rimac Nevera R (리막 네베라 R 2,107hp 하이퍼 EV)",
+      "brand": "Rimac Automobili (리막 오토모빌리)",
+      "type": "초고성능 전동 하이퍼카",
+      "timeline": "2026년 09월 인도 시작 예정",
+      "priceLocal": "€2,300,000 EUR",
+      "priceKRW": "약 33억 8,000만 원",
+      "batterySpec": "108.0 kWh Next-Gen High-Output Battery Pack",
+      "cellMaker": "Rimac Technology (리막 테크놀로지)",
+      "packMaker": "Rimac Technology (리막 테크놀로지)",
+      "qcPerformance": "4.0C Peak (최대 500kW) | SOC 10% → 80% (약 15분)",
+      "rangePerformance": "WLTP 400km / 쿼드모터 2,107마력(1,550kW), 0-100km/h 1.81초, 최고속도 412km/h 트랙 전용 하이퍼 EV",
+      "overview": "기존 네베라보다 35kg 경량화 및 다운포스 15% 증가, 최고출력을 2,107마력까지 올린 서킷 특화 한정판 하이퍼카.",
+      "adMessage": "Beyond Physics - 2,107 HP Hyper Electric",
+      "dimensions": "4,750mm × 1,986mm × 1,208mm / WB: 2,745mm",
+      "powertrain": "Quad Electric Motors AWD (최고출력 1,550kW / 2,107ps, 최대토크 2,360Nm)",
+      "packInfo": "탄소섬유 모노코크 일체형 구조 팩",
+      "cellInfo": "극초고출력 21700 원통형 셀 (NCM Chemistry)",
+      "chargingSafety": "액체 침매식(Immersion Cooling) 셀 직접 냉각 시스템",
+      "trim": "Nevera R",
+      "topSpeed": "412 km/h",
+      "zeroToHundred": "1.81초",
+      "maxOutput": "1,550 kW (2,107 ps)",
+      "maxChargePower": "500 kW",
+      "packVoltage": "800V",
+      "packType": "Next-Gen High-Output Custom Pack",
+      "cellType": "Cylindrical High-Power Cell",
+      "coolingMethod": "Advanced Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "byd_seal_06_gt_4wd",
@@ -14045,53 +14468,6 @@
       "cellMakerCheckedAt": "2026-10-19"
     },
     {
-      "id": "denza_n9_ev_202605",
-      "selected": true,
-      "releaseDate": "2026-05-15",
-      "name": "腾势 Z9S (BYD Denza Z9S)",
-      "brand": "BYD Denza (비야디 덴자 / 腾势)",
-      "type": "대형 럭셔리 전동 SUV",
-      "timeline": "2026년 07월 출시예정",
-      "priceLocal": "¥450,000 RMB",
-      "priceKRW": "약 9,060만 원",
-      "batterySpec": "108 kWh 2세대 Blade Battery (LFP)",
-      "cellMaker": "FinDreams (BYD 자회사)",
-      "packMaker": "FinDreams Battery (BYD 자체)",
-      "qcPerformance": "3.5C Peak (최대 300kW) | SOC 10% → 80% (약 15분)",
-      "rangePerformance": "CLTC 710km 주행거리 / e3 기술 기반 트라이모터(Tri-Motor) 710kW 독립 구동 제어",
-      "overview": "BYD 덴자 브랜드의 플래그십 대형 전기 SUV로 rear-wheel 독립 조향 및 럭셔리 6인승 독립 리무진 시트 적용.",
-      "adMessage": "Luxury Tech Flagship - e3 Tri-Motor & 710km Range",
-      "dimensions": "5,258mm × 2,030mm × 1,830mm / WB: 3,125mm",
-      "powertrain": "Tri-Motor AWD (합산 최고출력 710kW / 965ps, 최대토크 1,150Nm)",
-      "packInfo": "e-Platform 3.0 Evo 기반 CTB 전용 팩",
-      "cellInfo": "2세대 High Safety LFP Blade Cell",
-      "chargingSafety": "듀얼 건(Dual Gun) 동시 급속 충전 지원 및 차체 일체형 배터리 빔",
-      "trim": "Z9S Ultra Tri-Motor AWD",
-      "topSpeed": "240 km/h",
-      "zeroToHundred": "3.4 sec",
-      "maxOutput": "710 kW (965 ps)",
-      "maxChargePower": "300 kW",
-      "packVoltage": "800V e3 Architecture",
-      "packType": "CTB 2nd-Gen Blade Pack",
-      "cellType": "Prismatic Blade LFP",
-      "coolingMethod": "Direct Liquid Refrigerant Cooling",
-      "packCapacityAh": "-",
-      "packDimensions": "-",
-      "packWeight": "-",
-      "packMinusCellWeight": "-",
-      "cellToPackWeightRatio": "-",
-      "packEnergyDensity": "150 Wh/kg",
-      "cellConfiguration": "-",
-      "cellEnergy": "-",
-      "cellCapacityAh": "-",
-      "cellComposition": "LiFePO4 (LFP)",
-      "cellDimensionsMeasured": "-",
-      "cellWeightMeasured": "-",
-      "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-19",
-      "cellMakerCheckedAt": "2026-09-17"
-    },
-    {
       "id": "gotion_ctb_heavy_truck_ev_2026",
       "selected": true,
       "releaseDate": "2026-05-15",
@@ -14254,15 +14630,15 @@
       "packInfo": "MEB 플랫폼 모듈러 차체 하부 스틸 하우징",
       "cellInfo": "CATL High-Density NCM 811 Prismatic Cell",
       "chargingSafety": "하부 바디 임팩트 프레임 및 능동 제어식 열관리 유닛",
-      "trim": "Endurance Long Range RWD",
-      "topSpeed": "180km/h",
+      "trim": "VZ",
+      "topSpeed": "180 km/h",
       "zeroToHundred": "6.8초",
-      "maxOutput": "210kW / 286ps",
-      "maxChargePower": "135kW",
+      "maxOutput": "210 kW (286 ps)",
+      "maxChargePower": "135 kW",
       "packVoltage": "400V",
-      "packType": "MEB Modular Pack",
-      "cellType": "각형 (Prismatic)",
-      "coolingMethod": "하동식 냉각 플레이트 (Bottom Cooling Plate)",
+      "packType": "MEB Battery Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
       "packCapacityAh": "-",
       "packDimensions": "-",
       "packWeight": "493 kg",
@@ -14276,7 +14652,7 @@
       "cellDimensionsMeasured": "-",
       "cellWeightMeasured": "-",
       "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-10"
+      "specLastCheckedAt": "2026-12-16"
     },
     {
       "id": "faw_vw_jetta_m6_ev_taxi",
@@ -14514,6 +14890,53 @@
       "cellMakerCheckedAt": "2026-11-15"
     },
     {
+      "id": "opel_frontera_electric",
+      "selected": true,
+      "releaseDate": "2026-05-12",
+      "name": "Opel Frontera Electric (오펠 프론테라 일렉트릭 SUV)",
+      "brand": "Opel / Stellantis (오펠 / 스텔란티스)",
+      "type": "준중형 전동 SUV",
+      "timeline": "2026년 07월 출시",
+      "priceLocal": "€29,000 EUR",
+      "priceKRW": "약 4,260만 원",
+      "batterySpec": "54.0 kWh LFP Battery Pack",
+      "cellMaker": "ACC (Automotive Cells Company) (에이씨씨)",
+      "packMaker": "Stellantis (스텔란티스)",
+      "qcPerformance": "2.2C Peak (최대 100kW) | SOC 20% → 80% (약 26분)",
+      "rangePerformance": "WLTP 400km (롱레인지 트림) / 113kW 전륜 모터, 실용적인 각진 디자인과 460L 라게지 용량 확보",
+      "overview": "오펠 크로스랜드 후속으로 출시된 실용적인 패밀리형 소형/준중형 SUV로, 박스형 차체 구조와 LFP 배터리를 적용해 합리적 가격 달성.",
+      "adMessage": "Robust Outdoor Freedom - Electric Frontera",
+      "dimensions": "4,380mm × 1,795mm × 1,635mm / WB: 2,670mm",
+      "powertrain": "Single Front Motor FWD (최고출력 113kW / 156ps, 최대토크 260Nm)",
+      "packInfo": "스텔란티스 콤팩트 플랫폼 모듈러 팩",
+      "cellInfo": "고안전성 LFP 셀",
+      "chargingSafety": "충전 제어기 이상 실시간 단단 및 화재 예방 격리재",
+      "trim": "Long Range",
+      "topSpeed": "143 km/h",
+      "zeroToHundred": "11.0초",
+      "maxOutput": "113 kW (156 ps)",
+      "maxChargePower": "100 kW",
+      "packVoltage": "400V",
+      "packType": "Smart Car LFP Pack",
+      "cellType": "Prismatic LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "hyundai_ioniq_1_urban_ev",
       "selected": true,
       "releaseDate": "2026-05-10",
@@ -14747,6 +15170,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-11-19",
       "cellMakerCheckedAt": "2026-09-17"
+    },
+    {
+      "id": "hyundai_casper_ev_eu_long",
+      "selected": true,
+      "releaseDate": "2026-04-28",
+      "name": "Hyundai Casper Electric Long Range Europe Spec (현대 캐스퍼 일렉트릭 롱레인지 유럽형)",
+      "brand": "Hyundai (현대자동차)",
+      "type": "소형 전동 CUV",
+      "timeline": "2026년 05월 출시",
+      "priceLocal": "€25,000 EUR",
+      "priceKRW": "약 3,670만 원",
+      "batterySpec": "49.0 kWh NCM Battery Pack",
+      "cellMaker": "HL-GreenPower / LG Energy Solution (HL그린파워 / LG에너지솔루션)",
+      "packMaker": "Hyundai Mobis (현대모비스)",
+      "qcPerformance": "2.4C Peak (최대 120kW) | SOC 10% → 80% (약 30분)",
+      "rangePerformance": "WLTP 355km / 85kW 전륜 싱글모터, V2L 및 페달 오조작 방지 장치(PMSA) 탑재 도심형 크로스오버",
+      "overview": "유럽 시장에 휠베이스를 180mm 확장해 진출한 캐스퍼 일렉트릭(현지명 Inster)의 49kWh 롱레인지 사양.",
+      "adMessage": "Compact Size, Immense Versatility",
+      "dimensions": "3,825mm × 1,610mm × 1,575mm / WB: 2,580mm",
+      "powertrain": "Single Motor FWD (최고출력 84.5kW / 115ps, 최대토크 147Nm)",
+      "packInfo": "배터리 케이스 하부 스틸 보강 프레임",
+      "cellInfo": "NCM 622 삼원계 파우치 셀",
+      "chargingSafety": "BMS 3단계 모니터링 및 저온 시 충전속도 사전 최적화 기능",
+      "trim": "Long Range Europe Spec",
+      "topSpeed": "150 km/h",
+      "zeroToHundred": "10.6초",
+      "maxOutput": "84.5 kW (115 ps)",
+      "maxChargePower": "120 kW",
+      "packVoltage": "400V",
+      "packType": "NCM Battery Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "byd_seal_05_ev_2026",
@@ -16251,6 +16721,53 @@
       "cellMakerCheckedAt": "2026-12-12"
     },
     {
+      "id": "porsche_taycan_gts_2026",
+      "selected": true,
+      "releaseDate": "2026-04-05",
+      "name": "Porsche Taycan GTS 2026 (포르쉐 타이칸 GTS 2026)",
+      "brand": "Porsche (포르쉐)",
+      "type": "고성능 전동 스포츠 세단",
+      "timeline": "2026년 06월 출시 예정",
+      "priceLocal": "€147,700 EUR",
+      "priceKRW": "약 2억 1,700만 원",
+      "batterySpec": "105.0 kWh Performance Battery Plus (NCM)",
+      "cellMaker": "LG Energy Solution (LG에너지솔루션)",
+      "packMaker": "Porsche (포르쉐 자체)",
+      "qcPerformance": "3.1C Peak (최대 320kW) | SOC 10% → 80% (약 18분)",
+      "rangePerformance": "WLTP 628km / 듀얼모터 AWD 최고출력 515kW (700ps), 오버보스트 가속 0-100km/h 3.3초",
+      "overview": "타이칸 부분변경 라인업의 스포츠 감성을 극대화한 GTS 트림으로, 320kW 초고속 충전과 능동형 에어 서스펜션을 표준 탑재.",
+      "adMessage": "Pure Athletic Soul - Electrified",
+      "dimensions": "4,963mm × 1,966mm × 1,381mm / WB: 2,900mm",
+      "powertrain": "Dual-Motor AWD (최고출력 515kW / 700ps, 최대토크 850Nm)",
+      "packInfo": "800V 구조 하부 알루미늄 프레임 팩",
+      "cellInfo": "고출력 NCM 파우치 셀",
+      "chargingSafety": "액티브 열관리 및 서킷 주행 고온 모니터링 시스템",
+      "trim": "GTS",
+      "topSpeed": "250 km/h",
+      "zeroToHundred": "3.3초",
+      "maxOutput": "515 kW (700 ps)",
+      "maxChargePower": "320 kW",
+      "packVoltage": "800V",
+      "packType": "Performance Battery Plus",
+      "cellType": "Pouch NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "kia_ev6_gtline_2026",
       "selected": true,
       "releaseDate": "2026-03-28",
@@ -17236,6 +17753,53 @@
       "cellMakerCheckedAt": "2026-11-09"
     },
     {
+      "id": "byd_qin_plus_ev_2027_rwd",
+      "selected": true,
+      "releaseDate": "2026-03-18",
+      "name": "비야디 2027 친 플러스 EV 후륜구동 (BYD 2027 Qin Plus EV RWD)",
+      "brand": "BYD (비야디)",
+      "type": "준중형 전동 세단",
+      "timeline": "2026년 03월 출시",
+      "priceLocal": "¥105,800 RMB",
+      "priceKRW": "약 2,130만 원",
+      "batterySpec": "57.6 kWh 2세대 Blade Battery (LFP)",
+      "cellMaker": "FinDreams Battery (바이디 핀드림스)",
+      "packMaker": "FinDreams Battery (바이디 핀드림스)",
+      "qcPerformance": "2.5C Peak (최대 130kW) | SOC 10% → 80% (약 20분)",
+      "rangePerformance": "CLTC 505km / 후륜구동(RWD) 150kW 모터 전환, e-Platform 3.0 Evo 기반 $15,000 이하 엔트리급 승용 세단",
+      "overview": "기존 전륜구동에서 후륜구동으로 파워트레인을 전면 개편하고 차세대 800V 모터 시스템을 장착해 주행 성능과 충전속도를 획기적으로 올린 3세대 친 플러스 EV.",
+      "adMessage": "High-Efficiency RWD Compact EV under $15K",
+      "dimensions": "4,785mm × 1,837mm × 1,495mm / WB: 2,718mm",
+      "powertrain": "Single Rear Motor RWD (최고출력 150kW / 204ps, 최대토크 310Nm)",
+      "packInfo": "CTB (Cell-to-Body) 고강성 블레이드 팩",
+      "cellInfo": "2세대 안전 강화 LFP Blade Cell",
+      "chargingSafety": "못 관통 시험 통과 안전 셀 및 실시간 셀 전압 균형 제어",
+      "trim": "RWD 505km",
+      "topSpeed": "160 km/h",
+      "zeroToHundred": "7.5초",
+      "maxOutput": "150 kW (204 ps)",
+      "maxChargePower": "130 kW",
+      "packVoltage": "400V",
+      "packType": "2세대 Blade Battery Pack (CTP)",
+      "cellType": "Blade LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "gwm_wey_lanshan_semi_solid",
       "selected": true,
       "releaseDate": "2026-03-18",
@@ -17633,15 +18197,15 @@
       "packInfo": "E-GMP 표준 400V 고효율 NCM 배터리 팩",
       "cellInfo": "LG에너지솔루션 파우치형 NCM 셀",
       "chargingSafety": "현대차그룹 배터리 관리 시스템(BMS) 실시간 진단",
-      "trim": "Long Range European Edition",
+      "trim": "European Edition",
       "topSpeed": "170 km/h",
-      "zeroToHundred": "7.4s",
+      "zeroToHundred": "7.4초",
       "maxOutput": "150 kW (204 ps)",
       "maxChargePower": "150 kW",
       "packVoltage": "400V",
-      "packType": "E-GMP Pack",
-      "cellType": "Pouch NCM",
-      "coolingMethod": "Liquid Cooling",
+      "packType": "E-GMP 400V Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
       "packCapacityAh": "-",
       "packDimensions": "-",
       "packWeight": "-",
@@ -17655,7 +18219,7 @@
       "cellDimensionsMeasured": "-",
       "cellWeightMeasured": "-",
       "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-10",
+      "specLastCheckedAt": "2026-12-16",
       "cellMakerCheckedAt": "2026-10-24"
     },
     {
@@ -18667,15 +19231,15 @@
       "packInfo": "기가캐스팅 일체형 하부 프레임 결합 초슬림 배터리 팩",
       "cellInfo": "PPES 고밀도 각형 리튬이온 셀",
       "chargingSafety": "토요타 다중 배터리 안심 보호 인프라 및 전압 제어 모듈",
-      "trim": "DIRECT4 Production Edition",
+      "trim": "Production Edition",
       "topSpeed": "220 km/h",
-      "zeroToHundred": "3.8s",
+      "zeroToHundred": "3.8초",
       "maxOutput": "360 kW (490 ps)",
       "maxChargePower": "230 kW",
       "packVoltage": "800V",
-      "packType": "Next-Gen Gigacasting Integrated Pack",
+      "packType": "Next-Gen Prismatic Battery Pack",
       "cellType": "Prismatic NMC",
-      "coolingMethod": "Liquid Cooling",
+      "coolingMethod": "Liquid Cooling (수냉식)",
       "packCapacityAh": "-",
       "packDimensions": "-",
       "packWeight": "-",
@@ -18689,7 +19253,7 @@
       "cellDimensionsMeasured": "-",
       "cellWeightMeasured": "-",
       "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-10",
+      "specLastCheckedAt": "2026-12-16",
       "cellMakerCheckedAt": "2026-10-24"
     },
     {
@@ -19351,6 +19915,53 @@
       "cellMakerCheckedAt": "2026-12-09"
     },
     {
+      "id": "citroen_ec3_aircross",
+      "selected": true,
+      "releaseDate": "2026-02-10",
+      "name": "Citroën ë-C3 Aircross (시트로엥 ë-C3 에어크로스 EV)",
+      "brand": "Citroën / Stellantis (시트로엥 / 스텔란티스)",
+      "type": "소형 전동 7인승 CUV",
+      "timeline": "2026년 04월 출시",
+      "priceLocal": "€27,400 EUR",
+      "priceKRW": "약 4,030만 원",
+      "batterySpec": "44.0 kWh LFP Battery Pack",
+      "cellMaker": "SVOLT (에스볼트)",
+      "packMaker": "Stellantis (스텔란티스)",
+      "qcPerformance": "2.3C Peak (최대 100kW) | SOC 20% → 80% (약 26분)",
+      "rangePerformance": "WLTP 300km / 83kW 전륜 싱글모터, 최고속도 145km/h, 가성비 위주의 유럽 도심형 7인승 소형 SUV",
+      "overview": "스텔란티스 Smart Car 플랫폼 기반의 엔트리급 LFP 전동 CUV로, 소형 차급 최초 3열 7인승 시트 옵션 제공.",
+      "adMessage": "Accessible Electric Mobility for Families",
+      "dimensions": "4,390mm × 1,790mm × 1,660mm / WB: 2,670mm",
+      "powertrain": "Single Electric Motor FWD (최고출력 83kW / 113ps)",
+      "packInfo": "스마트카 플랫폼 알루미늄 보호 팩",
+      "cellInfo": "저비용 고안전 LFP 각형 셀",
+      "chargingSafety": "열폭주 방지 셀 격리 시스템 및 저온 사전 예열 열관리",
+      "trim": "Standard Range 7-seater",
+      "topSpeed": "145 km/h",
+      "zeroToHundred": "11.7초",
+      "maxOutput": "83 kW (113 ps)",
+      "maxChargePower": "100 kW",
+      "packVoltage": "400V",
+      "packType": "Smart Car LFP Battery Pack",
+      "cellType": "Prismatic LFP",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "cadillac_escalade_iql",
       "selected": true,
       "releaseDate": "2026-02-10",
@@ -19822,6 +20433,53 @@
       "cellMakerCheckedAt": "2026-11-05"
     },
     {
+      "id": "audi_a6_etron_avant_perf",
+      "selected": true,
+      "releaseDate": "2026-01-22",
+      "name": "Audi A6 e-tron Avant Performance (아우디 A6 이트론 아반트 퍼포먼스)",
+      "brand": "Audi (아우디)",
+      "type": "준대형 전동 스테이션 왜건",
+      "timeline": "2026년 04월 출시 예정",
+      "priceLocal": "€77,500 EUR",
+      "priceKRW": "약 1억 1,400만 원",
+      "batterySpec": "100.0 kWh PPE NCM Battery Pack (실사용 94.9kWh)",
+      "cellMaker": "CATL (닝더시대)",
+      "packMaker": "Audi / Porsche PPE (아우디 / 포르쉐 PPE)",
+      "qcPerformance": "2.7C Peak (최대 270kW) | SOC 10% → 80% (약 21분)",
+      "rangePerformance": "WLTP 720km / 800V PPE 플랫폼 280kW 후륜 싱글모터, 0-100km/h 5.4초, 초저공기저항 계수 Cd 0.24 달성",
+      "overview": "PPE(Premium Platform Electric) 기반 아우디 플래그십 왜건형 EV로 800V 고전압 시스템과 압도적 항속거리 제공.",
+      "adMessage": "Vorsprung durch Technik - A6 Avant e-tron",
+      "dimensions": "4,928mm × 1,923mm × 1,487mm / WB: 2,950mm",
+      "powertrain": "Single Permanent Magnet Synchronous Motor RWD (최고출력 280kW / 381ps, 최대토크 565Nm)",
+      "packInfo": "800V PPE 일체형 언더바디 팩",
+      "cellInfo": "고전압 NCM 811 각형 셀",
+      "chargingSafety": "뱅크 충전 기술(400V 기기 연결 시 팩 분할 충전) 및 실시간 가열/냉각 열관리",
+      "trim": "Performance RWD",
+      "topSpeed": "210 km/h",
+      "zeroToHundred": "5.4초",
+      "maxOutput": "280 kW (381 ps)",
+      "maxChargePower": "270 kW",
+      "packVoltage": "800V",
+      "packType": "PPE Modular Battery Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
+    },
+    {
       "id": "audi_q6l_etron_rwd_china",
       "selected": true,
       "releaseDate": "2026-01-20",
@@ -19937,15 +20595,15 @@
       "packInfo": "SVOLT 고밀도 LFP 단결정 차세대 팩",
       "cellInfo": "SVOLT Short Blade LFP Cell",
       "chargingSafety": "다중 열차단 에어로겔 패드 및 IP69K 방수 방진 인증",
-      "trim": "Shooting Brake AWD",
+      "trim": "Shooting Brake",
       "topSpeed": "180 km/h",
-      "zeroToHundred": "4.3s",
+      "zeroToHundred": "4.3초",
       "maxOutput": "300 kW (408 ps)",
       "maxChargePower": "220 kW",
-      "packVoltage": "400V",
-      "packType": "CTP Pack",
+      "packVoltage": "800V",
+      "packType": "Short-Blade LFP Pack",
       "cellType": "Prismatic LFP",
-      "coolingMethod": "Liquid Cooling",
+      "coolingMethod": "Liquid Cooling (수냉식)",
       "packCapacityAh": "-",
       "packDimensions": "-",
       "packWeight": "-",
@@ -19959,7 +20617,7 @@
       "cellDimensionsMeasured": "-",
       "cellWeightMeasured": "-",
       "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-10",
+      "specLastCheckedAt": "2026-12-16",
       "cellMakerCheckedAt": "2026-11-10"
     },
     {
@@ -20313,15 +20971,15 @@
       "packInfo": "800V 초고속 충전 대응 고강성 통합 배터리 팩",
       "cellInfo": "CATL 차세대 고출력 Qilin NMC 셀",
       "chargingSafety": "액체 자켓 직접 냉각 시스템 및 능동 열 제어",
-      "trim": "quattro Sportback",
+      "trim": "quattro AWD",
       "topSpeed": "210 km/h",
-      "zeroToHundred": "3.6s",
+      "zeroToHundred": "3.6초",
       "maxOutput": "380 kW (517 ps)",
       "maxChargePower": "300 kW",
       "packVoltage": "800V",
-      "packType": "ADP Integrated Pack",
+      "packType": "SAIC ADP 800V Pack",
       "cellType": "Prismatic NMC",
-      "coolingMethod": "Liquid Cooling",
+      "coolingMethod": "Liquid Cooling (수냉식)",
       "packCapacityAh": "-",
       "packDimensions": "-",
       "packWeight": "-",
@@ -20335,7 +20993,7 @@
       "cellDimensionsMeasured": "-",
       "cellWeightMeasured": "-",
       "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-10",
+      "specLastCheckedAt": "2026-12-16",
       "cellMakerCheckedAt": "2026-10-24"
     },
     {
@@ -20806,6 +21464,53 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-12-12",
       "cellMakerCheckedAt": "2026-12-12"
+    },
+    {
+      "id": "buick_electra_e7_korea",
+      "selected": true,
+      "releaseDate": "2026-01-15",
+      "name": "Buick Electra E7 Korea Spec (뷰익 일렉트라 E7 한국 출시형)",
+      "brand": "Buick / SAIC-GM (뷰익 / 상하이-GM)",
+      "type": "중형 전동 SUV",
+      "timeline": "2026년 03월 출시 예정",
+      "priceLocal": "₩54,000,000 KRW",
+      "priceKRW": "약 5,400만 원",
+      "batterySpec": "79.7 kWh Ultium NCM Battery",
+      "cellMaker": "SAIC-CATL (상하이-CATL)",
+      "packMaker": "SAIC-GM (상하이-GM 자체)",
+      "qcPerformance": "2.2C Peak (최대 160kW) | SOC 10% → 80% (약 25분)",
+      "rangePerformance": "EPA 480km / CLTC 620km (싱글모터 FWD 180kW/245ps, 400V 고속 충전 및 한국 주행환경 특화 서스펜션 튜닝)",
+      "overview": "SAIC-GM이 중국 연구개발 거점에서 주도하여 개발한 얼티엄 플랫폼 기반 중형 CUV로, 한국 시장을 시작으로 글로벌 해외 수출을 전격 개시.",
+      "adMessage": "Buick Global EV Expansion - Electra E7",
+      "dimensions": "4,850mm × 1,905mm × 1,680mm / WB: 2,954mm",
+      "powertrain": "Single Motor FWD (최고출력 180kW / 245ps, 최대토크 330Nm)",
+      "packInfo": "얼티엄 모듈러 하부 보호 팩",
+      "cellInfo": "고에너지밀도 NCM 파우치 셀",
+      "chargingSafety": "모듈 단위 열폭주 방지 격리막 및 실시간 BMS 셀 감지 시스템",
+      "trim": "Single Motor FWD",
+      "topSpeed": "180 km/h",
+      "zeroToHundred": "7.9초",
+      "maxOutput": "180 kW (245 ps)",
+      "maxChargePower": "160 kW",
+      "packVoltage": "400V",
+      "packType": "Ultium Battery Pack",
+      "cellType": "Prismatic NCM",
+      "coolingMethod": "Liquid Cooling (수냉식)",
+      "packCapacityAh": "-",
+      "packDimensions": "-",
+      "packWeight": "-",
+      "packMinusCellWeight": "-",
+      "cellToPackWeightRatio": "-",
+      "packEnergyDensity": "-",
+      "cellConfiguration": "-",
+      "cellEnergy": "-",
+      "cellCapacityAh": "-",
+      "cellComposition": "-",
+      "cellDimensionsMeasured": "-",
+      "cellWeightMeasured": "-",
+      "cellEnergyDensity": "-",
+      "specLastCheckedAt": "2026-12-16",
+      "cellMakerCheckedAt": "2026-12-16"
     },
     {
       "id": "byd_ti7_uk_7seater_2026",
@@ -22779,200 +23484,12 @@
       "cellEnergyDensity": "-",
       "specLastCheckedAt": "2026-12-13",
       "cellMakerCheckedAt": "2026-10-23"
-    },
-    {
-      "id": "geely_xingyuan_ev_2026",
-      "selected": true,
-      "releaseDate": "2025-11-15",
-      "name": "吉利 星愿 (Geely Xingyuan Compact EV)",
-      "brand": "Geely (지리자동차 / 吉利)",
-      "type": "소형 전동 해치백",
-      "timeline": "2025년 12월 출시",
-      "priceLocal": "¥69,800 RMB",
-      "priceKRW": "약 1,350만 원",
-      "batterySpec": "40.16 kWh LFP Short Blade Battery",
-      "cellMaker": "CATL (닝더시대)",
-      "packMaker": "Geely Viridi (지리 비리디)",
-      "qcPerformance": "2.2C Peak (최대 85kW) | SOC 10% → 80% (약 21분)",
-      "rangePerformance": "CLTC EV 410km 주행 가능, 최고출력 85kW 싱글모터 전륜구동",
-      "overview": "지리자동차의 도심형 콤팩트 전기 해치백으로 최신 단시공 LFP 셀을 적용해 안전성을 높인 모델.",
-      "adMessage": "Geely Short Blade Battery Tech - Compact & Safe EV",
-      "dimensions": "4,135mm × 1,805mm × 1,570mm / WB: 2,650mm",
-      "powertrain": "Single Motor FWD (최고출력 85kW / 116ps, 최대토크 150Nm)",
-      "packInfo": "CTP 모듈리스 LFP 차세대 단시공 배터리 팩",
-      "cellInfo": "High-Safety LFP Short Blade Cell",
-      "chargingSafety": "지리 차세대 열제어 시스템 및 IP68 등급 방수방진",
-      "trim": "싱글모터 FWD",
-      "topSpeed": "140 km/h",
-      "zeroToHundred": "9.5초",
-      "maxOutput": "85 kW (116 ps)",
-      "maxChargePower": "85 kW",
-      "packVoltage": "400V",
-      "packType": "CTP (Short Blade Pack)",
-      "cellType": "숏블레이드 (Short Blade LFP)",
-      "coolingMethod": "수랭식 (Liquid Cooling)",
-      "packCapacityAh": "-",
-      "packDimensions": "-",
-      "packWeight": "-",
-      "packMinusCellWeight": "-",
-      "cellToPackWeightRatio": "-",
-      "packEnergyDensity": "-",
-      "cellConfiguration": "-",
-      "cellEnergy": "-",
-      "cellCapacityAh": "-",
-      "cellComposition": "LFP",
-      "cellDimensionsMeasured": "-",
-      "cellWeightMeasured": "-",
-      "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-12-05",
-      "cellMakerCheckedAt": "2026-10-20"
-    },
-    {
-      "id": "polestar_4_long_range_2026",
-      "selected": true,
-      "releaseDate": "2025-11-15",
-      "name": "Polestar 4 Long Range Single Motor LCI 2026 (폴스타 4 롱레인지)",
-      "brand": "Polestar (폴스타)",
-      "type": "중형 전동 쿠페 SUV",
-      "timeline": "2026년 01월 글로벌 출하",
-      "priceLocal": "$56,300 USD",
-      "priceKRW": "약 7,680만 원",
-      "batterySpec": "100.0 kWh NCM Battery",
-      "cellMaker": "CATL (닝더시대)",
-      "packMaker": "VREMT (지리 파워트레인)",
-      "qcPerformance": "2.8C Peak (최대 200kW) | SOC 10% → 80% (약 26분)",
-      "rangePerformance": "WLTP 620km / 후륜 싱글모터 200kW (272ps) 및 리어 윈도우리스 쿠페 스타일",
-      "overview": "리어 글래스를 제거하고 카메라 미러 시스템을 적용한 스웨디시 프리미엄 전기 쿠페 SUV.",
-      "adMessage": "Design-Led Innovation - Pure Electric Performance Coupe",
-      "dimensions": "4,839mm × 1,935mm × 1,544mm / WB: 2,999mm",
-      "powertrain": "Single Motor RWD (최고출력 200kW / 272ps, 최대토크 343Nm)",
-      "packInfo": "SEA 플랫폼 기반 하부 보강 배터리 하우징",
-      "cellInfo": "CATL NCM High Density Cell",
-      "chargingSafety": "다중 격벽 단열 구조 및 유럽 NCAP 최고 안전 등급 설계",
-      "trim": "Long Range Single Motor LCI",
-      "topSpeed": "200 km/h",
-      "zeroToHundred": "7.1초",
-      "maxOutput": "200 kW (272 ps)",
-      "maxChargePower": "200 kW",
-      "packVoltage": "400 V",
-      "packType": "SEA Structural Pack",
-      "cellType": "Prismatic NCM",
-      "coolingMethod": "Liquid Cooling",
-      "packCapacityAh": "-",
-      "packDimensions": "-",
-      "packWeight": "-",
-      "packMinusCellWeight": "-",
-      "cellToPackWeightRatio": "-",
-      "packEnergyDensity": "-",
-      "cellConfiguration": "-",
-      "cellEnergy": "-",
-      "cellCapacityAh": "-",
-      "cellComposition": "NCM",
-      "cellDimensionsMeasured": "-",
-      "cellWeightMeasured": "-",
-      "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-22",
-      "cellMakerCheckedAt": "2026-10-16"
-    },
-    {
-      "id": "kia_ev4_sedan_us",
-      "selected": true,
-      "releaseDate": "2025-11-15",
-      "name": "Kia EV4 Sedan (기아 EV4 북미형 세단)",
-      "brand": "Kia (기아)",
-      "type": "준중형 전동 세단",
-      "timeline": "2026년 03월 출시",
-      "priceLocal": "$38,500 USD",
-      "priceKRW": "약 5,310만 원",
-      "batterySpec": "81.4 kWh NCM 삼원계 배터리",
-      "cellMaker": "HLIB (현대-LG에너지솔루션 인도네시아)",
-      "packMaker": "Hyundai Mobis (현대모비스)",
-      "qcPerformance": "2.8C Peak (최대 150kW) | SOC 10% → 80% (약 31분)",
-      "rangePerformance": "EPA 기준 305마일(약 490km) / 전륜구동 싱글모터 150kW(204ps) 최고출력 및 V2L 외부 전력 공급 지원",
-      "overview": "E-GMP 플랫폼 기반 초슬림 에어로 세단 디자인을 채택하여 고효율 롱레인지 공기저항계수 0.23Cd를 달성한 도심 및 장거리 겸용 세단.",
-      "adMessage": "Design Driven Efficiency - All-Electric Kia EV4",
-      "dimensions": "4,720mm × 1,840mm × 1,490mm / WB: 2,820mm",
-      "powertrain": "Single Motor FWD (최고출력 150kW / 204ps, 최대토크 283Nm)",
-      "packInfo": "E-GMP 표준 400V 고밀도 알루미늄 하우징 모듈형 패키지",
-      "cellInfo": "NCM 811 파우치형 고에너지밀도 셀",
-      "chargingSafety": "배터리 온열 관리 및 급속 충전 시 열폭주 전지 차단 시스템 적용",
-      "trim": "US Spec Sedan",
-      "topSpeed": "170 km/h",
-      "zeroToHundred": "7.5초",
-      "maxOutput": "150 kW (204 ps)",
-      "maxChargePower": "150 kW",
-      "packVoltage": "400V",
-      "packType": "Pack",
-      "cellType": "Pouch",
-      "coolingMethod": "Liquid cooling",
-      "packCapacityAh": "-",
-      "packDimensions": "-",
-      "packWeight": "-",
-      "packMinusCellWeight": "-",
-      "cellToPackWeightRatio": "-",
-      "packEnergyDensity": "-",
-      "cellConfiguration": "-",
-      "cellEnergy": "-",
-      "cellCapacityAh": "-",
-      "cellComposition": "NCM",
-      "cellDimensionsMeasured": "-",
-      "cellWeightMeasured": "-",
-      "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-12",
-      "cellMakerCheckedAt": "2026-10-25"
-    },
-    {
-      "id": "audi_audi_e_sportback",
-      "selected": true,
-      "releaseDate": "2025-11-08",
-      "name": "AUDI E Concept Production (아우디 E 브랜드 스포트백)",
-      "brand": "Audi (아우디 / SAIC-Audi)",
-      "type": "준대형 전동 스포트백",
-      "timeline": "2026년 04월 출시예정",
-      "priceLocal": "¥320,000 RMB",
-      "priceKRW": "약 6,400만 원",
-      "batterySpec": "100 kWh NCM 삼원계 배터리",
-      "cellMaker": "CATL (닝더시대)",
-      "packMaker": "SAIC-VW Battery (상하이폭스바겐 배터리)",
-      "qcPerformance": "4.0C Peak (최대 300kW) | SOC 10% → 80% (약 15분)",
-      "rangePerformance": "CLTC 700km (800V 전압 시스템, 듀얼모터 570kW AWD, 0-100km/h 3.6초 초고속 주행 성능)",
-      "overview": "아우디와 SAIC의 차세대 영문 대문자 'AUDI' 브랜드 전용 플랫폼 기반 전기 스포트백으로 800V 고전압 시스템 적용.",
-      "adMessage": "The Next Era of Premium Electric Mobility in China",
-      "dimensions": "4,870mm × 1,990mm × 1,460mm / WB: 2,950mm",
-      "powertrain": "Dual Motor quattro AWD (최고출력 570kW / 775ps, 최대토크 800Nm)",
-      "packInfo": "800V CTP (Cell-to-Pack) 초박형 통합 배터리 팩",
-      "cellInfo": "CATL High-Energy Density NCM Prismatic Cell",
-      "chargingSafety": "액티브 열화상 감지 및 IP69K 방수방진 구조",
-      "trim": "Concept Production Edition",
-      "topSpeed": "230 km/h",
-      "zeroToHundred": "3.6s",
-      "maxOutput": "570 kW (775 ps)",
-      "maxChargePower": "300 kW",
-      "packVoltage": "800 V",
-      "packType": "ADP Integrated High-Voltage Pack",
-      "cellType": "Prismatic",
-      "coolingMethod": "Liquid Cooling",
-      "packCapacityAh": "-",
-      "packDimensions": "-",
-      "packWeight": "-",
-      "packMinusCellWeight": "-",
-      "cellToPackWeightRatio": "-",
-      "packEnergyDensity": "-",
-      "cellConfiguration": "-",
-      "cellEnergy": "-",
-      "cellCapacityAh": "-",
-      "cellComposition": "NCM",
-      "cellDimensionsMeasured": "-",
-      "cellWeightMeasured": "-",
-      "cellEnergyDensity": "-",
-      "specLastCheckedAt": "2026-11-15",
-      "cellMakerCheckedAt": "2026-10-27"
     }
   ],
   "news": [
     {
       "title": "‘전고체전지의 난제를 한 번에’… 서울대 강기석 교수팀, 고체전해질 신소재 개발 - 뉴스미터",
-      "summary": "서울대 강기석 교수 연구팀이 전고체전지의 난제를 해결할 수 있는 신규 고체전해질 소재를 개발했습니다.",
+      "summary": "서울대 강기석 교수 연구팀이 전고체전지의 열화 및 계면 저항 난제를 해결할 수 있는 새로운 고체전해질 신소재를 개발했습니다.",
       "source": "뉴스미터",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mV2EwRzdUOElSM2FuZ2o0TTY4Znc4Y1VSaGJSQmUxQ2V6cUJnZm1TMmxnWmdoSlFleHFINzNEQzlwZHQwQWdvRE85Q3pQd1Nw?oc=5",
@@ -22980,13 +23497,130 @@
       "id": 1
     },
     {
+      "title": "KAIST, 첫 충전 전 구리 표면 제어로 전기차 배터리 수명 연장 - 에너지프로슈머",
+      "summary": "KAIST 연구진이 첫 충전 전 구리 집전체 표면을 제어하는 기술을 개발하여 리튬 배터리의 수명을 효과적으로 연장하는 데 성공했습니다.",
+      "source": "에너지프로슈머",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tQnRseWk5VmNTSjB2bDFKcGFoUHpSS3ZnYU9Db3U3ZnhZODUyYU9vaDlYa2RJSXNWR3d1Y2JhdUlCZjR4bURMXzBiX20?oc=5",
+      "linkType": "rss",
+      "id": 2
+    },
+    {
+      "title": "유압기기서 전기차 방열로 확장…미래 로봇·에너지 다각화 ‘날개’ - 국제신문",
+      "summary": "기존 유압기기 사업에서 전기차 열관리 및 방열 기술로 사업 영역을 확장하여 로봇과 미래 에너지 산업 분야의 다각화를 추진하고 있습니다.",
+      "source": "국제신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2pvS0E2YXdMaXA3aEswZTBUSU5nWVR2NEpLUG5sSFBQNzVJWlRwTTd0RVQySjFiemNTSEtPQ3JLTE1HSTNjTEptSVRlWFZCSkpvcGVyV05FYlBiakwtWlp1MERCV0szd2hNV1RlMXpzcUh5UWtMazlLSEpCQ0RKZlFtaGZmbmQzWGFsQUdmTzdsYmhVcWN3ag?oc=5",
+      "linkType": "rss",
+      "id": 3
+    },
+    {
+      "title": "수원대-MPI 공동연구팀 아우디 본사서 전기차 배터리 이상 예측 AI 기술 소개.. 한국 스타트업 유일 'MINDS & MAKERS 2026' 선정 - 베리타스알파",
+      "summary": "수원대와 MPI 공동연구팀이 아우디 본사에서 전기차 배터리의 이상을 사전에 예측하는 AI 기술을 선보이며 글로벌 혁신 기술 프로그램에 선정됐습니다.",
+      "source": "베리타스알파",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51TlpOVFA2VFdtWmoxZ1p5cWtvcVc5UmRQaXBDazZ6NXFlMXdacG5VRk5rNU55Q3pLeHNaR2NHZFp4TXZLZl94OWxHVkZfNGdBdlB1OWpkLW5nZ044eFQtWUlzR0VCUFZUbzJzZw?oc=5",
+      "linkType": "rss",
+      "id": 4
+    },
+    {
+      "title": "\"충돌 후 60분간 배터리 화재 없어야\" 중국, 전기차 안전기준 강화 추진 - 다나와 자동차",
+      "summary": "중국 정부가 전기차 충돌 사고 후 60분간 배터리 화재가 발생하지 않아야 하는 등 강화된 전기차 배터리 안전기준 도입을 추진합니다.",
+      "source": "다나와 자동차",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PSm5hd1dycGxXbmUzaHhEZXAtZnNwU3Z4S0hIakw3cDJxUzZSRGtKUXE5bE5ST0sxQlppSkZsUi15dmZDenZmaG1seGYzV3hFSVE?oc=5",
+      "linkType": "rss",
+      "id": 5
+    },
+    {
+      "title": "美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설 - 전자신문",
+      "summary": "SES AI가 고성능 드론용 배터리 사업을 본격화하기 위해 충주 공장의 생산 능력을 300만 셀 규모로 대폭 증설합니다.",
+      "source": "전자신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JWTQ4OE5vY1R0NmFlQnB0MDZybk1EVVNUblROUXpTNUJ4WTBhajFDMEltcG5LSktMWFJwbGp4YmpLYU4yaWZkV0JKLUVWQQ?oc=5",
+      "linkType": "rss",
+      "id": 6
+    },
+    {
+      "title": "삼성SDI, 헝가리 공장 증설 2028년 가동…LFP 배터리 병행 생산 - 한국신용신문",
+      "summary": "삼성SDI가 헝가리 공장 증설을 완료하고 2028년부터 기존 배터리와 함께 LFP(리튬인산철) 배터리를 병행 생산할 계획입니다.",
+      "source": "한국신용신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84U0sxUXNTbEVlQVNlMFFiSDFRXzZ6bElRcGw5NXd1MUVrYkxtX2NVRVVCamdiNU5xZ1hCTDVIMGVVUGhLQS1nOXlFUHlxcFJZQ3BrVnBXY1pqV1ZlaHgzNHhaX3NVN2FocUJn?oc=5",
+      "linkType": "rss",
+      "id": 7
+    },
+    {
+      "title": "경상국립대학교 성재경 교수팀, 전고체전지 초기 충·방전 기술 개발…에너지 성능 5.2% 향상 - 한국강사신문",
+      "summary": "경상국립대 성재경 교수팀이 전고체전지의 초기 충·방전 특성을 개선하는 기술을 개발하여 에너지 성능을 5.2% 향상시켰습니다.",
+      "source": "한국강사신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTmxzcGNNbU54ejhLVXB0MmlwMkdqWEtWVVVoNlZmR2ZWRmlrVnEyTWl6eXVQOHlfcURBdnZMRzdtSEtUTmpLQ1BBckFsVU43X2VEQnFwRWR1RTg3d1FUWTdsS0dNMzZLWjUzLU96OG0?oc=5",
+      "linkType": "rss",
+      "id": 8
+    },
+    {
+      "title": "﻿중고 전기차 배터리 ‘건강도 90%’는 누가 증명하나 ﻿[박지민의 중국과 미래] - IT조선",
+      "summary": "중고 전기차 시장의 성장에 따라 배터리의 잔존 수명 및 건강도(SOH)를 정확히 진단하고 인증하는 기술과 검증 체계의 중요성이 대두되고 있습니다.",
+      "source": "IT조선",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sUVBUZTZVTDIxM2JwMEliR1pmdXRrMTYzS3VFTVN6R0tzRHpYaTIyOFBNMWktTHNjWlV5NTA0NktUZUZZNC1QLWQ5TDNTd1R5eWcwSF9lV1FIRFlTZnVnRWFVR21NQVEwd3E2dlNlSmPSAXRBVV95cUxOeV94RjdYc3FLRzg1alVrOG1rWGdCb1B2ZEFidmR4N1pSZEtsYjRqSmEtN1hzVy1jWFFoSUVQUFl5Ukt6NFJOTWwxcTFWdVNWLUwzNVAxQ1hyQjl0V1JBZk83c255X2kwTjBaU2ZWcDh5a29oaA?oc=5",
+      "linkType": "rss",
+      "id": 9
+    },
+    {
+      "title": "앱에서 버튼 한 번 눌렀더니…99초만에 완충 배터리가 ‘쏙’ [르포] - 서울경제",
+      "summary": "앱 조작으로 99초 만에 전기차의 방전된 배터리를 완충 배터리로 자동 교체해 주는 배터리 스와핑 기술 및 실증 현장이 공개됐습니다.",
+      "source": "서울경제",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96blNOendVQlYteHliOXF5d2pZdDl4RUV4cUgyc1BnX0J5ZjVsa0RacTZEcnlxNUJrZ1dFMWdGRG5WczN4bVdHampzX01GMGI5b0HSAVNBVV95cUxNc1VoalR3V3NrenpvWVZibGhkYjhMenU1TmhXaDVtRjN6OTlXUm56WVhhdlgtbVZDWFAyRGs2U0RMaC14MmVuZmJsV2psNXBBQTVNVQ?oc=5",
+      "linkType": "rss",
+      "id": 10
+    },
+    {
+      "title": "한기대·생기원, 배터리 화재 위험 낮추고 성능 높인 ‘젤 전해질’ 개발 - 문화일보",
+      "summary": "한국기술교육대와 한국생산기술연구원 공동 연구팀이 배터리 화재 위험을 크게 낮추면서도 리튬 이온 전도도를 높인 신개념 젤 전해질을 개발했습니다.",
+      "source": "문화일보",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jb1RITzd6Q2QyQ3pKTkhUU3F5eVFKcW5ldE9vRzJ6VFludjd5aG95c1ZCVlU3V3V2WGxPZFR3dVZSV3hBQUlfc0FqVktxMEda?oc=5",
+      "linkType": "rss",
+      "id": 11
+    },
+    {
+      "title": "하동소방서, 리튬이온 배터리팩 열폭주 특성 재현실험 - FPN-소방방재신문",
+      "summary": "하동소방서가 리튬이온 배터리팩의 열폭주 특성을 정확히 분석하고 효율적으로 진압하기 위한 재현 실험을 실시했습니다.",
+      "source": "FPN-소방방재신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfeWxhSjZ2aEw2TF9aOENTU2xfN2QtaC03QnVNeG42X2tzelhaQS1ubEdlbVRJRzFRSTVmNkJMWVRNMUhCM0E?oc=5",
+      "linkType": "rss",
+      "id": 12
+    },
+    {
+      "title": "좁은 공간에서도 배터리 열폭주 즉각 차단…서울소방, 맞춤형 소화수조 전격 도입 - 한국안전뉴스",
+      "summary": "서울소방이 좁은 공간에서도 전동킥보드 등 소형 리튬배터리의 열폭주를 즉각 차단할 수 있는 맞춤형 소화수조를 개발해 보급합니다.",
+      "source": "한국안전뉴스",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYm94eEtsdjlMbWstcUJ1Ty1WNldac1N5OWZESnZaZXhxc2dIUlV4UFpGc0gza3ltN2ZkWnphSl9Cd1AwQ3k5bnE1SzY0cWZZaWtHbklfX211Nng5?oc=5",
+      "linkType": "rss",
+      "id": 13
+    },
+    {
+      "title": "한국환경공단, 포항에 LFP배터리 재활용 실증센터 착공 - 철강금속신문",
+      "summary": "한국환경공단이 포항에 연간 600톤 규모의 폐LFP배터리에서 리튬 등 유용한 자원을 회수하는 LFP 배터리 재활용 기술개발 실증센터를 착공했습니다.",
+      "source": "철강금속신문",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zV2ZYNUJuNmFnM3QzWWI3YTRTRVBtdTh2QXFQRnlqOF8xbHowOTBDVWdEYWpJNWFjT19VeFUzWVgxaElKVE1jNkRYbG9jWGlYRTFuU0JBUlZLVWlHTzhTUTNyMndoZ0huMEE?oc=5",
+      "linkType": "rss",
+      "id": 14
+    },
+    {
       "title": "GM 'LG엔솔 협업' LMR 배터리 내구성 높일 기술 확보, 중국 전기차 업체들과 가격 경쟁 강화 - 비즈니스포스트",
-      "summary": "GM이 LG에너지솔루션과의 협업을 통해 LMR(망간 리치) 배터리의 내구성을 향상시키는 기술을 확보하며 가격 경쟁력을 강화했습니다.",
+      "summary": "GM과 LG에너지솔루션이 협업하여 가격 경쟁력이 뛰어나고 내구성을 개선한 LMR(망간 리치) 배터리 기술을 확보했습니다.",
       "source": "비즈니스포스트",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhSWE9EZW5LakZBQnBjS0l6UHJUU2VCemxKVmFFbFNpVXVPQjIteHF4dks0SG1XVndiVTl5Q0NvcF9fMm8tQmJvejYxNGl4aW9hS2I3U0tfWFR3R3BLV21FX3F5NnhLbEpyLXlxNk54c1k?oc=5",
       "linkType": "rss",
-      "id": 2
+      "id": 15
     },
     {
       "title": "SK에코플랜트, 中 폐배터리 재활용공장 준공… - 매일경제 마켓",
@@ -22995,7 +23629,7 @@
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83NjZpMDdmMlFFdktoU19qanNjY2t0d2E5RlR4QW9kY2JnX3NPd25rOHBOODdEeDlLVk5FMDI2R3FnQThibEI1aFVpa2c4OVVq?oc=5",
       "linkType": "rss",
-      "id": 3
+      "id": 16
     },
     {
       "title": "'물 뿌리면 17분, 담그면 2분'…전기자전거 배터리 화재 잡는다 - 이데일리",
@@ -23004,7 +23638,7 @@
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTNJc2t1UGlZX0NSenNBVVZLNi1rb0tzZnJOZnRZVzc0dDV5ZmItWHFMV3RrOGlwaUo5LXd3YjBtc0l6S21aSHFERFZzQmxvSU14NnBOcXRVU2dlRW9mY3hvMG0zMG9Fa0hhczhOaG5GUGFEWWVHTnRkejk3OWdoMA?oc=5",
       "linkType": "rss",
-      "id": 4
+      "id": 17
     },
     {
       "title": "한국기술교육대·한국생산기술연구원, 불 안 붙고 성능은 높인 차세대 ‘젤 배터리 전해질’ 개발 - 브릿지경제",
@@ -23013,7 +23647,7 @@
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcFhZdW1YN2pmcUltQmsyazhHWndVcTBOZnQtWjdYWXN4b1ZZZW1vLXl5TFBqSk05aUpfX3RKMnpabXhIbkRXZ3BXWTRpVUxvVnZCME9ScUhxZw?oc=5",
       "linkType": "rss",
-      "id": 5
+      "id": 18
     },
     {
       "title": "서울시 소방재난본부, 전국 최초로 리튬이온배터리 화재 대응 위한 맞춤형 소화수조 개발 - 시사일보",
@@ -23022,7 +23656,7 @@
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWTlrdm96eHFPbjYxcHhad3lkdE1kRXFndmk2VW5RZUhIN1duYW16QTQzUm1jd1d4SGxVNXM5bHg3OTdiZGJ6SHpnZnI?oc=5",
       "linkType": "rss",
-      "id": 6
+      "id": 19
     },
     {
       "title": "전기버스 겨울철 예열, 운행 배터리 남기는 출발 준비 - 비건뉴스",
@@ -23031,145 +23665,28 @@
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhUnYzdUVtQVh4c2QyOHZ6dVhXMjdoWjNMZE1GUi1KTGdTdHppZVU2ZktVYVAwTXVoTmFjMkRyb1d5Y1ZueWQ0UGVwelFzSzNGU2hnNmhxcEllQXo5MEZYV0ZpZFBjUQ?oc=5",
       "linkType": "rss",
-      "id": 7
-    },
-    {
-      "title": "리튬이온 '이어달리기'로 배터리 성능 개선…확산 능력 28.4% 향상 - 티제이비",
-      "summary": "리튬이온의 확산 능력을 28.4% 향상시켜 배터리 성능을 대폭 개선하는 메커니즘이 구현되었습니다.",
-      "source": "티제이비",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3bjVhQlY4c2pHaUowZWZhbVlDSU9mUThXTUVtVVp1eE1rb2VyclJKSGhfQWxBQkdQSlVhZC1rNXUzTzhXcXoyTjFkWnRnaEdWMW5XQmZIckdKVS15b2J0SFNB?oc=5",
-      "linkType": "rss",
-      "id": 8
-    },
-    {
-      "title": "아이씨에이치, 휴머노이드 전고체 배터리 '셀 탄성기능소재' 사업 본격화 - 머니투데이",
-      "summary": "아이씨에이치가 휴머노이드 및 전고체 배터리에 적용 가능한 셀 탄성기능소재 사업을 본격화합니다.",
-      "source": "머니투데이",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZ2Y0bGRrcUMxMTF4NENMZmlkM0p5ZTkwbm5wLVQ4TTFncXN1aVcwR28wVlNCTG45VXdPbHVZcUFjWkY2endTMTRfSUpQNDBGanJ4TmZJdHJmN1R1dXBTQzM2SHhHeUps0gFuQVVfeXFMTlJCV3F6WVJneUlHNmc2bFNHZG5ROTR0T3ZSMi01VEhDWFVIaFhuZVc5X3pjczVtV1c5VFgtRFBmQnRUbl9UUDBjYUpPLUJnNVJUZ2JNUmp2N2RsRjZRTFVJdzk3c195MjE1LXZTRkE?oc=5",
-      "linkType": "rss",
-      "id": 9
-    },
-    {
-      "title": "KAIST, 전기차 배터리 구리 표면 보호...장수명 차세대 배터리 설계 기준 제시 - 전자신문",
-      "summary": "KAIST 연구진이 첫 충전 전 구리 집전체 표면을 보호해 무음극 배터리의 수명을 연장하고 용량을 높이는 차세대 배터리 설계 원리를 규명했습니다.",
-      "source": "전자신문",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YVGFjR005Vzd5Umk4VjdkcFZhOTZaTjFwRl9PRTI0NU5TMUdWWHF6V0Fjd2FnMmp3UFIwanJZbGNjczdSNGpxU1hEWXlZQQ?oc=5",
-      "linkType": "rss",
-      "id": 10
-    },
-    {
-      "title": "전기차 화재 초기 대응 강화… 아산시시설관리공단, 바닥 분사형 자동소화설비 첫 도입 - 충청메트로",
-      "summary": "아산시시설관리공단이 전기차 하부 배터리 화재의 초기 진압을 위해 바닥 분사형 자동소화설비를 새로 도입했습니다.",
-      "source": "충청메트로",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zREhHZ01KbGtQai1vdWVNQ0NQWDNsdmMzNWF2SVNTRDVZSkdkY0FvcWZnaHNod2t5REtack9GRkgweG02cUoxSFllcVNzN3VBNkhGZFFad3c4V1BtY0sycThKVF80LWlNclJF?oc=5",
-      "linkType": "rss",
-      "id": 11
-    },
-    {
-      "title": "전해질 회수 농축액 시장 2035년 전망: 재활용 의무화와 전기차 배터리 폐기물이 성장 견인 - 뉴스 및 통계 - IndexBox",
-      "summary": "전기차 배터리 폐기물 증가와 주요국의 리사이클링 의무화 정책 시행에 따라 전해질 회수 및 농축 기술 시장의 성장이 전망됩니다.",
-      "source": "IndexBox",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ2drY2k4ZFVCcWlibGE0M2psNmI0RUlGaGpReVVmeEk5cFJiNEpkQ3lwMVFGQ0NLcGYtN1BaTjQxeW5kYWxTbElEYXdVSm96ZGtHcjlJVmJaVHZocnhmZUlMeWptcFFfcGRGTXBCZ3lmVjRfbl9LRVpQd0lCS3Y2SWtEWFNZZmpVeG15b3JmZGtkRWw4N1R4aWR3eHZjTFd0cGJ2NXZIOV9FclJ1MkV4bGx2ejlLendxSFVnTUVleC1LOC11a25qUGRJRUxkdnhYQU9hMUNHMUswS1lWRlU4QVp3ZFlkcHlaNXRRSWFiaXBsd21Nem95eg?oc=5",
-      "linkType": "rss",
-      "id": 12
-    },
-    {
-      "title": "LG화학, 전기차 소재 기술 컨퍼런스 개최 - 디일렉",
-      "summary": "LG화학이 고객사와 함께 전기차를 직접 분해하며 경량화 등 차세대 전기차 소재 기술 해법을 모색하는 컨퍼런스를 개최했습니다.",
-      "source": "디일렉",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQVNnMVZmTldNR2tWRC1mbzZ2amhZZ0c2LXhmT3k5RW1mUlBkQTk0aEZDc2xXY01kOVdwQmdpTWFfaDFrTnd4dWdNRjFCNG1RWkd5TG5pRmFUa1lHbEdJdGhQSlZCdw?oc=5",
-      "linkType": "rss",
-      "id": 13
-    },
-    {
-      "title": "“전기차 화재 피해 줄인다” TS, 전기차 배터리 화재 감지․경고․조기 진압 절차 시연 - 영남신문",
-      "summary": "한국교통안전공단이 전기차 배터리의 열폭주 및 화재 이상 감지, 경고, 조기 진압 프로세스를 실제 차량을 통해 실증 검증했습니다.",
-      "source": "영남신문",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Pd18tMnZscXM0emY0bk84Z25RYmVOOUtTcUdhemdHVlJHYmkzVFotelRGZm5EY3JxWVRaenpRdlVhenB6Zm1lRFc0b0E4QzRwTTdCSDBUWE1XelpCWHliYnpfTEYtcm43bGtWaURB?oc=5",
-      "linkType": "rss",
-      "id": 14
-    },
-    {
-      "title": "배터리 오래 쓰려면 ‘속 알갱이 모양’ 바꿔라 - ESG비즈니스리뷰",
-      "summary": "배터리 수명과 성능을 향상시키기 위해 내부 입자 형상을 제어하고 최적화하는 연구 및 기술이 소개되었습니다.",
-      "source": "ESG비즈니스리뷰",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQWhvM05fbDYwSEdjREk1bDllSWRqSVduVHJNdmFsazZ1MTdQel8wazNGQlNqRnVJOFNTaUc1RVZaYWYzWFhzZDVudXNUeFdnSUdpZGE1aTlnSGpVSEJiREFXdUNYc2J1ZS1HUEMyZlZtLW8?oc=5",
-      "linkType": "rss",
-      "id": 15
-    },
-    {
-      "title": "새로운 중국산 전기차 배터리 기술은 수류탄의 충격에도 견딜 수 있다. - Vietnam.vn",
-      "summary": "외부 충격과 기계적 손상 및 화재 위험성을 극대화된 내구성으로 극복한 중국의 신규 배터리 안전 기술이 공개되었습니다.",
-      "source": "Vietnam.vn",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUENDVDJBbTlsdXk2eW5NbFpaYU9KWHJsd21iYjBVNDI1TTgxWGg3ampKZVpyaUwzZkdMUGx0VkdaRVdnYWhvelhkV01HRnVpZWliOElBOVZNZ2ZXUEc3bGh1YzREd3lxTzEwbXBKY1ZqX0poVGRDcDVqMXc2dEsyVjFMdVlwRGRYZ0xfSHlRLWpWaldfeTdmYnB3REgxZTAyczYwTmNOVENvd2lM?oc=5",
-      "linkType": "rss",
-      "id": 16
-    },
-    {
-      "title": "폐배터리서 리튬 뽑으면 ‘제조업’ 인정한다… 막혔던 기업 투자 풀리나 - Chosunbiz",
-      "summary": "폐배터리 리사이클링 공정을 통한 리튬 추출이 공식 제조업으로 인정받아 폐배터리 재활용 산업 전반의 투자와 규제 해소가 기대됩니다.",
-      "source": "Chosunbiz",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUxT1NYMUw2TVN3QkJ5blFpTk9tWl9YMDVxVlBDdHVUN1VZdi1vR2RVM05sbDlKcGJTbjh1VG1FbVFkdE5CUlpBb1l4dHAySlgwRWJjbXNoMmxRZHVQWk5USldJNTBtLTlxUHlWYzBwYXB1R2poaGJEM3h6UzdNWHU0MmbSAZgBQVVfeXFMT212Rko0elNEN08zWHdnemlxaWNhcFBqZ1VYLU1rVXEwU3Q2d2FDU0tNVE96SGk1Y203bFY4NHhPNjdMU3pieUM1ZlhFT0xkbWJFemVKNVR2MUROWEtnMUhJMGpZSFZoUnpObWJEN1YzNDFabXY1Y3BudUg2X1dBYmFTc2owNTBuY192NVZZc0dvSGN0N3ZEYUg?oc=5",
-      "linkType": "rss",
-      "id": 17
-    },
-    {
-      "title": "포항시, 철강 부산물로 리튬인산철 배터리 전극재 개발 추진 - 경북일보",
-      "summary": "철강 공정에서 발생하는 부산물을 재활용하여 리튬인산철(LFP) 배터리용 전극재를 개발하는 프로젝트가 추진됩니다.",
-      "source": "경북일보",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSDd2NHVLMWNBcUduZEMzS09WbEtjczFoa1NIWkVJRmlKa1ZlZG1Jb0tXT2xwbk9RR0VmbFlXc21FclNsa2dRbVhpNVh3c2JjTVdRYUtxSFZvd3pPa1Zvd05WUkl4aF91dm9ERGN0UQ?oc=5",
-      "linkType": "rss",
-      "id": 18
-    },
-    {
-      "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불 - 더구루",
-      "summary": "EU가 폐배터리 및 재활용 원료의 비OECD 국가 수출 금지를 추진하면서 글로벌 폐배터리 공급망과 소재 회수 시장에 변화가 예상됩니다.",
-      "source": "더구루",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5",
-      "linkType": "rss",
-      "id": 19
-    },
-    {
-      "title": "에이스웍스, 전기차 BMS 검증 기술 ‘국가핵심기술’ 판정 - autoelectronics.co.kr",
-      "summary": "에이스웍스가 개발한 전기차 배터리 관리 시스템(BMS)의 기능 안전성 및 소프트웨어 검증 기술이 국가핵심기술로 최종 지정되었습니다.",
-      "source": "autoelectronics.co.kr",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waHMzY3BRWGM5OFJIWkN1OVN1OHpnaTdOaE1hMFFGdXREQU9BdXZjdHVoV0NmRENxZGxCTDFyeld1dEJUanpWb2FLeTVZQkt4TmtFZk81RmZOWHNQVFZGeF9uWTRLMlZWdUlaNjFETEVSWFN4?oc=5",
-      "linkType": "rss",
       "id": 20
     }
   ],
   "fx": {
-    "usdKrw": 1324.77,
-    "eurKrw": 1424.64,
-    "cnyKrw": 197.68,
-    "updatedAt": "2026-12-16T05:28:55.857439+09:00"
+    "usdKrw": 1340.71,
+    "eurKrw": 1442.03,
+    "cnyKrw": 199.89,
+    "updatedAt": "2026-12-16T21:35:08.378982+09:00"
   },
   "newsBriefing": {
     "keyTakeaways": [
-      "전고체, 젤 전해질, 무음극 및 입자 제어 등 차세대 배터리 수명과 안정성을 크게 향상시키는 기술적 혁신이 상용화 수준으로 가속화되고 있습니다.",
-      "EU의 폐배터리 수출 제한과 국내 리튬 추출업의 제조업 인정 등 법적·제도적 정비에 발맞추어 글로벌 재활용 및 리사이클링 생태계 구축이 본격화되고 있습니다.",
-      "소화수조, 바닥 분사형 자동소화설비, 맞춤형 BMS 검증 등 하부 및 내부 열폭주에 대응하기 위한 다각도의 화재 안전 진압 솔루션이 고도화되고 있습니다."
+      "차세대 전고체전지 및 젤 전해질 원천 기술 확보를 통해 배터리의 에너지 밀도와 안전성을 동시에 향상시키는 연구 성과가 잇따르고 있습니다.",
+      "글로벌 규제 강화와 안전 이슈에 대응하여 배터리 이상 예측 AI, 맞춤형 소화수조, 열폭주 진압 등 고도화된 안전 관리 및 소방 기술 도입이 활발합니다.",
+      "LFP·LMR 등 저비용 배터리 포트폴리오 다변화와 함께 폐배터리 재활용 실증, 배터리 교체(스와핑) 등 생태계 전반의 신사업 진출이 가속화되고 있습니다."
     ],
     "categories": [
       {
-        "name": "차세대 배터리 & 신소재 기술",
+        "name": "차세대 배터리 & 소재 연구",
         "items": [
           {
-            "headline": "전고체 고체전해질 신소재 개발",
-            "summary": "서울대 강기석 교수 연구팀이 기존 전고체전지의 성능 한계를 극복하고 상용화를 앞당길 수 있는 신규 고체전해질 소재 개발에 성공했습니다. 이 기술은 전고체전지의 높은 계면 저항과 출력을 동시에 개선하여 차세대 배터리 시장의 이정표가 될 전망입니다.",
+            "headline": "전고체 난제 해결 신소재",
+            "summary": "서울대 강기석 교수 연구팀이 전고체전지 상용화의 최대 걸림돌이었던 고체전해질의 열화 문제와 계면 저항 난제를 동충에 해결할 수 있는 신소재를 개발했습니다. 이 기술은 전고체 배터리의 수명과 충전 효율을 대폭 향상시켜 차세대 전기차 배터리 시장의 기술적 한계를 극복하는 데 기여할 것으로 기대됩니다.",
             "tags": [
               "#전고체전지",
               "#고체전해질",
@@ -23181,8 +23698,47 @@
             "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mV2EwRzdUOElSM2FuZ2o0TTY4Znc4Y1VSaGJSQmUxQ2V6cUJnZm1TMmxnWmdoSlFleHFINzNEQzlwZHQwQWdvRE85Q3pQd1Nw?oc=5"
           },
           {
-            "headline": "GM-LG엔솔 LMR 배터리 고도화",
-            "summary": "GM이 LG에너지솔루션과의 기술 협업을 통해 LMR(망간 리치) 배터리의 열화 방지 및 내구성 향상 기술을 확보했습니다. 가격 경쟁력이 뛰어난 LMR의 수명을 보장함으로써 중국산 저가 LFP 배터리에 대응하는 강력한 수단을 마련했습니다.",
+            "headline": "구리 집전체 표면 제어 기술",
+            "summary": "KAIST 연구진이 첫 충전 전 구리 집전체의 표면 상태를 정밀 제어하는 기술을 개발하여 리튬 배터리의 초기 효율을 높이고 수명을 크게 연장하는 데 성공했습니다. 복잡한 소재 변경 없이 제조 공정 개선을 통해 배터리 내구성을 높일 수 있어 상용화 가능성이 매우 높게 평가받고 있습니다.",
+            "tags": [
+              "#KAIST",
+              "#집전체",
+              "#수명연장",
+              "#리튬배터리"
+            ],
+            "source": "에너지프로슈머",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tQnRseWk5VmNTSjB2bDFKcGFoUHpSS3ZnYU9Db3U3ZnhZODUyYU9vaDlYa2RJSXNWR3d1Y2JhdUlCZjR4bURMXzBiX20?oc=5"
+          },
+          {
+            "headline": "전고체 초기 성능 5.2% 향상",
+            "summary": "경상국립대 성재경 교수 연구팀이 전고체전지의 초기 충·방전 특성을 화학적으로 개선하는 공정 기술을 개발하여 전체 에너지 성능을 5.2% 향상시켰습니다. 전고체 배터리의 초기 용량 손실을 최소화함으로써 고효율 차세대 배터리 양산에 중요한 기술적 토대를 마련했습니다.",
+            "tags": [
+              "#전고체전지",
+              "#경상국립대",
+              "#충방전효율",
+              "#에너지밀도"
+            ],
+            "source": "한국강사신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTmxzcGNNbU54ejhLVXB0MmlwMkdqWEtWVVVoNlZmR2ZWRmlrVnEyTWl6eXVQOHlfcURBdnZMRzdtSEtUTmpLQ1BBckFsVU43X2VEQnFwRWR1RTg3d1FUWTdsS0dNMzZLWjUzLU96OG0?oc=5"
+          },
+          {
+            "headline": "안전성 높인 젤 전해질 개발",
+            "summary": "한국기술교육대와 한국생산기술연구원 공동 연구팀이 화재 위험성을 획기적으로 낮추면서도 리튬 이온 전도도를 대폭 높인 신개념 젤 전해질 개발에 성공했습니다. 기존 액체 전해질의 가연성 문제와 고체 전해질의 낮은 전도도를 동시에 보완하여 안전한 배터리 구현이 가능해졌습니다.",
+            "tags": [
+              "#젤전해질",
+              "#한국기술교육대",
+              "#생산기술연구원",
+              "#난연배터리"
+            ],
+            "source": "문화일보",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jb1RITzd6Q2QyQ3pKTkhUU3F5eVFKcW5ldE9vRzJ6VFludjd5aG95c1ZCVlU3V3V2WGxPZFR3dVZSV3hBQUlfc0FqVktxMEda?oc=5"
+          },
+          {
+            "headline": "GM-LG엔솔 LMR 배터리 확보",
+            "summary": "GM과 LG에너지솔루션이 협력을 통해 망간 비중을 높여 가격 경쟁력을 확보하고 내구성을 대폭 개선한 LMR(망간 리치) 배터리 기술을 개발했습니다. 코발트 등 고가 원자재 의존도를 낮춰 가격을 낮춤으로써 급성장하는 중국산 저가 전기차와의 글로벌 가격 경쟁에서 우위를 점할 발판을 마련했습니다.",
             "tags": [
               "#GM",
               "#LG에너지솔루션",
@@ -23194,263 +23750,305 @@
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhSWE9EZW5LakZBQnBjS0l6UHJUU2VCemxKVmFFbFNpVXVPQjIteHF4dks0SG1XVndiVTl5Q0NvcF9fMm8tQmJvejYxNGl4aW9hS2I3U0tfWFR3R3BLV21FX3F5NnhLbEpyLXlxNk54c1k?oc=5"
           },
           {
-            "headline": "난연성 차세대 젤 전해질 개발",
-            "summary": "한국기술교육대와 한국생산기술연구원이 화재 위험성을 획기적으로 줄이면서도 리튬이온 확산성을 크게 높인 젤 배터리 전해질을 개발했습니다. 높은 안전성과 고출력 특성을 동시에 확보하여 화재에 민감한 차세대 모빌리티 적용이 기대됩니다.",
+            "headline": "고성능 차세대 젤 전해질",
+            "summary": "한국기술교육대와 생산기술연구원이 불이 붙지 않는 성질을 유지하면서도 리튬이온의 확산 성능을 극대화한 차세대 젤 배터리 전해질을 선보였습니다. 열폭주 위험을 근본적으로 차단할 수 있어 고유의 에너지 밀도를 유지한 채 안전성을 확보해야 하는 다양한 모빌리티 분야에 적용이 기대됩니다.",
             "tags": [
               "#젤전해질",
-              "#난연성",
-              "#한국생산기술연구원",
+              "#열폭주방지",
+              "#차세대배터리",
               "#배터리안전"
             ],
             "source": "브릿지경제",
             "date": "2026-12-15",
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcFhZdW1YN2pmcUltQmsyazhHWndVcTBOZnQtWjdYWXN4b1ZZZW1vLXl5TFBqSk05aUpfX3RKMnpabXhIbkRXZ3BXWTRpVUxvVnZCME9ScUhxZw?oc=5"
-          },
-          {
-            "headline": "리튬이온 확산 28% 향상 기술",
-            "summary": "배터리 내부 리튬이온의 이송 메커니즘을 제어하여 확산 능력을 28.4% 향상시키는 기술이 구현되었습니다. 고속 충·방전 조건에서도 효율 손실을 최소화하여 차세대 고성능 전기차 배터리의 핵심 원천 기술로 활용될 예정입니다.",
-            "tags": [
-              "#리튬이온",
-              "#확산효율",
-              "#고속충전",
-              "#배터리성능"
-            ],
-            "source": "티제이비",
-            "date": "2026-12-15",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3bjVhQlY4c2pHaUowZWZhbVlDSU9mUThXTUVtVVp1eE1rb2VyclJKSGhfQWxBQkdQSlVhZC1rNXUzTzhXcXoyTjFkWnRnaEdWMW5XQmZIckdKVS15b2J0SFNB?oc=5"
-          },
-          {
-            "headline": "휴머노이드 전고체 탄성소재 사업",
-            "summary": "아이씨에치가 휴머노이드 로봇 및 전고체 배터리 셀에 적용되는 탄성 기능 소재 사업에 본격 착수합니다. 외부 충격과 물리적 변형 완화를 가능하게 함으로써 차세대 배터리 패키징 및 로봇 부품 시장 내 입지를 크게 강화할 전망입니다.",
-            "tags": [
-              "#아이씨에치",
-              "#전고체배터리",
-              "#휴머노이드",
-              "#탄성소재"
-            ],
-            "source": "머니투데이",
-            "date": "2026-12-15",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZ2Y0bGRrcUMxMTF4NENMZmlkM0p5ZTkwbm5wLVQ4TTFncXN1aVcwR28wVlNCTG45VXdPbHVZcUFjWkY2endTMTRfSUpQNDBGanJ4TmZJdHJmN1R1dXBTQzM2SHhHeUps0gFuQVVfeXFMTlJCV3F6WVJneUlHNmc2bFNHZG5ROTR0T3ZSMi01VEhDWFVIaFhuZVc5X3pjczVtV1c5VFgtRFBmQnRUbl9UUDBjYUpPLUJnNVJUZ2JNUmp2N2RsRjZRTFVJdzk3c195MjE1LXZTRkE?oc=5"
-          },
-          {
-            "headline": "구리 표면 보호 기반 무음극 배터리",
-            "summary": "KAIST 연구진이 무음극 배터리의 첫 충전 시 발생하는 구리 집전체 표면 손상을 방지하는 원천 기술을 규명했습니다. 이는 무음극 배터리의 수명 연장과 용량 극대화를 가능하게 하여 고에너지밀도 차세대 배터리 설계를 대폭 앞당길 것입니다.",
-            "tags": [
-              "#KAIST",
-              "#무음극배터리",
-              "#구리집전체",
-              "#장수명"
-            ],
-            "source": "전자신문",
-            "date": "2026-12-14",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YVGFjR005Vzd5Umk4VjdkcFZhOTZaTjFwRl9PRTI0NU5TMUdWWHF6V0Fjd2FnMmp3UFIwanJZbGNjczdSNGpxU1hEWXlZQQ?oc=5"
-          },
-          {
-            "headline": "입자 형상 제어를 통한 배터리 수명 연장",
-            "summary": "배터리 양극재 내부의 입자 형상과 구조를 제어하여 구조적 안정성과 수명을 향상시키는 연구 결과가 나왔습니다. 알갱이 모양 최적화를 통해 반복 충·방전 시 발생하는 균열을 줄여 전지 장기 신뢰성 확보에 이바지할 수 있게 되었습니다.",
-            "tags": [
-              "#양극재",
-              "#입자제어",
-              "#배터리수명",
-              "#신뢰성"
-            ],
-            "source": "ESG비즈니스리뷰",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQWhvM05fbDYwSEdjREk1bDllSWRqSVduVHJNdmFsazZ1MTdQel8wazNGQlNqRnVJOFNTaUc1RVZaYWYzWFhzZDVudXNUeFdnSUdpZGE1aTlnSGpVSEJiREFXdUNYc2J1ZS1HUEMyZlZtLW8?oc=5"
           }
         ]
       },
       {
-        "name": "공급망·재활용 & 시장 정책",
+        "name": "기업 동향 & 신사업 확산",
         "items": [
           {
-            "headline": "SK에코, 中 폐배터리 재활용 공장 준공",
-            "summary": "SK에코플랜트가 세계 최대 전기차 시장인 중국 현지에 폐배터리 재활용 공장을 건설하고 준공식을 가졌습니다. 글로벌 거점을 지속 확장함으로써 순환경제 구축 및 배터리 주요 원자재 수급의 안정성을 제고할 것으로 평가됩니다.",
+            "headline": "방열 사업 확장 및 다각화",
+            "summary": "기존 유압기기 전문 기업이 전기차 방열 및 열관리 소재·부품 사업으로 영역을 확장하며 미래 로봇 및 에너지 다각화에 적극 나서고 있습니다. 전기차 배터리의 열관리 중요성이 커짐에 따라 전통 기계 부품사들이 배터리 주변장치 및 방열 솔루션 시장으로 신속히 진입하고 있는 추세를 보여줍니다.",
+            "tags": [
+              "#방열기술",
+              "#열관리",
+              "#사업다각화",
+              "#부품산업"
+            ],
+            "source": "국제신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2pvS0E2YXdMaXA3aEswZTBUSU5nWVR2NEpLUG5sSFBQNzVJWlRwTTd0RVQySjFiemNTSEtPQ3JLTE1HSTNjTEptSVRlWFZCSkpvcGVyV05FYlBiakwtWlp1MERCV0szd2hNV1RlMXpzcUh5UWtMazlLSEpCQ0RKZlFtaGZmbmQzWGFsQUdmTzdsYmhVcWN3ag?oc=5"
+          },
+          {
+            "headline": "SES AI 드론 배터리 증설",
+            "summary": "미국의 SES AI가 고성능 드론용 배터리 수요 급증에 대응하기 위해 한국 충주 공장의 생산 능력을 연간 300만 셀 규모로 대폭 증설합니다. 전기차를 넘어 UAM 및 도심형 드론 등 특수 목적용 고에너지밀도 배터리 양산 공급망을 공격적으로 확대하는 전략입니다.",
+            "tags": [
+              "#SESAI",
+              "#드론배터리",
+              "#충주공장",
+              "#공장증설"
+            ],
+            "source": "전자신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JWTQ4OE5vY1R0NmFlQnB0MDZybk1EVVNUblROUXpTNUJ4WTBhajFDMEltcG5LSktMWFJwbGp4YmpLYU4yaWZkV0JKLUVWQQ?oc=5"
+          },
+          {
+            "headline": "삼성SDI LFP 헝가리 생산",
+            "summary": "삼성SDI가 헝가리 공장의 라인 증설을 추진하여 2028년부터 프리미엄 배터리뿐만 아니라 LFP(리튬인산철) 배터리를 병행 생산할 계획을 확정했습니다. 유럽 시장의 저가 전기차 수요 증가에 발맞추어 제품 포트폴리오를 다변화하고 시장 점유율을 적극 방어하겠다는 취지입니다.",
+            "tags": [
+              "#삼성SDI",
+              "#헝가리공장",
+              "#LFP배터리",
+              "#포트폴리오"
+            ],
+            "source": "한국신용신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84U0sxUXNTbEVlQVNlMFFiSDFRXzZ6bElRcGw5NXd1MUVrYkxtX2NVRVVCamdiNU5xZ1hCTDVIMGVVUGhLQS1nOXlFUHlxcFJZQ3BrVnBXY1pqV1ZlaHgzNHhaX3NVN2FocUJn?oc=5"
+          },
+          {
+            "headline": "99초 배터리 스와핑 실증",
+            "summary": "모바일 앱 조작만으로 99초 만에 방전된 배터리를 완충 배터리로 자동 교체해 주는 배터리 스와핑(Swapping) 기술 및 실증 현장이 공개되었습니다. 긴 충전 시간 문제를 해결하고 전기차 이용 편의성을 극대화하여 상용차 및 도심 모빌리티 시장을 중심으로 빠르게 보급될 가능성을 보여줍니다.",
+            "tags": [
+              "#배터리스와핑",
+              "#배터리교체",
+              "#모빌리티",
+              "#충전인프라"
+            ],
+            "source": "서울경제",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96blNOendVQlYteHliOXF5d2pZdDl4RUV4cUgyc1BnX0J5ZjVsa0RacTZEcnlxNUJrZ1dFMWdGRG5WczN4bVdHampzX01GMGI5b0HSAVNBVV95cUxNc1VoalR3V3NrenpvWVZibGhkYjhMenU1TmhXaDVtRjN6OTlXUm56WVhhdlgtbVZDWFAyRGs2U0RMaC14MmVuZmJsV2psNXBBQTVNVQ?oc=5"
+          },
+          {
+            "headline": "포항 LFP 재활용 센터 착공",
+            "summary": "한국환경공단이 경북 포항에 연간 600톤 규모의 폐LFP배터리에서 리튬 등 핵심 자원을 추출·회수하는 재활용 실증센터를 착공했습니다. 상대적으로 경제성이 낮다고 평가받던 LFP 배터리의 자원 순환 체계를 구축하고 관련 기술을 내재화하는 중요한 계기가 될 전망입니다.",
+            "tags": [
+              "#LFP재활용",
+              "#한국환경공단",
+              "#포항실증센터",
+              "#자원순환"
+            ],
+            "source": "철강금속신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zV2ZYNUJuNmFnM3QzWWI3YTRTRVBtdTh2QXFQRnlqOF8xbHowOTBDVWdEYWpJNWFjT19VeFUzWVgxaElKVE1jNkRYbG9jWGlYRTFuU0JBUlZLVWlHTzhTUTNyMndoZ0huMEE?oc=5"
+          },
+          {
+            "headline": "SK에코 中 폐배터리 공장 준공",
+            "summary": "SK에코플랜트가 세계 최대 전기차 시장인 중국 현지에 폐배터리 재활용 공장을 성공적으로 준공하고 본격 가동에 들어갔습니다. 리사이클링 네트워크 확장을 통해 블랙파우더 등 핵심 원자재의 안정적 확보와 글로벌 폐배터리 벨류체인 선점에 박차를 가하고 있습니다.",
             "tags": [
               "#SK에코플랜트",
-              "#폐배터리",
+              "#폐배터리재활용",
               "#중국공장",
               "#리사이클링"
             ],
             "source": "매일경제 마켓",
             "date": "2026-12-15",
             "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83NjZpMDdmMlFFdktoU19qanNjY2t0d2E5RlR4QW9kY2JnX3NPd25rOHBOODdEeDlLVk5FMDI2R3FnQThibEI1aFVpa2c4OVVq?oc=5"
-          },
-          {
-            "headline": "전해질 회수·농축 시장 2035년 고성장",
-            "summary": "주요국의 배터리 리사이클링 의무화와 폐배터리 누적 방출량 증가에 따라 전해질 회수 및 농축 기술 시장이 급성장할 전망입니다. 그동안 버려지던 전해질의 회수가 자원 재활용과 환경 규제 대응의 필수 요소로 떠오르고 있습니다.",
-            "tags": [
-              "#전해질회수",
-              "#폐배터리",
-              "#리사이클링",
-              "#시장전망"
-            ],
-            "source": "IndexBox",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ2drY2k4ZFVCcWlibGE0M2psNmI0RUlGaGpReVVmeEk5cFJiNEpkQ3lwMVFGQ0NLcGYtN1BaTjQxeW5kYWxTbElEYXdVSm96ZGtHcjlJVmJaVHZocnhmZUlMeWptcFFfcGRGTXBCZ3lmVjRfbl9LRVpQd0lCS3Y2SWtEWFNZZmpVeG15b3JmZGtkRWw4N1R4aWR3eHZjTFd0cGJ2NXZIOV9FclJ1MkV4bGx2ejlLendxSFVnTUVleC1LOC11a25qUGRJRUxkdnhYQU9hMUNHMUswS1lWRlU4QVp3ZFlkcHlaNXRRSWFiaXBsd21Nem95eg?oc=5"
-          },
-          {
-            "headline": "LG화학 전기차 차세대 소재 컨퍼런스",
-            "summary": "LG화학이 주요 고객사를 초청해 전기차 해체 분석 및 경량화 기술을 공유하는 소재 컨퍼런스를 진행했습니다. 차량 경량화 소재부터 차세대 전동화 부품용 화학 소재까지 최적의 솔루션을 다각도로 제시하며 시장 확대를 도모합니다.",
-            "tags": [
-              "#LG화학",
-              "#전기차소재",
-              "#경량화",
-              "#기술컨퍼런스"
-            ],
-            "source": "디일렉",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQVNnMVZmTldNR2tWRC1mbzZ2amhZZ0c2LXhmT3k5RW1mUlBkQTk0aEZDc2xXY01kOVdwQmdpTWFfaDFrTnd4dWdNRjFCNG1RWkd5TG5pRmFUa1lHbEdJdGhQSlZCdw?oc=5"
-          },
-          {
-            "headline": "폐배터리 리튬 추출업, 제조업 인정",
-            "summary": "정부가 폐배터리 재활용 공정을 통한 리튬 추출 행위를 공식 제조업으로 인정하며 법적 규제를 크게 완화했습니다. 이로 인해 입지 및 투자 제약에 묶여 있던 관련 기업들의 대규모 투자가 가속화될 수 있는 발판이 마련되었습니다.",
-            "tags": [
-              "#폐배터리",
-              "#리튬추출",
-              "#제조업인정",
-              "#규제완화"
-            ],
-            "source": "Chosunbiz",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUxT1NYMUw2TVN3QkJ5blFpTk9tWl9YMDVxVlBDdHVUN1VZdi1vR2RVM05sbDlKcGJTbjh1VG1FbVFkdE5CUlpBb1l4dHAySlgwRWJjbXNoMmxRZHVQWk5USldJNTBtLTlxUHlWYzBwYXB1R2poaGJEM3h6UzdNWHU0MmbSAZgBQVVfeXFMT212Rko0elNEN08zWHdnemlxaWNhcFBqZ1VYLU1rVXEwU3Q2d2FDU0tNVE96SGk1Y203bFY4NHhPNjdMU3pieUM1ZlhFT0xkbWJFemVKNVR2MUROWEtnMUhJMGpZSFZoUnpObWJEN1YzNDFabXY1Y3BudUg2X1dBYmFTc2owNTBuY192NVZZc0dvSGN0N3ZEYUg?oc=5"
-          },
-          {
-            "headline": "철강 부산물 활용 LFP 전극재 개발",
-            "summary": "포항시가 제철 공정에서 발생하는 제강 슬래그 등 철강 부산물을 순환 이용해 LFP 배터리용 전극재를 개발합니다. 친환경 자원 재활용과 가격 경쟁력 제고라는 두 마리 토끼를 동시에 잡는 업사이클링 모델로 기대를 모읍니다.",
-            "tags": [
-              "#포항시",
-              "#LFP배터리",
-              "#철강부산물",
-              "#전극재"
-            ],
-            "source": "경북일보",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSDd2NHVLMWNBcUduZEMzS09WbEtjczFoa1NIWkVJRmlKa1ZlZG1Jb0tXT2xwbk9RR0VmbFlXc21FclNsa2dRbVhpNVh3c2JjTVdRYUtxSFZvd3pPa1Zvd05WUkl4aF91dm9ERGN0UQ?oc=5"
-          },
-          {
-            "headline": "EU 폐배터리 비OECD 수출 금지",
-            "summary": "EU가 폐배터리 및 역내 재활용 원료의 비OECD 국가 수출을 전면 금지하는 규제를 추진합니다. 공급망 안보 확보 및 희토류 통제 정책에 대응하기 위한 조치로 역내 자원 선순환 생태계의 중요성이 더욱 커지고 있습니다.",
-            "tags": [
-              "#EU",
-              "#폐배터리",
-              "#수출금지",
-              "#공급망안보"
-            ],
-            "source": "더구루",
-            "date": "2026-12-12",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5"
           }
         ]
       },
       {
-        "name": "안전성·BMS & 화재 대응",
+        "name": "안전성, 소방 & 진단 관리",
         "items": [
           {
-            "headline": "전기자전거 침수식 화재 진화 기술",
-            "summary": "전기자전거 소형 배터리 화재 시 전용 수조에 침수시켜 2분 만에 열폭주를 진화하는 기술적 검증이 이루어졌습니다. 살수 방식보다 압도적으로 빠른 진압 방식을 제시하여 마이크로 모빌리티 화재 안전 대책에 크게 기여할 것입니다.",
+            "headline": "배터리 이상 예측 AI 공개",
+            "summary": "수원대와 MPI 공동연구팀이 아우디 본사에서 전기차 배터리의 미세한 이상 징후를 사전에 예측하는 AI 진단 소프트웨어를 성공적으로 발표했습니다. 한국 스타트업 유일의 글로벌 기술 프로그램 선정 사례로, 소프트웨어 기반 배터리 관리(BMS) 분야의 높은 기술력을 입증했습니다.",
+            "tags": [
+              "#배터리AI",
+              "#이상예측",
+              "#BMS",
+              "#아우디"
+            ],
+            "source": "베리타스알파",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51TlpOVFA2VFdtWmoxZ1p5cWtvcVc5UmRQaXBDazZ6NXFlMXdacG5VRk5rNU55Q3pLeHNaR2NHZFp4TXZLZl94OWxHVkZfNGdBdlB1OWpkLW5nZ044eFQtWUlzR0VCUFZUbzJzZw?oc=5"
+          },
+          {
+            "headline": "중국 전기차 안전기준 강화",
+            "summary": "중국 정부가 전기차 충돌 사고 발생 후 최소 60분 동안 배터리 화재 및 열폭주가 발생하지 않아야 하는 강화된 안전 규제 도입을 추진합니다. 글로벌 최대 시장의 규제 강화에 따라 완성차 및 배터리 제조사들의 내화성 소재 채택과 팩 안전 설계가 더욱 강제될 것으로 보입니다.",
+            "tags": [
+              "#중국규제",
+              "#안전기준",
+              "#충돌안전",
+              "#열폭주방지"
+            ],
+            "source": "다나와 자동차",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PSm5hd1dycGxXbmUzaHhEZXAtZnNwU3Z4S0hIakw3cDJxUzZSRGtKUXE5bE5ST0sxQlppSkZsUi15dmZDenZmaG1seGYzV3hFSVE?oc=5"
+          },
+          {
+            "headline": "중고 배터리 SOH 인증 필요",
+            "summary": "중고 전기차 거래 시장이 확대됨에 따라 배터리의 잔존 수명 및 건강도(SOH)를 정확하게 평가하고 객관적으로 인증하는 진단 체계의 시급성이 대두되고 있습니다. 배터리 평가 데이터의 표준화와 신뢰성 확보는 중고차 잔존가치 보존과 재사용 시장 활성화의 필수 과제입니다.",
+            "tags": [
+              "#SOH",
+              "#중고전기차",
+              "#배터리진단",
+              "#잔존수명"
+            ],
+            "source": "IT조선",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sUVBUZTZVTDIxM2JwMEliR1pmdXRrMTYzS3VFTVN6R0tzRHpYaTIyOFBNMWktTHNjWlV5NTA0NktUZUZZNC1QLWQ5TDNTd1R5eWcwSF9lV1FIRFlTZnVnRWFVR21NQVEwd3E2dlNlSmPSAXRBVV95cUxOeV94RjdYc3FLRzg1alVrOG1rWGdCb1B2ZEFidmR4N1pSZEtsYjRqSmEtN1hzVy1jWFFoSUVQUFl5Ukt6NFJOTWwxcTFWdVNWLUwzNVAxQ1hyQjl0V1JBZk83c255X2kwTjBaU2ZWcDh5a29oaA?oc=5"
+          },
+          {
+            "headline": "배터리 열폭주 재현 실험",
+            "summary": "하동소방서가 리튬이온 배터리팩의 화재 발생 및 열폭주 전이 특성을 정밀 분석하고 효율적으로 진화하기 위한 실전 재현 실험을 진행했습니다. 배터리 화재의 독특한 연소 메커니즘을 파악함으로써 현장 소방대원들의 맞춤형 대응 매뉴얼 수립과 진압 장비 개발에 도움을 줄 예정입니다.",
+            "tags": [
+              "#열폭주실험",
+              "#소방방재",
+              "#배터리화재",
+              "#진화기술"
+            ],
+            "source": "FPN-소방방재신문",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfeWxhSjZ2aEw2TF9aOENTU2xfN2QtaC03QnVNeG42X2tzelhaQS1ubEdlbVRJRzFRSTVmNkJMWVRNMUhCM0E?oc=5"
+          },
+          {
+            "headline": "소형 배터리 맞춤 소화수조",
+            "summary": "서울소방이 좁은 골목이나 전용 보관소 등 좁은 공간에서도 전동킥보드 등 소형 리튬배터리의 열폭주를 즉각 차단하는 맞춤형 이동식 소화수조를 개발해 보급합니다. 화재 시 조속히 배터리를 침수시켜 냉각 차단함으로써 대형 화재로의 확산을 방지하는 유용한 현장 대응 솔루션입니다.",
+            "tags": [
+              "#서울소방",
+              "#소화수조",
+              "#열폭주차단",
+              "#소형모빌리티"
+            ],
+            "source": "한국안전뉴스",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYm94eEtsdjlMbWstcUJ1Ty1WNldac1N5OWZESnZaZXhxc2dIUlV4UFpGc0gza3ltN2ZkWnphSl9Cd1AwQ3k5bnE1SzY0cWZZaWtHbklfX211Nng5?oc=5"
+          },
+          {
+            "headline": "전기자전거 2분 침수 진화",
+            "summary": "전기자전거 배터리 화재 시 물을 흩뿌리는 방식(17분 소요)보다 수조에 완전히 담그는 방식을 사용할 경우 2분 만에 신속 진화가 가능하다는 실험 결과가 제시되었습니다. 소형 퍼스널 모빌리티 화재 시 수조 침수 방식이 열폭주 진압에 가장 효과적임을 데이터로 검증했습니다.",
             "tags": [
               "#전기자전거",
-              "#배터리화재",
               "#침수진화",
-              "#마이크로모빌리티"
+              "#화재대응",
+              "#소방기술"
             ],
             "source": "이데일리",
             "date": "2026-12-15",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTNJc2t1UGlZX0NSenNBVVZLNi1rb0tzZnJOZnRZVzc0dDV5ZmItWHFMV3RrOGlwaUo5LXd3YjBtc0l6S21aSHFERFZzQmxvSU14NnBOcXRVU2dlRW9mY3hvMG0zMG9Fa0hhczhOaG5GUGFEWWVHTnRkejk3OWdoMA?oc=5"
           },
           {
-            "headline": "서울소방, 배터리 전용 맞춤 소화수조",
-            "summary": "서울시 소방재난본부가 리튬이온배터리 특유의 열폭주 현상을 효율적으로 차단할 수 있는 전용 소화수조를 전국 최초로 제작했습니다. 하부 수조 조립 및 신속 주수를 가능케 해 지하주차장 등 밀폐 공간의 화재 대응력을 극대화했습니다.",
+            "headline": "전국 최초 배터리 소화수조",
+            "summary": "서울시 소방재난본부가 급증하는 리튬이온배터리 화재에 신속하고 효과적으로 대응하기 위해 전국 최초로 맞춤형 침수 소화수조를 개발했습니다. 화재 초기에 신속한 냉각 조치로 2차 폭발과 인명 피해를 막을 수 있는 지자체 차원의 대표적인 소방 장비 혁신 사례입니다.",
             "tags": [
-              "#서울소방",
-              "#소화수조",
-              "#열폭주",
-              "#화재대응"
+              "#서울소방본부",
+              "#맞춤형소화수조",
+              "#배터리안전",
+              "#소방혁신"
             ],
             "source": "시사일보",
             "date": "2026-12-15",
             "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWTlrdm96eHFPbjYxcHhad3lkdE1kRXFndmk2VW5RZUhIN1duYW16QTQzUm1jd1d4SGxVNXM5bHg3OTdiZGJ6SHpnZnI?oc=5"
           },
           {
-            "headline": "겨울철 전기버스 예열 기반 배터리 관리",
-            "summary": "겨울철 저온 환경에서 전기버스의 배터리 효율 저하를 최소화하기 위해 운행 전 예열 시스템을 적용하는 관리 방안이 도입됩니다. 잔여 배터리 사용량을 보호하고 주행거리를 안정적으로 유지하여 대중교통 운영 효율을 끌어올렸습니다.",
+            "headline": "겨울철 전기버스 예열 관리",
+            "summary": "겨울철 저온 환경에서 전기버스의 주행거리 급감 현상을 방지하기 위해 출발 전 차량 및 배터리를 미리 예열하는 효율적인 BMS 관리 기법이 제안되었습니다. 주행 중 배터리 전력 소모를 극소화하고 배터리 수명을 보호하여 겨울철 대중교통 운행 효율을 극대화할 수 있습니다.",
             "tags": [
               "#전기버스",
-              "#배터리예열",
-              "#저온효율",
-              "#BMS"
+              "#겨울철예열",
+              "#배터리관리",
+              "#주행거리확보"
             ],
             "source": "비건뉴스",
             "date": "2026-12-15",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhUnYzdUVtQVh4c2QyOHZ6dVhXMjdoWjNMZE1GUi1KTGdTdHppZVU2ZktVYVAwTXVoTmFjMkRyb1d5Y1ZueWQ0UGVwelFzSzNGU2hnNmhxcEllQXo5MEZYV0ZpZFBjUQ?oc=5"
-          },
-          {
-            "headline": "하부 바닥 분사형 자동소화설비 도입",
-            "summary": "아산시시설관리공단이 전기차 차체 하부에 위치한 배터리팩 화재를 초기 진압하기 위해 바닥 분사형 소화설비를 설치했습니다. 화재 발생 즉시 하부 배터리에 소화수를 직접 침투시킴으로써 열폭주 전이를 조기에 막아냅니다.",
-            "tags": [
-              "#전기차화재",
-              "#바닥분사",
-              "#자동소화설비",
-              "#하부진압"
-            ],
-            "source": "충청메트로",
-            "date": "2026-12-14",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zREhHZ01KbGtQai1vdWVNQ0NQWDNsdmMzNWF2SVNTRDVZSkdkY0FvcWZnaHNod2t5REtack9GRkgweG02cUoxSFllcVNzN3VBNkhGZFFad3c4V1BtY0sycThKVF80LWlNclJF?oc=5"
-          },
-          {
-            "headline": "TS 전기차 화재 감지·진단 실증",
-            "summary": "한국교통안전공단이 전기차 배터리 열폭주 이상 징후를 사전 감지하고 경고 후 조기 진압하는 전 과정을 실제 차량으로 검증했습니다. 배터리 안전관리 통합 모니터링 시스템 구축의 실효성을 체계적으로 검증한 사례입니다.",
-            "tags": [
-              "#한국교통안전공단",
-              "#화재감지",
-              "#조기진압",
-              "#안전실증"
-            ],
-            "source": "영남신문",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Pd18tMnZscXM0emY0bk84Z25RYmVOOUtTcUdhemdHVlJHYmkzVFotelRGZm5EY3JxWVRaenpRdlVhenB6Zm1lRFc0b0E4QzRwTTdCSDBUWE1XelpCWHliYnpfTEYtcm43bGtWaURB?oc=5"
-          },
-          {
-            "headline": "중국 충격 극복 배터리 안심 기술",
-            "summary": "수류탄 폭발이나 과격한 외부 물리 충격에도 열폭주가 일어나지 않는 중국의 고안전성 배터리 기술이 공개되었습니다. 팩 및 셀 단위 구조 강화를 통해 기계적 손상 상황에서의 화재 위험을 근본적으로 제거했습니다.",
-            "tags": [
-              "#중국배터리",
-              "#안전기술",
-              "#내충격성",
-              "#열폭주방지"
-            ],
-            "source": "Vietnam.vn",
-            "date": "2026-12-13",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUENDVDJBbTlsdXk2eW5NbFpaYU9KWHJsd21iYjBVNDI1TTgxWGg3ampKZVpyaUwzZkdMUGx0VkdaRVdnYWhvelhkV01HRnVpZWliOElBOVZNZ2ZXUEc3bGh1YzREd3lxTzEwbXBKY1ZqX0poVGRDcDVqMXc2dEsyVjFMdVlwRGRYZ0xfSHlRLWpWaldfeTdmYnB3REgxZTAyczYwTmNOVENvd2lM?oc=5"
-          },
-          {
-            "headline": "에이스웍스 BMS 검증 기술 국가핵심기술 지정",
-            "summary": "에이스웍스가 확보한 전기차 BMS(배터리 관리 시스템) 기능 안전성 및 소프트웨어 검증 기술이 정부 국가핵심기술로 최종 지정되었습니다. 전기차 안전 제어 분야의 독보적 기술 가치를 인정받고 해외 유출을 방지하게 되었습니다.",
-            "tags": [
-              "#에이스웍스",
-              "#BMS",
-              "#국가핵심기술",
-              "#소프트웨어검증"
-            ],
-            "source": "autoelectronics.co.kr",
-            "date": "2026-12-12",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waHMzY3BRWGM5OFJIWkN1OVN1OHpnaTdOaE1hMFFGdXREQU9BdXZjdHVoV0NmRENxZGxCTDFyeld1dEJUanpWb2FLeTVZQkt4TmtFZk81RmZOWHNQVFZGeF9uWTRLMlZWdUlaNjFETEVSWFN4?oc=5"
           }
         ]
       }
     ],
-    "implications": "배터리 산업은 차세대 신소재 개발을 통한 성능 극대화와 함께, 화재 화두를 극복하기 위한 물리적·소프트웨어적 안전 관리 솔루션의 고도화가 동시다발적으로 이루어지고 있습니다. EU의 수출 규제와 정부의 리튬 추출업 제조업 지정 등 환경·통상 제도의 변화는 폐배터리 리사이클링을 단순 환경 대응이 아닌 핵심 자원 확보 전략으로 재정의하고 있습니다. 결과적으로 배터리 밸류체인 전반에 걸쳐 소재 기술력, 재활용 생태계, 화재 안전성 검증 능력을 통합적으로 확보한 기업만이 글로벌 시장에서 지속 가능한 경쟁력을 유지할 것입니다."
+    "implications": "차세대 배터리 분야에서는 전고체 배터리의 계면 저항 극복 및 젤 전해질 개발 등 화재 위험을 낮추면서도 성능을 향상시키는 연구가 빠르게 상용화 단계로 진입하고 있습니다. 동시에 시장 경쟁 가열에 발맞추어 삼성SDI의 LFP 생산 확대와 GM-LG엔솔의 LMR 배터리 개발 등 고성능·저비용 배터리 포트폴리오 구축 노력이 거세지고 있습니다. 한편, 중국의 강화된 60분 화재 지연 안전기준 법제화와 소방당국의 맞춤형 소화 수조 보급, AI 기반 이상 진단 기술 등은 배터리 산업 전반에서 '안전성 검증'이 핵심 제품 경쟁력이 되었음을 보여줍니다. 종합적으로 기업들은 소재 혁신, 안전 규제 대응, 그리고 폐배터리 리사이클링까지 이르는 배터리 전주기(Full Life Cycle) 경쟁력을 확보하는 데 사활을 걸고 있습니다."
   },
   "chinaNews": [
     {
+      "title": "CATL unveils seven solid-state battery patents targeting key cell design problems",
+      "summary": "CATL unveiled seven solid-state battery patent applications in China and via WIPO, addressing key challenges in sulfide cathode packing, cell monitoring, and membrane strength.",
+      "source": "CarNewsChina",
+      "date": "2026-12-16",
+      "url": "https://carnewschina.com/2026/12/16/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems/",
+      "linkType": "rss",
+      "id": 1
+    },
+    {
+      "title": "Geely comments on use of AI for charging electric cars",
+      "summary": "Geely commented on the application of AI in electric vehicle charging, which is integrated into its 12C superchargers capable of delivering up to 2,250 kW.",
+      "source": "CarNewsChina",
+      "date": "2026-12-16",
+      "url": "https://carnewschina.com/2026/12/16/geely-comments-on-use-of-ai-for-charging-electric-cars/",
+      "linkType": "rss",
+      "id": 2
+    },
+    {
+      "title": "BYD’s assisted driving fleet passes 4.41 million cars",
+      "summary": "BYD's fleet of vehicles equipped with assisted driving technology has surpassed 4.41 million units, with its in-house 'God's Eye' system generating over 270 million kilometers of driving data per day.",
+      "source": "CarNewsChina",
+      "date": "2026-12-16",
+      "url": "https://carnewschina.com/2026/12/16/byds-assisted-driving-fleet-passes-4-41-million-cars/",
+      "linkType": "rss",
+      "id": 3
+    },
+    {
+      "title": "EVE Energy opens Asia headquarters in Kuala Lumpur, Malaysia",
+      "summary": "Chinese battery manufacturer EVE Energy inaugurated its Asia headquarters in Kuala Lumpur, Malaysia, to complement its local manufacturing hub and expand battery and energy storage supply partnerships across the region.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/eve-energy-opens-asia-headquarters-in-kuala-lumpur-malaysia-2133165909271048192",
+      "linkType": "rss",
+      "id": 4
+    },
+    {
+      "title": "NIO ES9 Approved for L3 Autonomous Driving Road Test License",
+      "summary": "NIO's ES9 has obtained L3 autonomous driving road test licenses in Shanghai and Hefei, expanding high-speed highway and urban expressway testing eligibility at speeds up to 120 km/h.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/nio-es9-approved-for-l3-autonomous-driving-road-test-license-2133161963559256065",
+      "linkType": "rss",
+      "id": 5
+    },
+    {
+      "title": "All-new AITO M7 officially hits the market, starting at 289,800 yuan",
+      "summary": "The all-new AITO M7 launched in China with prices starting at 289,800 yuan, featuring an 800-volt high-voltage platform, Huawei's Whale battery system, and an upgraded architecture for Huawei Qiankun ADS 5.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/all-new-aito-m7-officially-hits-the-market-starting-at-289800-yuan-2133160939993886721",
+      "linkType": "rss",
+      "id": 6
+    },
+    {
+      "title": "Changan, NXP Move Battery Management Software Out of Battery Pack",
+      "summary": "Changan Automobile and NXP Semiconductors introduced a hardware-software decoupled battery pack architecture on the NEVO Q06, relocating battery management software from the battery pack to the vehicle's domain controller.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/changan-nxp-move-battery-management-software-out-of-battery-pack-2133124303637643265",
+      "linkType": "rss",
+      "id": 7
+    },
+    {
+      "title": "Breaking the deadlock, Arcfox launches a system-level battle",
+      "summary": "Arcfox teamed up with CATL to launch the open 'Ji+ Era' universal battery-swap network, aiming to deploy 30,000 swap stations nationwide while scaling its mainstream EV product portfolio.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/breaking-the-deadlock-arcfox-launches-a-system-level-battle-2133097437841256449",
+      "linkType": "rss",
+      "id": 8
+    },
+    {
+      "title": "XPENG establishes Hong Kong R&D center focused on robotics, general-purpose AI",
+      "summary": "XPENG established its ninth global R&D center in Hong Kong, focusing on whole-body motion control, world models, and multimodal AI for humanoid robotics and physical AI applications.",
+      "source": "Gasgoo",
+      "date": "2026-12-16",
+      "url": "https://autonews.gasgoo.com/articles/news/xpeng-establishes-hong-kong-rd-center-focused-on-robotics-general-purpose-ai-2133029381307822081",
+      "linkType": "rss",
+      "id": 9
+    },
+    {
       "title": "GM takes China-developed Buick Electra E7 overseas, starting with South Korea",
-      "summary": "GM has launched the Buick Electra E7 in South Korea as its first overseas market, marking the global expansion of Buick's premium NEV sub-brand Electra beyond China.",
+      "summary": "General Motors is initiating overseas exports of the China-developed Buick Electra E7, entering South Korea as its first international market outside of China.",
       "source": "CnEVPost",
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/gm-takes-china-developed-buick-electra-e7-overseas/",
       "linkType": "rss",
-      "id": 1
+      "id": 10
     },
     {
       "title": "Voyah follows Li Auto in launching right-hand-drive flagship MPV in Hong Kong",
@@ -23459,7 +24057,7 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/voyah-launches-right-hand-drive-mpv-hk/",
       "linkType": "rss",
-      "id": 2
+      "id": 11
     },
     {
       "title": "Huawei-backed Aito launches new M7 SUV with lower starting price, upgraded 800V platform",
@@ -23468,16 +24066,16 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/",
       "linkType": "rss",
-      "id": 3
+      "id": 12
     },
     {
       "title": "Top EV battery makers' market share in China in November 2026: CATL 42.74%, BYD 18.65%",
-      "summary": "In November 2026, CATL and BYD held 42.74% and 18.65% of China's EV battery market share respectively, widening the market share gap between them to 24.09 percentage points.",
+      "summary": "CATL maintained its top position in China's domestic EV battery market with a 42.74% share in November 2026, widening its gap over second-place BYD's 18.65% share.",
       "source": "CnEVPost",
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/",
       "linkType": "rss",
-      "id": 4
+      "id": 13
     },
     {
       "title": "Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit",
@@ -23486,16 +24084,16 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
       "linkType": "rss",
-      "id": 5
+      "id": 14
     },
     {
       "title": "China's monthly EV battery installations exceed 100 GWh for first time",
-      "summary": "China's domestic monthly EV battery installations rose 31.8% year-on-year to reach 123.3 GWh in November, exceeding 100 GWh for the first time on record.",
+      "summary": "China's domestic EV battery installations reached a record high of 123.3 GWh in November 2026, marking a 31.8% year-on-year increase and exceeding 100 GWh in a single month for the first time.",
       "source": "CnEVPost",
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/",
       "linkType": "rss",
-      "id": 6
+      "id": 15
     },
     {
       "title": "Seres launches AIROB brand to enter consumer robotics market",
@@ -23504,16 +24102,16 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/",
       "linkType": "rss",
-      "id": 7
+      "id": 16
     },
     {
       "title": "BYD teams up with local operator to bring 1,500 kW flash chargers to UK",
-      "summary": "BYD has partnered with UK charging network operator Be.EV to deploy 300 ultra-fast chargers capable of delivering up to 1,500 kW per connector across the UK.",
+      "summary": "BYD partnered with UK charging network operator Be.EV to roll out ultra-fast flash chargers capable of outputting up to 1,500 kW per connector across the UK.",
       "source": "CnEVPost",
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/",
       "linkType": "rss",
-      "id": 8
+      "id": 17
     },
     {
       "title": "Nio previews all-new ET5 Touring's interior with design cues from ES8",
@@ -23522,7 +24120,7 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/nio-previews-all-new-et5-tourings-interior/",
       "linkType": "rss",
-      "id": 9
+      "id": 18
     },
     {
       "title": "Nio Firefly now allows existing owners to upgrade standard-range batteries to long-range packs",
@@ -23531,7 +24129,7 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/",
       "linkType": "rss",
-      "id": 10
+      "id": 19
     },
     {
       "title": "Dongfeng starts bringing quantum-resistant security to its mass-produced cars",
@@ -23540,132 +24138,142 @@
       "date": "2026-12-15",
       "url": "https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/",
       "linkType": "rss",
-      "id": 11
-    },
-    {
-      "title": "Wey V8X and V9X EV to launch December 18 With GWM’s  liquid-solid battery",
-      "summary": "Great Wall Motor's Wey brand will launch the Wey V8X and V9X flagship electric vehicles equipped with GWM's liquid-solid battery technology.",
-      "source": "CarNewsChina",
-      "date": "2026-12-15",
-      "url": "https://carnewschina.com/2026/12/15/wey-v8x-and-v9x-ev-to-launch-december-18-with-gwms-liquid-solid-battery/",
-      "linkType": "rss",
-      "id": 12
-    },
-    {
-      "title": "Chery, NIO, JAC and Two Other Parties Sign JV Agreement for BEV R&D",
-      "summary": "Chery Automobile, NIO Holding, and JAC Motors have signed a joint venture agreement to establish a collaborative entity focusing on BEV R&D, supply chain coordination, and industrial software.",
-      "source": "Gasgoo",
-      "date": "2026-12-15",
-      "url": "https://autonews.gasgoo.com/articles/news/chery-nio-jac-and-two-other-parties-sign-jv-agreement-for-bev-rd-2132727058513715200",
-      "linkType": "rss",
-      "id": 13
-    },
-    {
-      "title": "GAC Toyota's Bozhi Series Surpasses 150 Million km of Assisted Driving",
-      "summary": "GAC Toyota's Bozhi pure electric series has accumulated over 150 million kilometers of intelligent driving assistance mileage, powered by Momenta's end-to-end autonomous driving model.",
-      "source": "Gasgoo",
-      "date": "2026-12-15",
-      "url": "https://autonews.gasgoo.com/articles/news/gac-toyotas-bozhi-series-surpasses-150-million-km-of-assisted-driving-2132725939158835200",
-      "linkType": "rss",
-      "id": 14
-    },
-    {
-      "title": "EVE Energy to Supply Qianhang Battery with 1 GWh of LFP Cells",
-      "summary": "EVE Energy signed a strategic agreement with Qianhang Battery to supply 1 GWh of high-capacity LFP power cells for industrial engineering and commercial vehicle applications.",
-      "source": "Gasgoo",
-      "date": "2026-12-15",
-      "url": "https://autonews.gasgoo.com/articles/news/eve-energy-to-supply-qianhang-battery-with-1-gwh-of-lfp-cells-2132725267768209408",
-      "linkType": "rss",
-      "id": 15
-    },
-    {
-      "title": "Talent New Energy Starts Production at Solid-State Battery Plant in Qianjiang, Hubei",
-      "summary": "Talent New Energy began operations at its Qianjiang solid-state battery facility with a peak capacity of 1.2 GWh, mass-producing ultra-high energy density solid-state cells up to 700 Wh/kg.",
-      "source": "Gasgoo",
-      "date": "2026-12-15",
-      "url": "https://autonews.gasgoo.com/articles/news/talent-new-energy-starts-production-at-solid-state-battery-plant-in-qianjiang-hubei-2132720277448220672",
-      "linkType": "rss",
-      "id": 16
-    },
-    {
-      "title": "Faraday Future Plans to Exit Vehicle Manufacturing and Shift Focus to Robotics",
-      "summary": "Faraday Future announced plans to sell its entire vehicle manufacturing business and assets to shift its focus toward AI robotics, Physical AI, and asset-light mobility services.",
-      "source": "Gasgoo",
-      "date": "2026-12-15",
-      "url": "https://autonews.gasgoo.com/articles/news/faraday-future-plans-to-exit-vehicle-manufacturing-and-shift-focus-to-robotics-2132719614995660801",
-      "linkType": "rss",
-      "id": 17
-    },
-    {
-      "title": "China reforms car consumption tax collection, poised to boost consumption",
-      "summary": "China will shift the collection point of automobile consumption taxes from production and import stages to retail distribution starting in 2027 to incentivize local government consumption promotion.",
-      "source": "CnEVPost",
-      "date": "2026-12-14",
-      "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/",
-      "linkType": "rss",
-      "id": 18
-    },
-    {
-      "title": "Geely Galaxy M8 Makes Global Debut with Limited-Time Early-Access Price Starting at 169,800 Yuan",
-      "summary": "Geely debuted the Galaxy M8 flagship large SUV built with a 900V architecture, CATL batteries, LiDAR, and a tri-motor system delivering up to 870 horsepower.",
-      "source": "Gasgoo",
-      "date": "2026-12-14",
-      "url": "https://autonews.gasgoo.com/articles/news/geely-galaxy-m8-makes-global-debut-with-limited-time-early-access-price-starting-at-169800-yuan-2132489287828176897",
-      "linkType": "rss",
-      "id": 19
-    },
-    {
-      "title": "WeLion New Energy 600Wh/kg Solid-State Battery Completes Flight Testing, Doubling Drone Range",
-      "summary": "WeLion New Energy completed drone flight validation for its 600 Wh/kg solid-state lithium-metal battery, achieving a 106% increase in flight duration compared to semi-solid-state cells.",
-      "source": "Gasgoo",
-      "date": "2026-12-14",
-      "url": "https://autonews.gasgoo.com/articles/news/welion-new-energy-600whkg-solid-state-battery-completes-flight-testing-doubling-drone-range-2132471191272882177",
-      "linkType": "rss",
       "id": 20
     }
   ],
   "chinaNewsBriefing": {
     "keyTakeaways": [
-      "중국 내 배터리 월간 탑재량이 최초로 100GWh를 돌파하고 CATL과 BYD의 양강 구도가 한층 심화되는 가운데, 반고체·전고체 등 차세대 배터리의 상용화 가속도가 더욱 빨라지고 있습니다.",
-      "중국 주요 완공차 및 합작 브랜드들은 800V/900V 고전압 플랫폼, 1,500kW 초고속 충전 network, L3 자율주행 상용화 인증을 앞세워 기술 진입장벽을 가파르게 높이고 있습니다.",
-      "중국 완성차 제조사들의 글로벌 진출이 한국 본토를 비롯해 영국, 홍콩 등으로 다변화되고 있으며, 로보틱스 등 이종 산업으로의 포트폴리오 확장 경쟁도 본격화되고 있습니다."
+      "중국 주요 EV 제조사들이 800V 고전압 플랫폼, L3 자율주행, 초고속 충전(최대 2,250kW) 및 피지컬 AI/휴머노이드 영역까지 기술 혁신을 전방위로 가속화하고 있습니다.",
+      "CATL의 전고체 배터리 핵심 특허 출원과 중국 월간 배터리 탑재량 100GWh 돌파는 차세대 기술 선점과 압도적인 내수 시장 지배력을 동시에 보여줍니다.",
+      "중국산 EV 제품과 배터리 기업들이 한국을 포함한 글로벌 시장 진출 및 아시아/유럽 공급망 거점 확보를 본격화하고 있습니다."
     ],
     "categories": [
       {
-        "name": "중국 브랜드 신차·완성차 기술",
+        "name": "중국 브랜드 신차·자율주행·AI 기술",
         "items": [
           {
-            "headline": "화웨이 아비타 Aito M7 출시",
-            "summary": "화웨이 협력 브랜드 아비타(Aito)가 800V 고전압 플랫폼과 4개의 라이다(LiDAR)를 탑재한 신형 M7 SUV를 출시했습니다. 시작 가격을 28만 9,800위안으로 하향 조정하여 프리미엄 SUV 시장 내 가격 경쟁력을 대폭 강화했습니다.",
+            "headline": "지리, 초고속 충전 제어에 AI 적용",
+            "summary": "지리자동차는 전기차 충전 시스템에 AI 기술을 도입하여 효율성을 끌어올렸다고 발표했습니다. 이 기술은 최대 2,250kW의 전력을 공급할 수 있는 지리의 12C 슈퍼차저에 통합되어 충전 속도와 배터리 안정성을 최적화하는 데 핵심적인 역할을 수행합니다.",
             "tags": [
-              "#Aito",
+              "#지리",
+              "#AI충전",
+              "#초고속충전",
+              "#12C슈퍼차저"
+            ],
+            "source": "CarNewsChina",
+            "date": "2026-12-16",
+            "url": "https://carnewschina.com/2026/12/16/geely-comments-on-use-of-ai-for-charging-electric-cars/"
+          },
+          {
+            "headline": "BYD 주행보조 차량 441만 대 돌파",
+            "summary": "BYD의 주행 보조 기술이 탑재된 차량 운행 규모가 440만 대를 넘어섰습니다. BYD가 자체 개발한 '신위(God's Eye)' 시스템은 매일 2억 7천만 킬로미터 이상의 방대한 주행 데이터를 생성하며 알고리즘 고도화와 고도 자율주행 기술 발전을 가속화하고 있습니다.",
+            "tags": [
+              "#BYD",
+              "#자율주행",
+              "#주행데이터",
+              "#신위"
+            ],
+            "source": "CarNewsChina",
+            "date": "2026-12-16",
+            "url": "https://carnewschina.com/2026/12/16/byds-assisted-driving-fleet-passes-4-41-million-cars/"
+          },
+          {
+            "headline": "니오 ES9, L3 자율주행 도로시험 승인",
+            "summary": "니오(NIO)의 플래그십 모델 ES9이 상하이와 허페이 지역에서 L3급 자율주행 도로 시험 라이선스를 획득했습니다. 이에 따라 최고 120km/h 속도로 고속도로 및 도시 고속도로에서 자율주행 검증을 시행할 수 있게 되었으며 기술 상용화에 한 걸음 더 다가섰습니다.",
+            "tags": [
+              "#니오",
+              "#ES9",
+              "#L3자율주행",
+              "#도로시험"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/nio-es9-approved-for-l3-autonomous-driving-road-test-license-2133161963559256065"
+          },
+          {
+            "headline": "화웨이 합작 신형 AITO M7 출시",
+            "summary": "화웨이와 세레스의 합작 브랜드 AITO가 신형 M7을 289,800위안에 공식 출시했습니다. 신차는 800V 고전압 플랫폼과 화웨이 고래 배터리 시스템을 장착했으며, 화웨이 첸쿤 ADS 5 아키텍처 기반의 업그레이드된 주행 보조 기능을 제공합니다.",
+            "tags": [
+              "#AITO",
               "#화웨이",
-              "#800V",
-              "#LiDAR"
+              "#M7",
+              "#800V플랫폼"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/all-new-aito-m7-officially-hits-the-market-starting-at-289800-yuan-2133160939993886721"
+          },
+          {
+            "headline": "장안-NXP, 배터리 SW 차량 이관",
+            "summary": "장안자동차와 NXP 반도체가 NEVO Q06 모델에 하드웨어와 소프트웨어가 분리된 신규 배터리 팩 아키텍처를 적용했습니다. 배터리 팩 내부의 관리 소프트웨어를 차량 도메인 컨트롤러로 이관하여 중앙 집중식 제어 성능과 소프트웨어 업데이트 유연성을 향상시켰습니다.",
+            "tags": [
+              "#장안자동차",
+              "#NXP",
+              "#BMS",
+              "#도메인컨트롤러"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/changan-nxp-move-battery-management-software-out-of-battery-pack-2133124303637643265"
+          },
+          {
+            "headline": "샤오펑, 홍콩 R&D 센터 설립",
+            "summary": "샤오펑(XPENG)이 홍콩에 9번째 글로벌 R&D 센터를 전격 설립했습니다. 신설 센터는 전신 전동 제어 기술, 세계 모델(World Models), 멀티모달 AI 등 휴머노이드 로봇공학과 피지컬 AI 분야의 선도 기술 개발에 총력을 기울일 계획입니다.",
+            "tags": [
+              "#샤오펑",
+              "#R&D센터",
+              "#휴머노이드",
+              "#피지컬AI"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/xpeng-establishes-hong-kong-rd-center-focused-on-robotics-general-purpose-ai-2133029381307822081"
+          },
+          {
+            "headline": "AITO M7, 라이다 4개 탑재 출시",
+            "summary": "화웨이가 지원하는 AITO가 800V 고전압 플랫폼 및 4개의 라이다(LiDAR) 센서를 탑재한 신형 M7 SUV를 선보였습니다. 이전 대비 낮아진 289,800위안의 시작가로 가격 경쟁력을 한층 강화하는 동시에 하드웨어 성능을 대폭 강화했습니다.",
+            "tags": [
+              "#AITO",
+              "#화웨이",
+              "#M7",
+              "#라이다"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/"
           },
           {
-            "headline": "니오 ES9 L3 자율주행 인증",
-            "summary": "니오(Nio)의 플래그십 ES9이 상하이와 허페이에서 최고 시속 120km 고속도로 및 도시 고속도로 운행이 가능한 L3 자율주행 테스트 승인을 획득했습니다. 최고 속도 수준의 실전 시험을 통해 자율주행 상용화에 박차를 가합니다.",
+            "headline": "니오 ES9, 120km/h L3 실증 승인",
+            "summary": "니오 ES9이 상하이와 허페이에서 중국 고속도로 최고 제한속도인 120km/h 조건에서 L3 자율주행을 테스트할 수 있는 승인을 확보했습니다. 니오는 고속 및 도시 고속화도로 환경에서 고급 자율주행의 안정성과 신뢰성을 크게 끌어올릴 예정입니다.",
             "tags": [
-              "#Nio",
-              "#자율주행",
-              "#L3인증",
-              "#스마트모빌리티"
+              "#니오",
+              "#ES9",
+              "#L3자율주행",
+              "#고속도로테스트"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/"
           },
           {
-            "headline": "니오 ET5 투어링 실내 공개",
-            "summary": "니오(Nio)가 신형 ET5 투어링 왜건의 실내 디자인을 사전 공개했습니다. 플래그십 SUV인 ES8의 대시보드 레이아웃과 시트 조작 체계를 대거 이식받아 프리미엄급 편의성과 차별화된 디자인 정체성을 강조했습니다.",
+            "headline": "세레스, 로봇 브랜드 AIROB 론칭",
+            "summary": "세레스(Seres)가 소비자용 로봇 시장 진출을 선언하며 신규 브랜드 'AIROB'를 공식 론칭했습니다. 이미 세레스의 스마트 제조 공장 현장에 휴머노이드 로봇이 배치되어 실제 운용 업무를 수행하는 등 미래 제조 및 로보틱스 생태계를 확장하고 있습니다.",
             "tags": [
-              "#Nio",
-              "#ET5Touring",
+              "#세레스",
+              "#AIROB",
+              "#휴머노이드",
+              "#로봇공학"
+            ],
+            "source": "CnEVPost",
+            "date": "2026-12-15",
+            "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
+          },
+          {
+            "headline": "니오, 신형 ET5 투어링 실내 공개",
+            "summary": "니오가 왜건형 모델인 신형 ET5 투어링의 인테리어 디자인을 미리 공개했습니다. 플래그십 SUV인 ES8에서 검증된 대시보드 레이아웃과 시트 조절 컨트롤 시스템 요소를 대거 적용하여 한층 고급스럽고 직관적인 실내 공간을 완성했습니다.",
+            "tags": [
+              "#니오",
+              "#ET5투어링",
               "#인테리어",
               "#전기왜건"
             ],
@@ -23674,240 +24282,149 @@
             "url": "https://cnevpost.com/2026/12/15/nio-previews-all-new-et5-tourings-interior/"
           },
           {
-            "headline": "파이어플라이 배터리 업그레이드",
-            "summary": "니오의 하위 브랜드 파이어플라이(Firefly)가 BaaS 배터리 구독 서비스 고객을 대상으로 기존 표준 배터리를 60kWh 대용량 배터리 팩으로 교체해 주는 업그레이드 옵션을 도입하여 유연한 차주 경험을 제공합니다.",
-            "tags": [
-              "#Nio",
-              "#Firefly",
-              "#BaaS",
-              "#배터리스왑"
-            ],
-            "source": "CnEVPost",
-            "date": "2026-12-15",
-            "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/"
-          },
-          {
-            "headline": "동풍자동차 양자보안 기술 탑재",
-            "summary": "동풍자동차가 연구개발 단계에 머물던 양자 저항 보안(Quantum-resistant security) 기술을 양산형 상용차에 본격 적용하기 시작했습니다. 차량 커넥티비티 확대에 대응해 보안 체계를 선제적으로 한 단계 끌어올렸습니다.",
+            "headline": "동풍, 양자 암호 보안 양산차 적용",
+            "summary": "동풍자동차(Dongfeng)가 연구실 단계에 머물던 양자 저항 보안(Quantum-Resistant Security) 기술을 상용 양산 차량에 적용하기 시작했다고 밝혔습니다. 커넥티드카 환경에서 급증하는 사이버 보안 위협에 대응하여 보안 패러다임을 선도할 것으로 보입니다.",
             "tags": [
               "#동풍자동차",
-              "#양자보안",
-              "#차량보안",
-              "#양산적용"
+              "#양자암호보안",
+              "#사이버보안",
+              "#양산차기술"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/"
-          },
-          {
-            "headline": "GAC 토요타 보즈 자율주행 성과",
-            "summary": "GAC 토요타의 합작 전기차 브랜드 보즈(Bozhi) 시리즈가 모멘타(Momenta)의 엔드투엔드 자율주행 모델을 바탕으로 누적 주행 보조 거리 1억 5,000만 km를 돌파하며 신뢰성 높은 주행 데이터를 확보했습니다.",
-            "tags": [
-              "#GACToyota",
-              "#Bozhi",
-              "#Momenta",
-              "#자율주행"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-15",
-            "url": "https://autonews.gasgoo.com/articles/news/gac-toyotas-bozhi-series-surpasses-150-million-km-of-assisted-driving-2132725939158835200"
-          },
-          {
-            "headline": "지리 갤럭시 M8 글로벌 데뷔",
-            "summary": "지리 자동차가 900V 고전압 아키텍처와 CATL 배터리, 삼중 모터를 결합해 최대 870마력을 발휘하는 플래그십 대형 SUV 갤럭시 M8을 16만 9,800위안의 파격적인 한정 혜택가로 글로벌 시장에 최초 선보였습니다.",
-            "tags": [
-              "#Geely",
-              "#GalaxyM8",
-              "#900V",
-              "#CATL"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-14",
-            "url": "https://autonews.gasgoo.com/articles/news/geely-galaxy-m8-makes-global-debut-with-limited-time-early-access-price-starting-at-169800-yuan-2132489287828176897"
           }
         ]
       },
       {
-        "name": "배터리·소재·신기술",
+        "name": "배터리·소재·공급망 및 생태계",
         "items": [
           {
-            "headline": "11월 배터리 점유율 격차 확대",
-            "summary": "2026년 11월 중국 EV 배터리 시장에서 CATL이 42.74%, BYD가 18.65%의 점유율을 기록했습니다. 양사 간 점유율 격차는 24.09%p로 넓어지며 선두 업체의 시장 지배력이 가중되고 있음을 보여줍니다.",
+            "headline": "CATL, 전고체 배터리 핵심특허 공개",
+            "summary": "CATL이 중국 및 국제지식재산기구(WIPO)를 통해 전고체 배터리 관련 핵심 특허 7건을 공개했습니다. 이번 특허는 황화물계 양극재 패킹, 셀 내부 상태 모니터링, 분리막 분자 강도 개선 등 전고체 상용화의 최대 장애물로 꼽히던 셀 설계 과제들을 해결하는 데 중점을 둡니다.",
+            "tags": [
+              "#CATL",
+              "#전고체배터리",
+              "#황화물계",
+              "#특허출원"
+            ],
+            "source": "CarNewsChina",
+            "date": "2026-12-16",
+            "url": "https://carnewschina.com/2026/12/16/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems/"
+          },
+          {
+            "headline": "EVE에너지, 말레이시아 아시아본부 열어",
+            "summary": "중국 배터리 제조사 EVE에너지가 말레이시아 쿠알라룸푸르에 아시아 총괄 본부를 정식 개소했습니다. 현지 생산 공장과의 시너지를 도모하는 동시에 동남아시아 지역 전반에 걸쳐 차량용 배터리 및 에너지저장장치(ESS) 공급 파트너십 확장에 적극 나섭니다.",
+            "tags": [
+              "#EVE에너지",
+              "#말레이시아",
+              "#아시아본부",
+              "#ESS"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/eve-energy-opens-asia-headquarters-in-kuala-lumpur-malaysia-2133165909271048192"
+          },
+          {
+            "headline": "아크폭스-CATL, 배터리 스왑 구축",
+            "summary": "아크폭스(Arcfox)가 CATL과 손잡고 개방형 배터리 스왑 네트워크인 'Ji+ Era' 시스템을 가동했습니다. 전국 단위로 3만 개의 배터리 교환소를 구축하여 전기차 충전 편의성을 획기적으로 개선하고 대중적 EV 라인업 확대를 도모할 계획입니다.",
+            "tags": [
+              "#아크폭스",
+              "#CATL",
+              "#배터리스왑",
+              "#Ji+Era"
+            ],
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/breaking-the-deadlock-arcfox-launches-a-system-level-battle-2133097437841256449"
+          },
+          {
+            "headline": "11월 중국 배터리 점유율, CATL 1위",
+            "summary": "2026년 11월 중국 내수 배터리 시장에서 CATL이 42.74%의 점유율로 독주 체제를 유지했습니다. 2위를 기록한 BYD(18.65%)와의 점유율 격차를 넓히며 선두 자리를 더욱 공고히 했으며 상위권 집중 현상이 가속화되고 있습니다.",
             "tags": [
               "#CATL",
               "#BYD",
-              "#점유율",
-              "#배터리"
+              "#배터리점유율",
+              "#내수시장"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/"
           },
           {
-            "headline": "월간 배터리 탑재량 100GWh 돌파",
-            "summary": "중국 내 월간 전기차 배터리 탑재량이 전년 동기 대비 31.8% 증가한 123.3GWh를 기록하며 역사상 처음으로 100GWh 고지를 돌파했습니다. 중국 내 전기차 전환 속도가 가파르게 상승하고 있음을 입증합니다.",
+            "headline": "중국 월 배터리 설치 100GWh 돌파",
+            "summary": "2026년 11월 중국 내수 전기차 배터리 설치량이 전년 동기 대비 31.8% 급증한 123.3GWh를 기록했습니다. 이는 월간 단위 사상 최초로 100GWh 고지를 돌파한 기록으로, 중국 내 전기차 시장의 강력한 성장세를 증명합니다.",
             "tags": [
-              "#배터리탑재량",
-              "#중국EV",
-              "#시장성장",
-              "#100GWh"
+              "#배터리설치량",
+              "#100GWh돌파",
+              "#중국배터리",
+              "#전기차시장"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/"
           },
           {
-            "headline": "웨이 V8X/V9X 액체-전고체 탑재",
-            "summary": "만장일치 기대를 모으는 만리장성자동차(GWM)의 프리미엄 브랜드 웨이(Wey)가 자체 개발한 액체-전고체(Liquid-solid) 배터리를 탑재한 플래그십 전기차 V8X와 V9X를 12월 18일 본격 출시합니다.",
+            "headline": "니오 파이어플라이, 배터리 업그레이드 지원",
+            "summary": "니오의 파이어플라이(Firefly) 브랜드가 BaaS 배터리 대여 서비스 고객을 대상으로 기존 표준형 배터리를 60kWh 장거리 배터리 팩으로 교체해 주는 업그레이드 프로그램을 도입했습니다. 차주들은 일회성 서비스 비용과 월 대여료 조정을 통해 간편하게 주행거리를 늘릴 수 있습니다.",
             "tags": [
-              "#GWM",
-              "#Wey",
-              "#전고체배터리",
-              "#신차출시"
+              "#니오",
+              "#파이어플라이",
+              "#BaaS",
+              "#배터리업그레이드"
             ],
-            "source": "CarNewsChina",
+            "source": "CnEVPost",
             "date": "2026-12-15",
-            "url": "https://carnewschina.com/2026/12/15/wey-v8x-and-v9x-ev-to-launch-december-18-with-gwms-liquid-solid-battery/"
-          },
-          {
-            "headline": "EVE에너지 LFP 셀 1GWh 공급",
-            "summary": "EVE에너지가 첸항 배터리와 전략적 협약을 맺고 산업용 엔지니어링 차량 및 상용차에 적용할 1GWh 규모의 대용량 LFP(리튬인산철) 배터리 셀 공급 계약을 체결하여 상용 배터리 공급망을 확대했습니다.",
-            "tags": [
-              "#EVEEnergy",
-              "#LFP배터리",
-              "#상용차",
-              "#공급계약"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-15",
-            "url": "https://autonews.gasgoo.com/articles/news/eve-energy-to-supply-qianhang-battery-with-1-gwh-of-lfp-cells-2132725267768209408"
-          },
-          {
-            "headline": "태런트 700Wh/kg 전고체 양산",
-            "summary": "태런트 뉴에너지(Talent New Energy)가 후베이성 첸장 공장에서 최대 연산 1.2GWh 규모의 전고체 배터리 양산을 시작했습니다. 최대 700Wh/kg 수준의 차세대 초고에너지밀도 셀 상용화에 성공했습니다.",
-            "tags": [
-              "#TalentNewEnergy",
-              "#전고체배터리",
-              "#700Wh/kg",
-              "#양산개시"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-15",
-            "url": "https://autonews.gasgoo.com/articles/news/talent-new-energy-starts-production-at-solid-state-battery-plant-in-qianjiang-hubei-2132720277448220672"
-          },
-          {
-            "headline": "위라이언 600Wh/kg 실증 성공",
-            "summary": "위라이언 뉴에너지(WeLion)가 600Wh/kg급 리튬메탈 전고체 배터리의 드론 비행 실증을 완료했습니다. 기존 반고체 배터리 대비 비행시간을 106% 연장시키며 항공 모빌리티 분야로 영역을 확대했습니다.",
-            "tags": [
-              "#WeLion",
-              "#리튬메탈",
-              "#전고체배터리",
-              "#드론실증"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-14",
-            "url": "https://autonews.gasgoo.com/articles/news/welion-new-energy-600whkg-solid-state-battery-completes-flight-testing-doubling-drone-range-2132471191272882177"
+            "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/"
           }
         ]
       },
       {
-        "name": "글로벌 확장·제휴 및 시장 동향",
+        "name": "글로벌 시장 진출 및 해외 확산",
         "items": [
           {
-            "headline": "뷰익 Electra E7 한국 상륙",
-            "summary": "GM이 중국에서 개발한 뷰익(Buick)의 프리미엄 친환경차 브랜드 차종인 Electra E7을 첫 해외 진출국으로 한국 시장에 전격 출시했습니다. 글로벌 차종의 중국 중심 R&D 및 역수출 전략이 구체화되었습니다.",
+            "headline": "GM 뷰익 E7, 한국 진출 시작",
+            "summary": "제너럴 모터스(GM)가 중국 연구소에서 주도하여 개발한 뷰익 Electra E7의 해외 수출을 전격 시작합니다. 중국 외 첫번째 글로벌 진출 타깃 시장으로 한국을 선정하고 본격적인 판매 절차에 돌입할 예정입니다.",
             "tags": [
               "#GM",
-              "#Buick",
+              "#뷰익ElectraE7",
               "#한국시장",
-              "#글로벌진출"
+              "#중국산EV"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/gm-takes-china-developed-buick-electra-e7-overseas/"
           },
           {
-            "headline": "보야 Dream 9 홍콩 진출",
-            "summary": "보야(Voyah)가 우핸들 플래그십 MPV Dream 9을 109만 9,000홍콩달러에 홍콩 시장에 출시했습니다. 얼마 전 홍콩에 진출한 리오토(Li Auto)의 우핸들 리 메가(Li Mega)와 직접적인 경쟁 구도를 형성합니다.",
+            "headline": "보야, 홍콩서 우핸들 MPV 출시",
+            "summary": "동풍의 프리미엄 브랜드 보야(Voyah)가 우핸들 사양의 고급 MPV '드림 9'을 홍콩 시장에 1,099,000홍콩달러부터 출시했습니다. 이는 최근 홍콩에 진출한 리오토(Li Auto)의 우핸들 리 메가(Li Mega)와 직접적인 경쟁 구도를 형성하게 됩니다.",
             "tags": [
-              "#Voyah",
-              "#LiAuto",
-              "#홍콩시장",
-              "#우핸들MPV"
+              "#보야",
+              "#드림9",
+              "#우핸들MPV",
+              "#홍콩시장"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/voyah-launches-right-hand-drive-mpv-hk/"
           },
           {
-            "headline": "세레스 AIROB 로봇 브랜드 론칭",
-            "summary": "화웨이 협력사 세레스(Seres)가 신규 브랜드 AIROB을 발표하고 소비자용 로봇 사업에 진출했습니다. 이미 자사 스마트 공장 생산 라인에 휴머노이드 로봇을 투입해 실제 공정 작업을 수행시키고 있습니다.",
-            "tags": [
-              "#Seres",
-              "#AIROB",
-              "#휴머노이드",
-              "#로봇산업"
-            ],
-            "source": "CnEVPost",
-            "date": "2026-12-15",
-            "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
-          },
-          {
-            "headline": "BYD 영국 1,500kW 초고속 충전 구축",
-            "summary": "BYD가 영국 충전 네트워크 사업자 Be.EV와 손잡고 대당 최대 1,500kW급 초고속 충전기 300대를 영국 전역에 설치합니다. 유럽 내 친환경 인프라 주도권을 잡기 위한 파격적인 투자 조치입니다.",
+            "headline": "BYD, 영국에 1,500kW 초급속 충전소 구축",
+            "summary": "BYD가 영국의 전기차 충전 네트워크 운영사인 Be.EV와 파트너십을 체결했습니다. 커넥터당 최대 1,500kW의 출력 성능을 자랑하는 플래시 충전기(Flash Chargers)를 영국 전역에 설치하여 유럽 현지 충전 인프라 영향력을 확대합니다.",
             "tags": [
               "#BYD",
-              "#영국시장",
-              "#1500kW",
-              "#초고속충전"
+              "#영국",
+              "#초급속충전",
+              "#1500kW"
             ],
             "source": "CnEVPost",
             "date": "2026-12-15",
             "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/"
-          },
-          {
-            "headline": "체리·니오·JAC 합작법인 설립",
-            "summary": "체리자동차, 니오, JAC모터스가 순수전기차(BEV) R&D, 공급망 통합 관리, 산업용 소프트웨어 공동 개발을 목적으로 하는 전략적 합작법인(JV) 설립 계약을 체결하고 연합 전선을 구축했습니다.",
-            "tags": [
-              "#Chery",
-              "#Nio",
-              "#JAC",
-              "#합작법인"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-15",
-            "url": "https://autonews.gasgoo.com/articles/news/chery-nio-jac-and-two-other-parties-sign-jv-agreement-for-bev-rd-2132727058513715200"
-          },
-          {
-            "headline": "패러데이퓨처 완성차 철수 후 로봇 전환",
-            "summary": "패러데이퓨처(Faraday Future)가 자동차 제조 사업과 관련 자산을 전면 매각하고 피지컬 AI 및 AI 로보틱스 기반의 경량화 모빌리티 서비스 기업으로 전면 업종 전환을 추진한다고 발표했습니다.",
-            "tags": [
-              "#FaradayFuture",
-              "#사업전환",
-              "#AI로보틱스",
-              "#자산매각"
-            ],
-            "source": "Gasgoo",
-            "date": "2026-12-15",
-            "url": "https://autonews.gasgoo.com/articles/news/faraday-future-plans-to-exit-vehicle-manufacturing-and-shift-focus-to-robotics-2132719614995660801"
-          },
-          {
-            "headline": "중국 자동차 소비세 개혁 추진",
-            "summary": "중국 정부가 2027년부터 자동차 소비세 과세 단계를 기존 생산·수입 단계에서 소매 유통 단계로 전격 전환합니다. 지방정부의 소비 진작 유인을 강화해 자동차 내수 시장을 재활성화하려는 방침입니다.",
-            "tags": [
-              "#중국정책",
-              "#소비세개혁",
-              "#내수진작",
-              "#자동차세제"
-            ],
-            "source": "CnEVPost",
-            "date": "2026-12-14",
-            "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/"
           }
         ]
       }
     ],
-    "implications": "중국 전기차 및 배터리 공급망은 초고속 충전(1,500kW), 900V 고전압 플랫폼, L3 자율주행 상용화는 물론 600~700Wh/kg급 전고체 배터리 양산까지 성공시키며 글로벌 기술 격차를 더욱 넓히고 있습니다. 특히 GM이 중국 R&D 기반의 Electra E7을 한국 시장에 가장 먼저 선보인 점과 중국 OEM들이 아시아·유럽 인프라 망을 빠르게 잠식하고 있는 현상은 한국 시장 역시 중국산 EV 생태계의 직접 영향권에 들어섰음을 시사합니다. 따라서 한국 완성차 및 배터리 기업들은 기존 NCM 중심의 내구성에 안주하지 않고, 가격 경쟁력을 극대화한 LFP 기반 플랫폼 다변화와 함께 차세대 전고체 배터리 상용화 시점을 획기적으로 앞당기는 전략적 대응을 가속화해야 합니다."
+    "implications": "중국 전기차 및 배터리 산업은 단순 가격 경쟁력을 넘어 전고체 배터리 특허 선점, 800V 플랫폼 고도화, L3 자율주행 및 피지컬 AI 결합 등 기술적 완성도를 한 단계 끌어올리고 있습니다. 특히 GM이 중국에서 개발한 EV를 한국 시장에 퍼스트 라운드로 투입하고 BYD가 유럽 충전 인프라 구축과 우핸들 시장을 공략하는 등 해외 진출 방식이 매우 다변화되는 양상입니다. 이에 따라 한국 완성차 및 배터리 업계는 국내 시장으로 침투하는 중국산 기술 기반 차량에 대응할 가격·제품 경쟁력을 확보해야 하며, 전고체 및 소프트웨어 정의 차량(SDV) 분야에서 기술적 격차를 벌리기 위한 R&D 투자를 더욱 공격적으로 확대해야 합니다."
   },
   "patentTrends": {
     "keyTakeaways": [
@@ -24043,96 +24560,56 @@
   },
   "benchmarkingPoints": {
     "keyTakeaways": [
-      "중국 완성차 및 배터리 기업들은 800V~900V 고전압 시스템 및 5C~6C급 초고속 충전 기술을 신차에 적용하며 글로벌 네트워크를 확장하고 있으며, CATL 등 주요 배터리사들은 셀 및 팩 구조에서의 화학적 안정성과 밀봉성을 강화하는 특허 포트폴리오를 지속 확보하고 있습니다."
+      "중국 완성차 및 배터리 업계를 중심으로 800V~900V 고전압 플랫폼 기반 5C~6C 초고속 충전 기술과 BMS SW의 셀 외부 분리 등 차량-배터리 시스템 통합 설계가 급속히 고도화되고 있습니다."
     ],
     "categories": [
       {
         "name": "글로벌 신차·배터리 스펙 벤치마킹",
         "items": [
           {
-            "headline": "BYD Ti 7, 6.0C Peak 급속충전 및 1500kW 초고속충전 대응 사양 공개",
-            "whyNotable": "75 kWh Megawatt Flash-Charge Blade Battery를 탑재하여 6.0C Peak(최대 450kW) 충전 성능을 확보했으며, SOC 10%에서 80%까지 약 8분 30초가 소요됩니다. 영국 현지의 1,500kW 초고속 충전 네트워크 연동에 대응하도록 설계되었습니다.",
+            "headline": "BYD 핀드림스, 6.0C Peak 급속충전 대응 메가와트 플래시 차징 블레이드 배터리 적용",
+            "whyNotable": "BYD Ti 7 영국 사양은 75 kWh 용량의 Blade 배터리를 탑재하고 6.0C Peak(최대 450kW) 성능으로 SOC 10%에서 80%까지 약 8분 30초 만에 충전이 가능하도록 구현되었습니다. 이는 현지 1,500kW 초고속 충전 네트워크 연동을 고려한 C-rate 설계 실사례입니다.",
             "evidenceQuote": "6.0C Peak (최대 450kW) | SOC 10% → 80% (약 8분 30초)",
             "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 급속충전 성능은 SOC 10→80% 기준 몇 분대인지, 이 경쟁사 수치(약 8분 30초)와 비교 확인 필요",
+            "internalCheckQuestion": "당사 급속충전 C-rate는 C-rate 기준 얼마인지, 이 경쟁사 수치(6.0C Peak)와 비교 확인 필요",
             "tags": [
-              "#BYD",
-              "#초고속충전",
-              "#6C",
-              "#BladeBattery"
+              "#급속충전",
+              "#LFP",
+              "#C-rate"
             ],
             "source": "비야디 타이 7 영국 1500kW 초고속충전 대응형 (BYD Ti 7 UK Flash Charge Spec)",
             "date": "2026-12-15",
             "url": ""
           },
           {
-            "headline": "지커 009 Grand, 108 kWh 5C Qilin 배터리 및 최대 560kW 충전 구현",
-            "whyNotable": "CATL의 108 kWh 5C Qilin Battery(NCM)를 적용하여 최대 560kW 출력을 지원하며, SOC 10%에서 80%까지 11분 만에 충전이 가능합니다. 800V Silicon Carbide Dual Motor 시스템 기반으로 CLTC 702km 주행거리를 제공합니다.",
-            "evidenceQuote": "5.0C Peak (최대 560kW) | SOC 10% → 80% (약 11분)",
+            "headline": "BYD Yangwang U9, 듀얼 건 충전 시스템을 통한 500kW급 급속충전 성능 구현",
+            "whyNotable": "BYD Yangwang U9 서킷 에디션은 80.0 kWh LFP 블레이드 배터리를 기반으로 듀얼 건 충전 시스템을 적용하여 5.0C Peak(최대 500kW) 출력 및 SOC 10%에서 80%까지 약 9분의 충전 시간을 달성했습니다.",
+            "evidenceQuote": "5.0C Peak (최대 500kW) | SOC 10% → 80% (약 9분, 듀얼 건 충전 시스템)",
             "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 프리미엄 EV 급속충전 Peak 출력은 kW 기준 얼마인지, 이 경쟁사 수치(최대 560kW)와 비교 확인 필요",
+            "internalCheckQuestion": "당사 급속충전 시스템은 SOC 10→80% 기준 몇 분대인지, 이 경쟁사 수치(약 9분)와 비교 확인 필요",
             "tags": [
-              "#Zeekr",
-              "#QilinBattery",
-              "#CATL",
-              "#5C충전"
+              "#급속충전",
+              "#듀얼건충전",
+              "#초고속충전"
             ],
-            "source": "极氪 009 Grand 2027 Pre-Sales Edition (지커 009 그랜드 2027 사전계약 에디션)",
-            "date": "2026-12-10",
+            "source": "BYD Yangwang U9 Track Edition (비야디 양왕 U9 서킷 에디션)",
+            "date": "2026-12-16",
             "url": ""
           },
           {
-            "headline": "니오 ET5 투어링, 하이브리드 배터리 패키징 및 3분 배터리 스왑 스펙 적용",
-            "whyNotable": "CALB의 85 kWh NCM/LFP Hybrid 배터리를 기반으로 3.0C Peak(최대 240kW) 충전 및 SOC 10→80% 16분 충전 성능을 갖추었습니다. 동시에 3분 만에 교체가 가능한 배터리 스왑(Swapping) 기술을 통합 적용했습니다.",
-            "evidenceQuote": "3.0C Peak (최대 240kW) | SOC 10% → 80% (약 16분) / 3분 배터리 스왑(Swapping)",
+            "headline": "NIO ES9, 900V 고전압 배터리 패키지 기반 4.0C 급속충전 시스템 탑재",
+            "whyNotable": "NIO ES9 L3 자율주행 실증 에디션은 위란뉴에너지의 120 kWh 900V 고밀도 배터리 팩을 적용하여 4.0C Peak(최대 400kW) 충전 성능으로 SOC 10%에서 80%까지 약 12분 만에 충전하도록 설계되었습니다.",
+            "evidenceQuote": "120 kWh 900V High-Density Battery Pack",
             "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 배터리 교체/충전 시스템 대응 속도는 분 기준 얼마인지, 이 경쟁사 수치(3분 배터리 스왑)와 비교 확인 필요",
+            "internalCheckQuestion": "당사 고전압 배터리 시스템은 V 기준 얼마인지, 이 경쟁사 수치(900V)와 비교 확인 필요",
             "tags": [
-              "#NIO",
-              "#NCMLFPHybrid",
-              "#배터리스왑",
-              "#CALB"
+              "#900V",
+              "#초고속충전",
+              "#고밀도배터리"
             ],
-            "source": "니오 올 뉴 ET5 투어링 (NIO All-New ET5 Touring 2027)",
-            "date": "2026-12-14",
+            "source": "니오 ES9 L3 자율주행 실증 에디션 (NIO ES9 L3 Autonomous Test Spec)",
+            "date": "2026-12-15",
             "url": ""
-          }
-        ]
-      },
-      {
-        "name": "특허·기술 벤치마킹",
-        "items": [
-          {
-            "headline": "CATL, 전해액 부식 방지를 위한 엔드 캡 차단층 기술 특허 출원",
-            "whyNotable": "전해액과의 직접 접촉으로 발생하는 엔드 캡 내측 부식 및 부산물 생성을 방지하기 위한 구조입니다. 엔드 캡 표면 중 전해액 수용 공간과 인접한 영역에 특수 차단층(barrier layer)을 배치하여 화학적 안정성을 강화했습니다.(구체적 수치 미공개)",
-            "evidenceQuote": "엔드 캡 표면 중 전해액 수용 공간과 인접한 영역에 특수 차단층(barrier layer)을 배치하여 화학적 반응을 차단한다.",
-            "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 셀 엔드 캡 내부 화학적 내부식성 설계 표준은 기준 얼마인지, 이 경쟁사 기술(차단층 배치)과 비교 확인 필요",
-            "tags": [
-              "#CATL",
-              "#엔드캡",
-              "#차단층",
-              "#화학적안정성"
-            ],
-            "source": "CATL",
-            "date": "2026-09-03",
-            "url": "https://patents.google.com/patent/WO2026179429A1/en"
-          },
-          {
-            "headline": "CATL, 셀 단자 관통부 밀봉 및 누전 방지 구조 특허 확보",
-            "whyNotable": "전극 단자 관통부의 밀봉 불량에 따른 전해액 누출 및 외부 이물질 침입 위험을 차단하는 기술입니다. 셀 관통 홀 내측 지원 벽면에 평판형 전도부를 크게 형성하고, 벽면과 전도부 사이에 밀봉 부재(sealing member)를 협착 고정하는 구조를 적용했습니다.(구체적 수치 미공개)",
-            "evidenceQuote": "셀 관통 홀 내측 지원 벽면에 평판형 전도부를 크게 형성하고 벽면과 전도부 사이에 밀봉 부재(sealing member)를 협착 고정한다.",
-            "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 셀 단자 밀봉 구조의 누수/누전 방지 기밀성 스펙은 기준 얼마인지, 이 경쟁사 구조(평판형 전도부 및 밀봉 부재 협착)와 비교 확인 필요",
-            "tags": [
-              "#CATL",
-              "#단자밀봉",
-              "#전해액누출방지",
-              "#셀구조"
-            ],
-            "source": "CATL",
-            "date": "2026-09-03",
-            "url": "https://patents.google.com/patent/US2026261019A1/en"
           }
         ]
       },
@@ -24140,35 +24617,84 @@
         "name": "시장·공급망 동향 벤치마킹",
         "items": [
           {
-            "headline": "BYD, 영국 Be.EV와 협력하여 1,500 kW 초고속 충전기 네트워크 구축",
-            "whyNotable": "BYD는 영국 충전 네트워크 운영사인 Be.EV와 협력하여 커넥터당 최대 1,500 kW의 전력을 공급할 수 있는 초고속 충전기 300대를 영국 전역에 배치하기로 발표했습니다.",
-            "evidenceQuote": "BYD has partnered with UK charging network operator Be.EV to deploy 300 ultra-fast chargers capable of delivering up to 1,500 kW per connector across the UK.",
-            "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 해외 충전 인프라 연동 지원 전력 규격은 kW 기준 얼마인지, 이 경쟁사 수치(1,500 kW)와 비교 확인 필요",
+            "headline": "장안자동차 및 NXP, BMS 소프트웨어를 배터리 팩 외부 도메인 컨트롤러로 이관",
+            "whyNotable": "장안자동차와 NXP는 NEVO Q06 모델에서 하드웨어와 소프트웨어가 분리된 배터리 팩 아키텍처를 도입하여 배터리 관리 소프트웨어를 팩 내부가 아닌 차량 도메인 컨트롤러로 이관했습니다. 이는 배터리 팩 구조 간소화 및 차량 컴퓨팅 아키텍처 통합 추세를 보여줍니다.",
+            "evidenceQuote": "relocating battery management software from the battery pack to the vehicle's domain controller.",
+            "factLevel": "간접 서술",
+            "internalCheckQuestion": "당사 BMS 아키텍처 구조는 팩 제어기 분리 유무 기준 얼마인지, 이 경쟁사 수치(있으면)와 비교 확인 필요",
             "tags": [
-              "#BYD",
-              "#초고속충전인프라",
-              "#영국시장",
-              "#1500kW"
+              "#BMS",
+              "#도메인컨트롤러",
+              "#SW분리"
             ],
-            "source": "CnEVPost",
-            "date": "2026-12-15",
-            "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/"
+            "source": "Gasgoo",
+            "date": "2026-12-16",
+            "url": "https://autonews.gasgoo.com/articles/news/changan-nxp-move-battery-management-software-out-of-battery-pack-2133124303637643265"
           },
           {
-            "headline": "중국 월간 전기차 배터리 탑재량 100 GWh 돌파 (2026년 11월 기준)",
-            "whyNotable": "2026년 11월 중국 내 순수 전기차 배터리 설치량이 전년 동기 대비 31.8% 증가한 123.3 GWh를 기록하며 사상 처음으로 월간 100 GWh를 초과했습니다.",
-            "evidenceQuote": "China's domestic monthly EV battery installations rose 31.8% year-on-year to reach 123.3 GWh in November, exceeding 100 GWh for the first time on record.",
+            "headline": "중국 정부, 충돌 사고 후 60분간 배터리 무화재 안전기준 강화 추진",
+            "whyNotable": "중국 정부는 전기차 충돌 사고 발생 후 60분 동안 배터리 화재가 발생하지 않아야 한다는 수준의 강화된 안전규정 도입을 추진 중입니다. 이는 열전달 지연 및 팩 차원의 안전 설계 기준 향상을 요구합니다.",
+            "evidenceQuote": "\"충돌 후 60분간 배터리 화재 없어야\" 중국, 전기차 안전기준 강화 추진",
             "factLevel": "직접 인용",
-            "internalCheckQuestion": "당사 주요 타깃 시장 내 월간 배터리 사용량 성장률은 % 기준 얼마인지, 이 경쟁 시장 수치(전년 대비 31.8% 증가, 123.3 GWh)와 비교 확인 필요",
+            "internalCheckQuestion": "당사 충돌 열전류 지연 시간은 분 기준 얼마인지, 이 경쟁사 수치(60분)와 비교 확인 필요",
             "tags": [
-              "#중국배터리시장",
-              "#배터리탑재량",
-              "#123.3GWh"
+              "#안전기준",
+              "#열화재",
+              "#충돌안전"
             ],
-            "source": "CnEVPost",
-            "date": "2026-12-15",
-            "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/"
+            "source": "다나와 자동차",
+            "date": "2026-12-16",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PSm5hd1dycGxXbmUzaHhEZXAtZnNwU3Z4S0hIakw3cDJxUzZSRGtKUXE5bE5ST0sxQlppSkZsUi15dmZDenZmaG1seGYzV3hFSVE?oc=5"
+          },
+          {
+            "headline": "지리자동차, 2,250kW급 12C 슈퍼차저에 AI 제어 기술 통합",
+            "whyNotable": "지리자동차는 최대 2,250 kW 출력을 제공하는 12C 슈퍼차저에 AI 기술을 통합하여 충전 제어 알고리즘을 운용하고 있음을 밝혔습니다.",
+            "evidenceQuote": "integrated into its 12C superchargers capable of delivering up to 2,250 kW.",
+            "factLevel": "간접 서술",
+            "internalCheckQuestion": "당사 슈퍼차저 대응 출력은 kW 기준 얼마인지, 이 경쟁사 수치(2,250 kW)와 비교 확인 필요",
+            "tags": [
+              "#12C충전",
+              "#AI충전제어",
+              "#초고속충전기"
+            ],
+            "source": "CarNewsChina",
+            "date": "2026-12-16",
+            "url": "https://carnewschina.com/2026/12/16/geely-comments-on-use-of-ai-for-charging-electric-cars/"
+          }
+        ]
+      },
+      {
+        "name": "특허·기술 벤치마킹",
+        "items": [
+          {
+            "headline": "CATL, 엔드 캡 내측 차단층 배치를 통한 전해액 부식 방지 특허 출원",
+            "whyNotable": "전해액 접촉으로 인한 엔드 캡 내측 부식 및 부산물 생성을 억제하기 위해, 전해액 수용 공간과 인접한 엔드 캡 표면에 특수 차단층(barrier layer)을 형성하는 물리적 구조를 특허로 출원했습니다.",
+            "evidenceQuote": "엔드 캡 표면 중 전해액 수용 공간과 인접한 영역에 특수 차단층(barrier layer)을 배치하여 화학적 반응을 차단한다.",
+            "factLevel": "직접 인용",
+            "internalCheckQuestion": "당사 셀 엔드 캡 내식성 구조는 차단층 유무 기준 얼마인지, 이 경쟁사 수치(있으면)와 비교 확인 필요",
+            "tags": [
+              "#엔드캡",
+              "#차단층",
+              "#전해액부식"
+            ],
+            "source": "CATL",
+            "date": "2026-09-03",
+            "url": "https://patents.google.com/patent/WO2026179429A1/en"
+          },
+          {
+            "headline": "CATL, 전극 단자 관통부 평판 전도구조 및 밀봉 부재를 결합한 누출 방지 특허 출원",
+            "whyNotable": "전극 단자 관통부의 밀봉 불량에 따른 전해액 누출을 막기 위해 셀 관통 홀 내측 지원 벽면에 평판형 전도부를 확대 형성하고 밀봉 부재를 협착 고정하는 단자 구조 기술을 출원했습니다.",
+            "evidenceQuote": "셀 관통 홀 내측 지원 벽면에 평판형 전도부를 크게 형성하고 벽면과 전도부 사이에 밀봉 부재(sealing member)를 협착 고정한다.",
+            "factLevel": "직접 인용",
+            "internalCheckQuestion": "당사 전극 단자 밀봉 구조 방식은 기밀성 설계 기준 얼마인지, 이 경쟁사 수치(있으면)와 비교 확인 필요",
+            "tags": [
+              "#단자밀봉",
+              "#전해액누출방지",
+              "#셀구조"
+            ],
+            "source": "CATL",
+            "date": "2026-09-03",
+            "url": "https://patents.google.com/patent/US2026261019A1/en"
           }
         ]
       }
@@ -24652,44 +25178,44 @@
   ],
   "status": {
     "vehicles": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36,
-      "lastAddedAt": "2026-12-16T05:28:55.264116+09:00"
+      "lastAddedAt": "2026-12-16T21:35:07.918735+09:00"
     },
     "news": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36
     },
     "chinaNews": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36
     },
     "newsBriefing": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36
     },
     "chinaNewsBriefing": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36
     },
     "benchmarkingPoints": {
-      "lastSuccessAt": "2026-12-16T05:28:55.264116+09:00",
-      "lastAttemptAt": "2026-12-16T05:28:55.264116+09:00",
+      "lastSuccessAt": "2026-12-16T21:35:07.918735+09:00",
+      "lastAttemptAt": "2026-12-16T21:35:07.918735+09:00",
       "state": "ok",
       "reason": "",
       "staleAfterHours": 36
