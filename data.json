@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:33:18.947385+09:00",
+  "generatedAt": "2026-12-20T15:41:18.712399+09:00",
   "vehicles": [
     {
       "id": "bmw_i4_edrive40_grancoupe_2027",
@@ -23487,13 +23487,58 @@
   ],
   "news": [
     {
+      "title": "배터리 자립 실패한 유럽…\"韓·中 94% 장악\" - 지디넷코리아",
+      "summary": "배터리 자립 실패한 유럽…\"韓·中 94% 장악\" - 지디넷코리아",
+      "source": "지디넷코리아",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EQ3pnbTNoM1hXR3FtSl9VZERSNzl0MXpLVk9sLUVZUTlJNXBLb1VKX0lnQTRDUkVKUXNUSnFpMVZkVHZ2eEFGQjFyVmw1TDFZN1BUQm1n?oc=5",
+      "linkType": "rss",
+      "id": 1
+    },
+    {
+      "title": "[2026결산/배터리] EV 보릿고개 뚫은 `북미 ESS` 승부수… K-배터리 3사 체질 전환 원년 - 디지털데일리",
+      "summary": "[2026결산/배터리] EV 보릿고개 뚫은 `북미 ESS` 승부수… K-배터리 3사 체질 전환 원년 - 디지털데일리",
+      "source": "디지털데일리",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15NVVLYk5yZF9rNFN5UFJGWHJ4Ukg5d1luS1pTQ0NOUE81dUdVb3lKTHo5MVJWSzAta1RFUnphLU8weXBZOHBkVTBpcmlOdzRRazZsQnVHcTNXWTVmOS1Hc2dxRUw?oc=5",
+      "linkType": "rss",
+      "id": 2
+    },
+    {
+      "title": "美 배터리 관세 변수 부상…K-배터리 업계 긴장 [위클리배터리] - 디지털데일리",
+      "summary": "美 배터리 관세 변수 부상…K-배터리 업계 긴장 [위클리배터리] - 디지털데일리",
+      "source": "디지털데일리",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDRXItOFpiTDRidzBWZDV1YlFjZlJfUHpQNm04SE9pQ0c2RUkxM2FyaEswQ0JfLWVNNXdTR2Nub1VSY1U1bDZWdXhZVmhfbGdscGU4eGRhaXZPZUE0cF9KMXBSbjA?oc=5",
+      "linkType": "rss",
+      "id": 3
+    },
+    {
+      "title": "전기차 배터리 안전 수요에 세계 내열성 폴리이미드 분리막 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "summary": "전기차 배터리 안전 수요에 세계 내열성 폴리이미드 분리막 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "source": "IndexBox",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaEl6WHlLaUliM0wzQmJJeGFadUYzYlFoS09wZXFPTTBLajBiRWNpMURrQVpqdV85SkFoS0stQ1RuVFFobGduS3BzejloSWRfNnc3dVYxRnpxTGNId2pudzE5akNZUFRMNTlXeTJZOWZSOE9xTHBobTluUlFqT1FkY1ZmVXhLc2NXNVlfREhHZGdzYklXNHJNQ0I2elI5dWZTdkRkcE9oUWtOX3pxQV9TSVZrYWFZN2g1RVNhN2RSNkRMWmQtQkI5dkFzNS1aMlF5UFdtSk9DNkRWU0ZnLXhMLS13?oc=5",
+      "linkType": "rss",
+      "id": 4
+    },
+    {
+      "title": "퀀텀스케이프, AI 데이터센터용 전고체 배터리 상용화 박차…2028년 생산 목표 - 더구루",
+      "summary": "퀀텀스케이프, AI 데이터센터용 전고체 배터리 상용화 박차…2028년 생산 목표 - 더구루",
+      "source": "더구루",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43ZUVhNXRHYWR5YnR2VzNEWTVOaUVHX040WDlvaHZNdjRZZWhoZ0NIS1MwNWdjTVZpWkI1a0g2dG9JTllZelNtMjZmQm5nQV9qaHMxU2l5Z1V5SVNYQkk0UVBTNA?oc=5",
+      "linkType": "rss",
+      "id": 5
+    },
+    {
       "title": "그룹14, 美 배터리 소재 공장 완공 초읽기…내년 중반 상업 생산 돌입 - 더구루",
-      "summary": "배터리 소재 기업 그룹14이 실리콘 음극재 양산 등을 위한 미국 배터리 소재 공장을 완공하고 내년 중반 상업 생산에 돌입합니다.",
+      "summary": "그룹14, 美 배터리 소재 공장 완공 초읽기…내년 중반 상업 생산 돌입 - 더구루",
       "source": "더구루",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbGpBaGF4NHAwZ1ZxYU1tWlppcVR6UENNQUUxOGtNX0c3VkxWOFY0ekJmRHJrWF93X010dkFXemNkTERreTVJb0hleEFRT2owejNNNFhmNzctN3FOZTZmeUFqSQ?oc=5",
       "linkType": "rss",
-      "id": 1
+      "id": 6
     },
     {
       "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 전고체, 2027년 상용화 시간표 지켜질까…6가지 주장 검증 - 더구루",
@@ -23502,7 +23547,7 @@
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtYVZQU011d3pFbUJLSWdtajBVbVAtWmk0TnU3WU1UN3dnaFotN1FXNGlGY0twMnlMaENRXzNLWUJxQVQ2YU5LREpJWVNSa0FGdVZkRnlaWVM0WlhfbmlMUTFpZw?oc=5",
       "linkType": "rss",
-      "id": 2
+      "id": 7
     },
     {
       "title": "LG엔솔, 배터리 수주 분석 '14일 → 1시간' - 머니투데이",
@@ -23511,16 +23556,16 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yX1N0WVEzczhTc1RVdW1pa1ZuZkM3d0pnUnlUV3ZLV0hBSUJRdHAwS2dNcUtHRmg3VV9zSWg0ODQ3Ql9IdGUyMHhSZWI3TnVTcUpJRFRBOU1wSnNyVlBSdFBZRm85TGp6YTZIN9IBckFVX3lxTE8tVjR6LWV2ZGJGdC1GbUdvSWhnLS1GazMyRE0zT2dKMzZqOUJ1OXpyZE43MzJReDFfOHBIeUFtbm5OeHlaclFyWjd0SlBlN052eWo0UjN4MmhxWV91NVc0OUVVc1A0OW0yTkctR2Y2OV9FQQ?oc=5",
       "linkType": "rss",
-      "id": 3
+      "id": 8
     },
     {
       "title": "환경공단, 사용후 LFP배터리 재활용 실증센터 착공…핵심광물 공급망 강화 - 에너지경제신문",
-      "summary": "환경공단과 포항시가 연간 600톤 규모의 사용후 LFP 배터리에서 리튬 등 핵심 광물을 회수하는 재활용 실증센터를 착공했습니다.",
+      "summary": "환경공단, 사용후 LFP배터리 재활용 실증센터 착공…핵심광물 공급망 강화 - 에너지경제신문",
       "source": "에너지경제신문",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xc2RTU1B2X2ZiZDk5RWxrdlVxdlFNNk96aTkza1VlR3pmLTAxaUNFMERsZi1oc1RON2FIeHotQW1HWlhSb2w1MFY0eHRqYXNGcWZhbEtUSFBwUWM?oc=5",
       "linkType": "rss",
-      "id": 4
+      "id": 9
     },
     {
       "title": "에코프로, 내년 사업화에 나설 5대 중점기술 선정…`R&D 보고 및 토론회`에서 도출 - 매일신문",
@@ -23529,25 +23574,25 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wYzJUZDVMVl9NQ2pJeGIwSXVaTkhjOFUzZk9Yd1JWNXc3OUd4VXhwbmltY3R5ZmtGYWdGbU9UUldKdmlUVmZ0dlJhc3ZEb1lqV1BoaUN5N19aX2QydGdmVW53?oc=5",
       "linkType": "rss",
-      "id": 5
+      "id": 10
     },
     {
       "title": "보급형 전기차 노리는 K-배터리…미드니켈·LMR 투트랙 [배터리레이다] - 디지털데일리",
-      "summary": "국내 배터리 업계가 보급형 전기차 시장 공략을 위해 미드니켈과 LMR(망간 리치) 양극재 개발 및 양산 기술 확보 투트랙 전략을 추진합니다.",
+      "summary": "보급형 전기차 노리는 K-배터리…미드니켈·LMR 투트랙 [배터리레이다] - 디지털데일리",
       "source": "디지털데일리",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tZ2g4NVM0Q3NnYjRkRTNfRXNrS3paRGFsUlRyMXA3LTJkMm4xOEFwcE5fUkRaazgtTGRNakx4ZlRVQ0hYSU4wMG9NVFMydTctU2s5SHN0UzZ0QWJFMnpRVXo0VHQ?oc=5",
       "linkType": "rss",
-      "id": 6
+      "id": 11
     },
     {
       "title": "TS \"전기차 사용후 배터리 안전관리 체계 구축\" - 글로벌이코노믹",
-      "summary": "한국교통안전공단(TS)이 전기차 사용후 배터리의 성능과 안전성을 진단하고 평가하는 국가 차원의 통합 안전관리 체계를 구축합니다.",
+      "summary": "TS \"전기차 사용후 배터리 안전관리 체계 구축\" - 글로벌이코노믹",
       "source": "글로벌이코노믹",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFhoalRnT1FZblpETE02SG1nRDhZcldMT1lndWJ2WnVUYzJVaVUtclVYSFQ4Wkh5OWJQLV9HVC1xM2loRkZzZVNLLXZMWjI1TmUzOWtuS2tXWmdSSWc0cjZvMzdURzBnNUpyRXdMR0RSd25qOUQycEFUTEhkU1dBSDY1eGU?oc=5",
       "linkType": "rss",
-      "id": 7
+      "id": 12
     },
     {
       "title": "삼성SDI, 美 단독공장 핵심장비…'필에너지 vs. 티더블유' - 디일렉",
@@ -23556,7 +23601,7 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14STVQYk9ZNlEzcTJPX2ozdU9ucWJmQ0JZU0Z1NDNDOXk5UEh6dVA3Q1BreC1UWlJMQndjU3hJS1VpczhSMUI0SkFWZS02ZjZwRW1Kakh5UmNJcmxjQ2dObFowRXZCUQ?oc=5",
       "linkType": "rss",
-      "id": 8
+      "id": 13
     },
     {
       "title": "포스코퓨처엠, 글로벌 배터리사에 음극재 공급…4200억원 규모 - 서울경제",
@@ -23565,113 +23610,68 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NGtUTkxzMUxNTWtsYjJCdlZZa09helJwNjZiVUdWOEdHQkp6c1prbzJGSTBEWk9TZWItTjFVQ0FpY0lBeFgzRGoyWGxVenJIWEHSAVNBVV95cUxQUXNoSjJCV2NVX0pSclNYbWQ4QjNJTG4zUDRLeDVVeThOR0oxVUh0TFRfTW9veU1fdzh4c0dJRjdnMXFXcGpqY0JTU05qaWNaOVFMUQ?oc=5",
       "linkType": "rss",
-      "id": 9
+      "id": 14
     },
     {
       "title": "동화일렉트로라이트, 美 ESS용 전해액 3만t 추가 수주 - 한국경제",
-      "summary": "동화일렉트로라이트가 미국 ESS(에너지저장장치) 시장을 겨냥해 3만 톤 규모의 전해액 공급 계약을 추가 수주했습니다.",
+      "summary": "동화일렉트로라이트, 美 ESS용 전해액 3만t 추가 수주 - 한국경제",
       "source": "한국경제",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TzhMS2U1eFFzcWVYZFphWVl6NloydVVtLVhSQ0VMbDE5b2J1YU82Q2s4QjJRQVBxM01YX0sxZjJTbVAzWU5FX2pjNVNtWS01d185bEtMLWFyZw?oc=5",
       "linkType": "rss",
-      "id": 10
+      "id": 15
     },
     {
       "title": "배터리 설계 2주서 하루로…AI 도입하니 ‘데이터 가공’이 발목 - 산업일보",
-      "summary": "배터리 개발 및 셀 설계 과정에 AI를 적용해 기간을 절감하고 있으나, 학습 데이터 가공 프로세스가 핵심 이슈로 부각되고 있습니다.",
+      "summary": "배터리 설계 2주서 하루로…AI 도입하니 ‘데이터 가공’이 발목 - 산업일보",
       "source": "산업일보",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DMjQtZ0M1U05ZbnJSaXZ1SW0tWTd3eDkwUlgzUGp6ZUxBT3pQS2ZsUUk4OXVncTBITmpZeTNKdzYwQndf?oc=5",
       "linkType": "rss",
-      "id": 11
-    },
-    {
-      "title": "견고한 접착과 정밀 탈착을 동시에…테사와 트럼프, 전기차 배터리 위해 접착과 레이저 기술 결합 - 뉴시스",
-      "summary": "테사와 트럼프가 협력해 전기차 배터리 셀 및 팩의 견고한 접착과 수력·재활용 시 정밀 탈착이 가능한 레이저 결합 기술을 개발했습니다.",
-      "source": "뉴시스",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnSlVJWmppNjVRRV9faC1oSHNBakNMWWIzUkdkSFBuTDk0Vlctcm5pR0ktSi0taG8xMHIybTFhX2V6MFVhQTFOMVQweHhfV2FzWWtzUmhhMW1sby1Id2pRMw?oc=5",
-      "linkType": "rss",
-      "id": 12
-    },
-    {
-      "title": "경남대, 경진대회서 전기차 배터리 감지 기술 대상 - 메트로신문",
-      "summary": "경남대학교 연구진이 경진대회에서 전기차 배터리의 열폭주 및 이상 상태를 사전 감지하는 기술로 대상을 수상했습니다.",
-      "source": "메트로신문",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTWtyZVNMbHZ5Qkp5X0kteEd1MFlNSTRhS192N0tDNE1UYnAzaHVTVHlXckQtMVNtTzhCVmRway1XTW1aR0NuTy10bnAzNzdvTlMxYXRXSWVkdUpPdXkwcA?oc=5",
-      "linkType": "rss",
-      "id": 13
-    },
-    {
-      "title": "현대차-LG엔솔 합작사, 유진테크놀로지 배터리 핵심부품 채택 - 디일렉",
-      "summary": "현대차와 LG에너지솔루션의 인도네시아 합작공장에서 배터리 셀 정밀 가공을 위해 유진테크놀로지의 노칭 금형 부품을 채택했습니다.",
-      "source": "디일렉",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53NUk0c0k5VzF3TTFhYl9yMDZaWWJ2X0M3U2NyX2I1bFRVcXpmNUlvV1pPX1NHM0kySVZnNVdwYWlHM0NCOXg1SjBuZGtrQzgtLWcyUGl1LXE2MzBGQ1NsbmRYU0hLZw?oc=5",
-      "linkType": "rss",
-      "id": 14
-    },
-    {
-      "title": "서울시가 전기차 배터리 화재를 1~2분 안에 진압할 수 있는 물탱크를 개발했다. - Vietnam.vn",
-      "summary": "서울시 소방재난본부가 좁은 공간에서도 전기차 배터리 열폭주를 1~2분 내에 신속하게 진압할 수 있는 이동형 소화수조 기술을 개발해 현장 보급합니다.",
-      "source": "Vietnam.vn",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT3JCTGoxcHVUZ040UE0wZlVPUzlWUnVhckxPSlZZYnh6Rmhjc2Q0Y3FLS1ZJa0g4V0E1RzJwV0dKWk41M0l6M3U0MXNGd0dHU3BFUjQ5cW02c05neGw4X2JJaG5GUXFTejFLYTF0M0tRcVV1S2ZqaFhDOG1Zak9VekduNWlubTJzdDU1dHE3QTk1U0ZnVWc?oc=5",
-      "linkType": "rss",
-      "id": 15
-    },
-    {
-      "title": "SK온 헝가리 배터리 공장 오염물질 기준치 초과 배출로 가동 일시중단, \"예방조치 즉시 시행\" - 비즈니스포스트",
-      "summary": "SK온의 헝가리 배터리 생산 공장이 제조 공정 중 오염물질 기준치 초과 배출로 인해 일시 가동 중단 조치와 예방 조치에 들어갔습니다.",
-      "source": "비즈니스포스트",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQbV9mTTc3cGJLTHpuZlk4ekEyOHJNUkMyY0dYY1NiOFdMc1hxTkQwYm1IdDRiT1ZPTFNJNXRhU2Z1dTUwR19Hc3E3VUxiVG9fSm01T0tyeEJTbFZXY0syZ0d2Qk9LVnBfQ0p0NTVWdXd0Q2M?oc=5",
-      "linkType": "rss",
       "id": 16
     },
     {
-      "title": "배터리 염폐수 ‘자원’으로 바꾼다 - 동아일보",
-      "summary": "배터리 제조 공정에서 배출되는 염폐수 내 유용한 화학 자원을 회수하여 재활용하는 친환경 공정 기술이 개발되었습니다.",
-      "source": "동아일보",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oQ2t0MXd1YVAzTWpCUUtqUkQ3eDVGOWk2MUlLY3Y2cjNELTR0dUR3RUtoU3FKNkJ2dTJmNzBQcmxoSU1kOENKZjJqcnFMSW5jQ0RZSTN4UUUwdXZoSmVBTTFIY3p6d3ZDOVJiT3VyU3I3YzhESXc?oc=5",
+      "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개 - 아이뉴스24",
+      "summary": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개 - 아이뉴스24",
+      "source": "아이뉴스24",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0X2pMQ1dWaDJKODRxU2xPTi1BQi1XUmUybTRCcF8xU3dWRkwycjRZR1ZncG5SUUlxMHB3dFpVQUhlNEZHaDVpSTRsMA?oc=5",
       "linkType": "rss",
       "id": 17
     },
     {
-      "title": "독자 전해질 기술로 배터리 안전성 향상 - 동아일보",
-      "summary": "고온 내구성과 리튬 이온 수송 효율을 높인 독자 전해질 소재 기술 개발을 통해 배터리의 안전성을 개선했습니다.",
-      "source": "동아일보",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zcDF6TG9Sa1BjNTFkX1YyZkhZV3c5bU8wYTd5aXVGQ2VmY0xVd1E3MlhGRnc5UFM0cE5uSXp1aGhHaHBaLTdzSk9ya21nRXV5QVdWb0tXUkJ1UWcxN3dUektha0ZFWEI4OEZwWnk1d0R2NnczOFHSAWZBVV95cUxPNEI2OXU4dS1PUHQyYzM3M0tsd2NfMHlVYWtmTE03dFI4azJNQlh4V1F0bEtEZWh3SzRSVWVvRmZkcG9NZEN5cWRtRnNMV2pLeTkxQXJpYWZaeHlWNVFQQmU2azY4c3c?oc=5",
+      "title": "유럽 전기차 배터리 94% 韓·中산…K배터리, 현지 생산 넘어 공급망 경쟁 - 아시아타임즈",
+      "summary": "유럽 전기차 배터리 94% 韓·中산…K배터리, 현지 생산 넘어 공급망 경쟁 - 아시아타임즈",
+      "source": "아시아타임즈",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GV0VRVUtfak5LclJYQXdndGI1NWlaSElqTmNoTFFtSkVkajA3TjNnN0NCai1GYl9NOHFFanV4MUVacFVJWWpTTzUyRFVvM3hGM1M3ejNTY0JBc2tXRGc?oc=5",
       "linkType": "rss",
       "id": 18
     },
     {
-      "title": "니콜라 배터리 화재 조사…LG 美 법인 3곳 소환장 - IT조선",
-      "summary": "미국 당국이 니콜라 수소·전기트럭의 배터리 화재 원인을 규명하기 위해 LG에너지솔루션 미국 법인 3곳에 소환장을 발송하고 기술적 결함 여부를 조사 중입니다.",
-      "source": "IT조선",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtd0NBQ1BQcTBWWGxYVUpUTUxzQkdOamgyTUk2UXU0SVY0NGk4VTFxU0dwZjNSLXNWUzZFTGlUaUhjWXhPbWk0MUJwb21mZjVvSEdKTDhiWnVhbUNUdnQwQkZMWXRQWU10cVUtVXFfajTSAXRBVV95cUxPVkl6V1JiWDV0bWU0WURHUWcyclp5UmNQRk9wWS1pOUVYRlBQT3lLZGRnWXZZZjAtd3JxRmhIOXFzdmEzZTZaZ0NuNWszQkhtYml6MzgzQlF3bHgwNHhQSThWNE1UY2U0U1FpS0J6c1BObE1iMw?oc=5",
+      "title": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아 - 전남일보|진일보",
+      "summary": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아 - 전남일보|진일보",
+      "source": "전남일보|진일보",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZDRjSENCbmdUVmxZc2p5QmQ2Q3VmZmhmOW5TMDFMRE1uZGdqUmd6ZzdHcVcyNHRidVlZV2NBcTA4NUFUM2wteENMM2NnSnFRSTFmNnhGb1dhUTFNMjhjTkZBRkp2MFZ2QWJ3Y0taaw?oc=5",
       "linkType": "rss",
       "id": 19
     },
     {
-      "title": "포항시, LFP 폐배터리 재활용 실증센터 착공 - 투데이에너지",
-      "summary": "포항시에 연간 600톤 규모의 폐LFP(리튬인산철) 배터리에서 리튬 등 핵심 원소재를 추출하고 재활용성을 실증하는 기술개발 센터가 착공되었습니다.",
-      "source": "투데이에너지",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TNzFuSUtiTzVTelZmQ2RHVGczbncteUFVZTEtZ3JfelQzMi1yREt3NHpMRzJDbjIxcmlmdWN4OEdmXzBNMVJkR3BqWHlhemI2WjRPTkp0a0tOTEQ5Y3FTS0Y0aUpQaHlaeVNabUJn?oc=5",
+      "title": "'유럽 전기차 94% 韓·中 배터리 탑재' 한국 57%·중국 37%, 공급망 장악 - 다나와 자동차",
+      "summary": "'유럽 전기차 94% 韓·中 배터리 탑재' 한국 57%·중국 37%, 공급망 장악 - 다나와 자동차",
+      "source": "다나와 자동차",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMcmhOQTc5ampDd1N0VGxPOVpzN25OeUFwWnlnOWpZc01fM0dRbS0zTGJNWkJxZVJlaDl4MnpXbFM3cEp3cHBUQ1VxYVJRd3h6aWc?oc=5",
       "linkType": "rss",
       "id": 20
     }
   ],
   "fx": {
-    "usdKrw": 1343.96,
-    "eurKrw": 1436.98,
-    "cnyKrw": 200.28,
-    "updatedAt": "2026-12-19T15:33:19.453472+09:00"
+    "usdKrw": 1342.84,
+    "eurKrw": 1435.27,
+    "cnyKrw": 200.02,
+    "updatedAt": "2026-12-20T15:41:19.166532+09:00"
   },
   "newsBriefing": {
     "keyTakeaways": [
@@ -23940,49 +23940,112 @@
   },
   "chinaNews": [
     {
-      "title": "Regulators find design flaw in Huawei-backed Maextro V800 brake pedal, 25,321 vehicles are recalled",
-      "summary": "Chinese regulators identified a design flaw in the brake pedal of the Huawei-backed Maextro V800, leading JAC to recall 25,321 vehicles.",
-      "source": "CarNewsChina",
-      "date": "2026-12-19",
-      "url": "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/",
+      "title": "Nio launches all-new ET5T, seeking its next growth driver after third-gen ES8's success",
+      "summary": "The Nio brand has rolled out its first single-motor model, lowering the ET5T's starting price including the battery by 6.44% to 278,800 yuan ($41,600). Read the full article on CnEVPost .",
+      "source": "CnEVPost",
+      "date": "2026-12-20",
+      "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/",
       "linkType": "rss",
       "id": 1
     },
     {
-      "title": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful",
-      "summary": "CATL has filed a lawsuit against the US Department of Defense to challenge its military designation, asserting that it produces batteries strictly for civilian applications.",
-      "source": "CnEVPost",
-      "date": "2026-12-18",
-      "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+      "title": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
+      "summary": "Borgward went bust 65 years ago, and Germans still love it: what can Chinese automakers learn?",
+      "source": "CarNewsChina",
+      "date": "2026-12-20",
+      "url": "https://carnewschina.com/2026/12/20/borgward-went-bust-65-years-ago-and-germans-still-love-it-what-can-chinese-automakers-learn/",
       "linkType": "rss",
       "id": 2
     },
     {
-      "title": "Xpeng reportedly spinning off Turing chip unit, following Nio and Li Auto in seeking external funding",
-      "summary": "Xpeng is reportedly spinning off its Turing chip unit to seek external funding, adopting a strategy similar to Nio and Li Auto to reduce R&D expense pressures.",
-      "source": "CnEVPost",
-      "date": "2026-12-18",
-      "url": "https://cnevpost.com/2026/12/18/xpeng-spinning-off-turing-chip-unit-external-funding/",
+      "title": "Regulators find design flaw in Huawei-backed Maextro V800 brake pedal, 25,321 vehicles are recalled",
+      "summary": "Regulators find design flaw in Huawei-backed Maextro V800 brake pedal, 25,321 vehicles are recalled",
+      "source": "CarNewsChina",
+      "date": "2026-12-19",
+      "url": "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/",
       "linkType": "rss",
       "id": 3
     },
     {
-      "title": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam",
-      "summary": "BYD's first overseas technology-partnership battery plant has opened in Vietnam with an initial capacity of 3 GWh, planned to expand to 6 GWh in phase two.",
+      "title": "BYD to launch Denza Z electric supercar in China at end of December after Nürburgring record",
+      "summary": "Pre-sales of the Denza Z began in China in July, with prices ranging from 680,000 yuan ($101,400) to 1,180,000 yuan across 3 variants. Read the full article on CnEVPost .",
       "source": "CnEVPost",
-      "date": "2026-12-18",
-      "url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+      "date": "2026-12-19",
+      "url": "https://cnevpost.com/2026/12/19/byd-to-launch-denza-z-china-end-dec/",
       "linkType": "rss",
       "id": 4
     },
     {
+      "title": "Huawei partner JAC recalls over 25,000 Maextro vehicles as probe confirms brake pedal design flaw",
+      "summary": "The recall covers all 3 Maextro models currently on sale, with the flagship S800 sedan accounting for 83.6% of the total. Read the full article on CnEVPost .",
+      "source": "CnEVPost",
+      "date": "2026-12-19",
+      "url": "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/",
+      "linkType": "rss",
+      "id": 5
+    },
+    {
+      "title": "All-new Nio ET5 Touring started presales at 25,470 USD with BaaS",
+      "summary": "All-new Nio ET5 Touring started presales at 25,470 USD with BaaS",
+      "source": "CarNewsChina",
+      "date": "2026-12-19",
+      "url": "https://carnewschina.com/2026/12/19/all-new-nio-et5-touring-started-presales-at-25470-usd-with-baas/",
+      "linkType": "rss",
+      "id": 6
+    },
+    {
+      "title": "Mazda’s China-built EV exports hit 70,000 after December surge",
+      "summary": "Mazda’s China-built EV exports hit 70,000 after December surge",
+      "source": "CarNewsChina",
+      "date": "2026-12-19",
+      "url": "https://carnewschina.com/2026/12/19/mazdas-china-built-ev-exports-hit-70000-after-december-surge/",
+      "linkType": "rss",
+      "id": 7
+    },
+    {
+      "title": "NIO opens pre-orders for all-new ET5 Touring, starting at 278,800 yuan with battery",
+      "summary": "Gasgoo Munich- On December 19, NIO officially unveiled its all-new ET5 Touring (ET5T) at NIO Day 2026 in Wuhan, Hubei Province, and opened reservations for the model. Prices start at RMB 278,800 with the battery included, or RMB 170,800 under NIO's Battery as a Service (BaaS) subscription scheme. Image source: NIO The new ET5T moves from the mid-size to the mid-to-large-size electric tourer segment, featuring a larger body, a new-generation vehicle architecture, and comprehensive upgrades to its intelligent driving, digital cockpit, and chassis systems. Key Takeaways The all-new ET5T is offered in three variants, priced from RMB 278,800 to RMB 318,800 with the battery included. The model comes standard with a 102-kWh battery and adopts a 900V high-voltage architecture. Its driver assistance system features NIO's proprietary NX9031 chip and NIO WorldModel (NWM) 3.0 architecture. Combined front and rear cargo capacity reaches up to 982 liters. Deliveries are scheduled to begin in early April 2027. Three variants and a larger vehicle platform The all-new ET5T is available in three variants: The new model measures 5,060 mm in length, 1,996 mm in width, and 1,505 mm in height, with a wheelbase of 3,050 mm. Compared with its predecessor, the vehicle is 270 mm longer, while its wheelbase has increased by 162 mm. Image source: NIO Built on NIO's NT3.0 platform, the all-new ET5T adopts a 900V high-voltage architecture. According to NIO, its energy consumption can be as low as 13.1 kWh per 100 km. The new chassis features front and rear five-link independent suspension, intelligent dual-chamber air springs, dual-valve continuously variable dampers, and a fully redundant belt-driven electric power steering system. Image source: NIO NIO has also introduced an anti-hydroplaning stability control function, which the company says can detect hydroplaning risks and intervene within 0.25 seconds. Eight intelligent terrain modes are available for varying driving conditions. Upgraded driver assistance and digital cockpit The all-new ET5T features NIO's AQUILA sensing system with 31 high-performance perception sensors, alongside its in-house developed 5nm NX9031 driver assistance chip. Together with the NIO WorldModel (NWM) 3.0 architecture, vehicle-level system optimization reduces overall vehicle response latency by 54%, according to the company. Inside, the upgraded PanoCinema digital cockpit features a seven-screen interactive layout. The vehicle also introduces NOMI Intelligence 4.0, which supports natural conversations, trip planning, vehicle-related inquiries, and proactive assistance during journeys. Image source: NIO Other cabin features include dual front zero-gravity seats, a 2,700-watt audio system with 27 speakers, and a 9.6-liter intelligent refrigerator with both cooling and heating functions. Greater cargo capacity for everyday use and outdoor travel The all-new ET5T offers up to 982 liters of combined front and rear cargo capacity, comprising a 216-liter front trunk and a 766-liter rear cargo compartment, including 90 liters of underfloor storage. For outdoor activities, NIO offers its AeroCruise roof-mounted cargo system, which integrates with the vehicle's infotainment and air suspension systems. An optional electrically retractable tow hitch and more than 10 dedicated touring accessories further extend the model's functionality. The original ET5 Touring was launched in June 2023, marking NIO's entry into the electric tourer segment. The all-new ET5T is scheduled to arrive at NIO showrooms in March 2027, with deliveries expected to begin in early April.",
+      "source": "Gasgoo",
+      "date": "2026-12-19",
+      "url": "https://autonews.gasgoo.com/articles/news/nio-opens-pre-orders-for-all-new-et5-touring-starting-at-278800-yuan-with-battery-2134282198551101440",
+      "linkType": "rss",
+      "id": 8
+    },
+    {
+      "title": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful",
+      "summary": "CATL said it only develops batteries for civilian use, and the designation has led several US companies to terminate or decline partnerships with it. Read the full article on CnEVPost .",
+      "source": "CnEVPost",
+      "date": "2026-12-18",
+      "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+      "linkType": "rss",
+      "id": 9
+    },
+    {
+      "title": "Xpeng reportedly spinning off Turing chip unit, following Nio and Li Auto in seeking external funding",
+      "summary": "The move means Xpeng is following in the footsteps of Nio and Li Auto by seeking independent funding to ease R&D pressure and expand external chip supply. Read the full article on CnEVPost .",
+      "source": "CnEVPost",
+      "date": "2026-12-18",
+      "url": "https://cnevpost.com/2026/12/18/xpeng-spinning-off-turing-chip-unit-external-funding/",
+      "linkType": "rss",
+      "id": 10
+    },
+    {
+      "title": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam",
+      "summary": "The $130 million Kim Long battery plant was built in 11 months, with an initial annual capacity of 3 GWh that will expand to 6 GWh in its second phase. Read the full article on CnEVPost .",
+      "source": "CnEVPost",
+      "date": "2026-12-18",
+      "url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+      "linkType": "rss",
+      "id": 11
+    },
+    {
       "title": "Nio's new ET5T breaks long-standing brand tradition with first single-motor variant",
-      "summary": "Nio is departing from its signature all-wheel-drive dual-motor strategy by introducing its first single-motor variant on the all-new ET5T.",
+      "summary": "The Nio main brand is abandoning its all-dual-motor AWD strategy for the first time, compromising amid fierce market competition. Read the full article on CnEVPost .",
       "source": "CnEVPost",
       "date": "2026-12-18",
       "url": "https://cnevpost.com/2026/12/18/nio-new-et5t-breaks-brand-tradition-with-single-motor-variant/",
       "linkType": "rss",
-      "id": 5
+      "id": 12
     },
     {
       "title": "Geely and Renault revealed engine designed to power battery electric cars",
@@ -23991,7 +24054,7 @@
       "date": "2026-12-18",
       "url": "https://carnewschina.com/2026/12/18/geely-and-renault-revealed-engine-designed-to-power-battery-electric-cars/",
       "linkType": "rss",
-      "id": 6
+      "id": 13
     },
     {
       "title": "Nio reveals the next-gen ET5 Touring: 3,050 mm wheelbase, 900V architecture, deliveries from April 2027",
@@ -24000,7 +24063,7 @@
       "date": "2026-12-18",
       "url": "https://carnewschina.com/2026/12/18/nio-reveals-the-next-gen-et5-touring-3050-mm-wheelbase-900v-architecture-deliveries-from-april-2027/",
       "linkType": "rss",
-      "id": 7
+      "id": 14
     },
     {
       "title": "Dongfeng Nissan NX7: 5,000 In-Stock Units Sell Out in 2 Hours, 20 Days After Launch",
@@ -24009,7 +24072,7 @@
       "date": "2026-12-18",
       "url": "https://autonews.gasgoo.com/articles/news/dongfeng-nissan-nx7-5000-in-stock-units-sell-out-in-2-hours-20-days-after-launch-2133756875338088449",
       "linkType": "rss",
-      "id": 8
+      "id": 15
     },
     {
       "title": "DENZA D9 reaches 400,000-unit production milestone",
@@ -24018,104 +24081,41 @@
       "date": "2026-12-18",
       "url": "https://autonews.gasgoo.com/articles/news/denza-d9-reaches-400000-unit-production-milestone-2133742021457928193",
       "linkType": "rss",
-      "id": 9
+      "id": 16
     },
     {
       "title": "CPCA forecasts China's December NEV retail sales at 1.24 million, set for 12th straight monthly drop",
-      "summary": "CPCA projects December retail sales of new energy vehicles in China to reach 1.24 million units, with retail penetration easing to 68.1%.",
+      "summary": "December NEV retail penetration is expected to ease from 72.6% in November to 68.1%, mainly due to year-end sales pushes for fuel vehicles. Read the full article on CnEVPost .",
       "source": "CnEVPost",
       "date": "2026-12-18",
       "url": "https://cnevpost.com/2026/12/18/cpca-forecasts-china-dec-nev-retail-1-24-million/",
       "linkType": "rss",
-      "id": 10
+      "id": 17
     },
     {
       "title": "Volvo to sell Chengdu plant and 75% stake in Belgian Ghent plant to Geely",
-      "summary": "Geely and Volvo Cars will form a joint venture to operate the Ghent plant in Belgium, with Volvo selling a 75% stake for 343 million euros.",
+      "summary": "Geely Holding, Geely Auto, and Volvo Cars will form a joint venture to operate the Ghent plant, with Volvo planning to sell a 75% stake for 343 million euros ($367 million). Read the full article on CnEVPost .",
       "source": "CnEVPost",
       "date": "2026-12-18",
       "url": "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely/",
       "linkType": "rss",
-      "id": 11
+      "id": 18
     },
     {
       "title": "GWM launches Wey V8X and V9X electric SUVs from $40,230 with hybrid solid-liquid batteries",
-      "summary": "Great Wall Motor launched the Wey V8X and V9X electric SUVs, featuring 100-kWh hybrid fast-charging battery packs.",
+      "summary": "The Wey V8X EV has a limited-time starting price of $40,230 and the V9X EV starts at $52,160, both equipped with a 100-kWh hybrid fast-charging battery pack. Read the full article on CnEVPost .",
       "source": "CnEVPost",
       "date": "2026-12-18",
       "url": "https://cnevpost.com/2026/12/18/gwm-launches-wey-v8x-v9x-electric-suvs/",
       "linkType": "rss",
-      "id": 12
-    },
-    {
-      "title": "GAC Toyota recalls 50,191 bZ3X EVs over parking assist software flaw",
-      "summary": "GAC Toyota is recalling 50,191 bZ3X electric vehicles due to a parking assist software flaw, which will be resolved via free OTA updates.",
-      "source": "CnEVPost",
-      "date": "2026-12-18",
-      "url": "https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/",
-      "linkType": "rss",
-      "id": 13
-    },
-    {
-      "title": "BYD's legal battle with Jaguar Land Rover escalates to Australia, threatening Ti7 launch",
-      "summary": "BYD's legal dispute with Jaguar Land Rover has expanded to Australia, posing a potential hurdle for the launch of the Ti7.",
-      "source": "CnEVPost",
-      "date": "2026-12-18",
-      "url": "https://cnevpost.com/2026/12/18/byd-legal-battle-jlr-australia-ti7/",
-      "linkType": "rss",
-      "id": 14
-    },
-    {
-      "title": "2027 Xiaomi SU7 Ultra trades range for speed, “only” goes 475km with a 94 kWh CATL battery",
-      "summary": "The 2027 Xiaomi SU7 Ultra features a 1,526 hp tri-motor configuration and a 94 kWh CATL battery delivering a 475 km range.",
-      "source": "CarNewsChina",
-      "date": "2026-12-18",
-      "url": "https://carnewschina.com/2026/12/18/2027-xiaomi-su7-ultra-trades-range-for-speed-only-gets-475km-range-from-94-kwh-catl-battery/",
-      "linkType": "rss",
-      "id": 15
-    },
-    {
-      "title": "FAW-Volkswagen ID.AURA L5 hits market, with limited-time pricing starting at RMB 109,900",
-      "summary": "FAW-Volkswagen launched the ID.AURA L5 electric liftback sedan featuring its CEA 1.4 electronic and electrical architecture and optional LiDAR driver assistance systems.",
-      "source": "Gasgoo",
-      "date": "2026-12-18",
-      "url": "https://autonews.gasgoo.com/articles/news/faw-volkswagen-idaura-l5-hits-market-with-limited-time-pricing-starting-at-rmb-109900-2133886145926533120",
-      "linkType": "rss",
-      "id": 16
-    },
-    {
-      "title": "All-New IM LS9 2.0 hits market, starting at RMB 319,800",
-      "summary": "IM Motors introduced the updated IM LS9 2.0 featuring chassis-by-wire technology, NVIDIA Thor chips, and a combined driving range of up to 1,508 km.",
-      "source": "Gasgoo",
-      "date": "2026-12-18",
-      "url": "https://autonews.gasgoo.com/articles/news/all-new-im-ls9-20-hits-market-starting-at-rmb-319800-2133885142493810688",
-      "linkType": "rss",
-      "id": 17
-    },
-    {
-      "title": "Nio to debut new steering tech on next-gen ET5T with longer wheelbase but tighter turning radius",
-      "summary": "Nio announced that its next-generation ET5T will feature new steering technology that reduces its turning radius despite extending the vehicle's wheelbase by 162 mm.",
-      "source": "CnEVPost",
-      "date": "2026-12-17",
-      "url": "https://cnevpost.com/2026/12/17/nio-to-debut-new-steering-tech-next-gen-et5t/",
-      "linkType": "rss",
-      "id": 18
-    },
-    {
-      "title": "Geely, Volvo in talks to share production capacity in China and Europe",
-      "summary": "Geely Holding and Volvo Cars are in discussions regarding shared production capacity across vehicle manufacturing facilities located in Belgium and China.",
-      "source": "CnEVPost",
-      "date": "2026-12-17",
-      "url": "https://cnevpost.com/2026/12/17/geely-volvo-talks-share-production-capacity-china-europe/",
-      "linkType": "rss",
       "id": 19
     },
     {
-      "title": "China's proposed tighter testing rules said to delay at least 20% of all-new car models",
-      "summary": "Proposed stricter vehicle testing regulations in China are expected to cause development delays for at least 20% of new car models.",
+      "title": "GAC Toyota recalls 50,191 bZ3X EVs over parking assist software flaw",
+      "summary": "The recall covers vehicles produced between April 17 and November 20, 2026, and will be fixed primarily through free OTA updates. Read the full article on CnEVPost .",
       "source": "CnEVPost",
-      "date": "2026-12-17",
-      "url": "https://cnevpost.com/2026/12/17/china-proposed-tighter-testing-rules-delay-new-car-models/",
+      "date": "2026-12-18",
+      "url": "https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/",
       "linkType": "rss",
       "id": 20
     }
@@ -25166,45 +25166,45 @@
   "status": {
     "vehicles": {
       "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "failed",
+      "reason": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL",
       "staleAfterHours": 36,
       "lastAddedAt": "2026-12-19T15:33:18.947385+09:00"
     },
     "news": {
-      "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastSuccessAt": "2026-12-20T15:41:18.712399+09:00",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "degraded",
+      "reason": "Gemini 선별/요약 실패로 키워드 필터 사용 - 요약 품질 저하 (ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Pleas",
       "staleAfterHours": 36
     },
     "chinaNews": {
-      "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastSuccessAt": "2026-12-20T15:41:18.712399+09:00",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "degraded",
+      "reason": "Gemini 선별 실패로 RSS 원문 노출 (ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again la",
       "staleAfterHours": 36
     },
     "newsBriefing": {
       "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "failed",
+      "reason": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL",
       "staleAfterHours": 36
     },
     "chinaNewsBriefing": {
       "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "failed",
+      "reason": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL",
       "staleAfterHours": 36
     },
     "benchmarkingPoints": {
       "lastSuccessAt": "2026-12-19T15:33:18.947385+09:00",
-      "lastAttemptAt": "2026-12-19T15:33:18.947385+09:00",
-      "state": "ok",
-      "reason": "",
+      "lastAttemptAt": "2026-12-20T15:41:18.712399+09:00",
+      "state": "failed",
+      "reason": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https",
       "staleAfterHours": 36
     },
     "patentTrends": {
